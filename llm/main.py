@@ -1,4 +1,5 @@
-from fastapi import FastAPI, HTTPException
+from fastapi import FastAPI, HTTPException, Request
+from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import requests
 import json
@@ -6,11 +7,21 @@ import faiss
 from sentence_transformers import SentenceTransformer
 import numpy as np
 
+# Load models and data
 index = faiss.read_index("mental_health_faiss.index")
 chunks = np.load("mental_health_chunks.npy", allow_pickle=True)
 embedder = SentenceTransformer("sentence-transformers/LaBSE")
 
 app = FastAPI()
+
+# Add CORS middleware to allow frontend to connect
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["*"],  # In production, replace with specific frontend URL
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
 
 OLLAMA_API_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "hf.co/Qudsiya17/my-llama-gguf:Q4_K_M"
@@ -18,6 +29,11 @@ MODEL_NAME = "hf.co/Qudsiya17/my-llama-gguf:Q4_K_M"
 class GenerateRequest(BaseModel):
     prompt: str
     max_tokens: int = 100
+
+class MessageRequest(BaseModel):
+    user_id: str
+    message: str
+    top_k: int = 5
 
 class QueryRequest(BaseModel):
     question: str
@@ -29,7 +45,7 @@ def search_chunks(query_vector, top_k=5):
     return results
 
 @app.post("/query")
-def query_rag(request: QueryRequest):
+async def query_rag(request: QueryRequest):
     q_vec = embedder.encode(request.question)
     relevant_chunks = search_chunks(q_vec, request.top_k)
     context = "\n".join(relevant_chunks)
@@ -75,11 +91,24 @@ Agar ye mental health se related nahi hai, toh likho:
             except json.JSONDecodeError:
                 continue
 
-    
-    return {"answer": full_text.strip()}
+    # Return in format expected by frontend
+    return {"reply": full_text.strip()}
+
+@app.post("/send-message")
+async def send_message(request: MessageRequest):
+    # Convert to format expected by query_rag
+    query_request = QueryRequest(question=request.message)
+    result = await query_rag(query_request)
+    return result
+
+@app.get("/history/{user_id}")
+async def get_history(user_id: str):
+    # In a real app, you'd fetch history from a database
+    # For now, return an empty array which is what the frontend expects
+    return []
 
 @app.post("/generate")
-def generate_text(request: GenerateRequest):
+async def generate_text(request: GenerateRequest):
     payload = {
         "model": MODEL_NAME,
         "prompt": request.prompt,
