@@ -1,3 +1,6 @@
+# Ignore the entire frontend folder
+mental-health-chatbot-frontend/
+
 # Node modules
 node_modules/
 
