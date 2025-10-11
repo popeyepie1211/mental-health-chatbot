@@ -1,11 +1,10 @@
-# Ignore the entire frontend folder
-mental-health-chatbot-frontend/
-
 # Ignore Python virtual environment
 llm/venv/
 
 # Node modules
 node_modules/
+/.pnp
+.pnp.js
 
 # Logs
 npm-debug.log*
@@ -16,6 +15,9 @@ yarn-error.log*
 .env
 .env.local
 .env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
 
 # Build output
 dist/
@@ -30,5 +32,18 @@ coverage/
 .DS_Store
 *.pem
 
-# Optional: VS Code settings
-.vscode/
+# IDEs and editors
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+/.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Vercel
+/.vercel
