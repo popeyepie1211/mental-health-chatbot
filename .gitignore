@@ -1,6 +1,9 @@
 # Ignore the entire frontend folder
 mental-health-chatbot-frontend/
 
+# Ignore Python virtual environment
+llm/venv/
+
 # Node modules
 node_modules/
 
