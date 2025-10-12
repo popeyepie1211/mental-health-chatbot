@@ -3,7 +3,7 @@ import dotenv from "dotenv";
 import cors from "cors";
 import connectDB from "./config/db.js";
 import authRoutes from "./routes/authRoutes.js";
-import messageRoutes from "./routes/messageRoutes.js";
+import conversationRoutes from "./routes/conversationRoutes.js"// <-- IMPORT the new routes
 
 dotenv.config();
 
@@ -21,10 +21,11 @@ app.get("/", (req, res) => {
   res.send("API is running...");
 });
 
-// Message Routes
-app.use("/api/messages", messageRoutes);
+// Conversation Routes (replaces the old message routes)
+app.use("/api/conversations", conversationRoutes); // <-- USE the new routes 
 
-app.use("/api/auth", authRoutes);
+// Auth Routes
+app.use("/api/auth", authRoutes); // 
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`));
+app.listen(PORT, () => console.log(`🚀 Server running on port ${PORT}`)); //
