@@ -26,3 +26,13 @@ coverage/
 
 # Optional: VS Code settings
 .vscode/
+# Virtual environment inside llm
+llm/venv/
+
+# Environment variables
+llm/.env
+
+llm/__pycache__/
+*.pyc
+*.pyo
+*.pyd

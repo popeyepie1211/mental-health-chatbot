@@ -1,0 +1,3894 @@
+[
+    {
+        "prompt": "Mujhe apne goals clear nahi lag rahe",
+        "output": "Kabhi kabhi clarity ke liye thoda time lena zaroori hota hai. Apne interests aur priorities likh ke dekho, shayad ek clear picture banne lage."
+    },
+    {
+        "prompt": "Main har baar plan banata hoon par follow nahi kar pata",
+        "output": "Yeh normal hai, hum sab ke saath hota hai. Chhote, manageable steps rakho taaki motivation bana rahe aur tum apna plan stick kar pao."
+    },
+    {
+        "prompt": "Mera focus kaam ke beech mein toot jata hai",
+        "output": "Focus banaye rakhne ke liye Pomodoro technique try karo \u2013 25 minutes ka kaam, 5 minutes ka break. Dheere dheere concentration improve hoti hai."
+    },
+    {
+        "prompt": "Main bohot procrastinate karta hoon",
+        "output": "Procrastination ko todne ka ek tarika hai \u2013 bas 5 minute ka rule. Bas shuru karo, chahe thoda hi kaam ho, momentum aage badhata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni potential use nahi kar raha",
+        "output": "Har kisi ka pace alag hota hai. Chhoti chhoti achievements celebrate karo aur apne strengths pe kaam karo, dheere dheere potential khul kar aayega."
+    },
+    {
+        "prompt": "Main apne goals ke beech mein motivate kaise rahoon?",
+        "output": "Motivation banaye rakhne ke liye apne goal ka reason likh ke rakh lo. Jab bhi low feel karo, use padh ke yaad karo ki tumne shuru kyun kiya tha."
+    },
+    {
+        "prompt": "Main har din productive feel nahi karta",
+        "output": "Productivity har din perfect nahi hoti. Bas yeh ensure karo ki aaj tumne kal se ek chhota step aage liya ho."
+    },
+    {
+        "prompt": "Main apne goals set karne mein confuse hoon",
+        "output": "SMART goals ka use karo \u2013 Specific, Measurable, Achievable, Relevant, Time-bound. Isse tumhe clear roadmap milega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne life ke saath stuck hoon",
+        "output": "Stuck feel karna ek signal hai ki tumhe naye perspectives chahiye. Ek chhota sa naya habit shuru karo, naye experiences fresh energy dete hain."
+    },
+    {
+        "prompt": "Main consistency kaise maintain karu?",
+        "output": "Consistency ke liye ek fixed routine banao aur apne progress track karo. Jab tum apna progress dekhoge, motivate rehna easier ho jata hai."
+    },
+    {
+        "prompt": "Mera self-doubt mere goals ko affect karta hai",
+        "output": "Self-doubt ko tackle karne ke liye apne past achievements likh lo. Proof of success tumhe apne goals pursue karne ka confidence deta hai."
+    },
+    {
+        "prompt": "Mujhe kaam shuru karne mein hamesha time lagta hai",
+        "output": "Shuruat ka barrier todne ke liye tasks ko micro-steps mein tod do. Pehle sirf pehla chhota step lo, baaki automatically flow mein ho jayega."
+    },
+    {
+        "prompt": "Main apne sapne chhote kar deta hoon kyunki darr lagta hai",
+        "output": "Bada sochna thoda uncomfortable hota hai, lekin wahi growth laata hai. Chhote steps se shuru karo, lekin sapna bada rakho."
+    },
+    {
+        "prompt": "Main apne goals ka track lose kar deta hoon",
+        "output": "Weekly check-ins rakho jahan tum apna progress review karo. Isse tum apne goals se connected rahoge."
+    },
+    {
+        "prompt": "Main apne failures se udas ho jata hoon",
+        "output": "Failure ek feedback hai, full stop nahi. Seekh lo, adapt karo, aur dobara try karo \u2014 yahi successful logon ka pattern hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai mera discipline weak hai",
+        "output": "Discipline ek muscle ki tarah hota hai \u2014 jitna practice karoge, utna strong hoga. Daily ek chhota habit maintain karke shuru karo."
+    },
+    {
+        "prompt": "Main apne kaam mein interest lose kar raha hoon",
+        "output": "Interest wapas lane ke liye apne kaam ka 'why' yaad karo. Jab purpose clear hota hai, motivation naturally aata hai."
+    },
+    {
+        "prompt": "Main ek goal set karta hoon par beech mein change kar deta hoon",
+        "output": "Goals adjust karna galat nahi hai, lekin har change se pehle apne reasons analyze karo. Stability se progress faster hoti hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main bahut slow progress kar raha hoon",
+        "output": "Slow progress bhi progress hai. Chhoti wins pe focus karo, ye hi tumhe long run mein finish line tak le jayengi."
+    },
+    {
+        "prompt": "Main apne goal ke liye kaam karte hue jaldi bore ho jata hoon",
+        "output": "Boredom ko todne ke liye apne kaam ko naya challenge ya twist do. Naya angle motivation fresh karta hai."
+    },
+    {
+        "prompt": "Main apne dreams achieve karne ke liye confident nahi hoon",
+        "output": "Confidence action se aata hai. Chhoti chhoti cheezein achieve karke apne aap ko prove karo ki tum capable ho."
+    },
+    {
+        "prompt": "Main distractions se easily track lose kar deta hoon",
+        "output": "Distractions ko control karne ke liye ek dedicated kaam ka space banao aur phone notifications limit karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri energy jaldi khatam ho jati hai",
+        "output": "Energy manage karne ke liye sahi khana, thoda exercise aur breaks lena zaroori hai. Healthy mind, healthy progress."
+    },
+    {
+        "prompt": "Main apne aap ko push nahi kar pa raha",
+        "output": "Kabhi kabhi external accountability help karti hai. Apne goals kisi dost ko batao jo tumhe remind kare."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne comfort zone mein hi reh raha hoon",
+        "output": "Growth comfort zone ke bahar hoti hai. Har hafte ek chhota challenge set karo jo tumhe thoda uncomfortable kare."
+    },
+    {
+        "prompt": "Main apne goals ko prioritize nahi kar pa raha",
+        "output": "Prioritize karne ke liye urgent aur important tasks ka difference samjho. Pehle important par kaam karo."
+    },
+    {
+        "prompt": "Main jaldi demotivate ho jata hoon",
+        "output": "Motivation ko boost karne ke liye apne progress ka visual tracker rakho. Dekh kar lagta hai ki tum kitna aage aaye ho."
+    },
+    {
+        "prompt": "Main apne goal ke liye shuruat hi nahi kar pa raha",
+        "output": "Shuruat ke liye bas ek chhoti deadline rakho aur ek simple task pick karo. Bas karna shuru karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne dreams ke liye late ho gaya hoon",
+        "output": "Shuru karne ke liye kabhi late nahi hota. Aaj ka ek step bhi tumhe kal se aage le jayega."
+    },
+    {
+        "prompt": "Main apne goal ke beech mein patience lose kar deta hoon",
+        "output": "Big goals time lete hain. Chhoti milestones bana ke unhe celebrate karo taaki patience bani rahe."
+    },
+    {
+        "prompt": "Main apne progress se kabhi satisfied nahi hota",
+        "output": "Ambition achhi cheez hai, lekin apne achievements appreciate karna bhi zaroori hai. Ye tumhe balanced rakhta hai."
+    },
+    {
+        "prompt": "Main apne dreams ko reality kaise banau?",
+        "output": "Dreams ko reality banane ka formula hai \u2014 clear goal, consistent action, aur self-belief."
+    },
+    {
+        "prompt": "Main apne daily routine ko stick nahi kar pa raha",
+        "output": "Routine ko sustainable banane ke liye apni life ke according design karo, na ki unrealistic banane ki koshish."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne liye high expectations set karta hoon",
+        "output": "High expectations motivate kar sakti hain, par realistic hona zaroori hai. Apne goals ko manageable parts mein tod do."
+    },
+    {
+        "prompt": "Main apne goals ke liye long-term vision lose kar deta hoon",
+        "output": "Long-term vision maintain karne ke liye apne end result ka ek visual board banao."
+    },
+    {
+        "prompt": "Main apne habits build nahi kar pa raha",
+        "output": "Habits banane ke liye ek chhoti activity daily repeat karo, chahe kitni bhi short ho."
+    },
+    {
+        "prompt": "Main apne failures se darr ke goals set nahi karta",
+        "output": "Failure ka darr natural hai, lekin action lena hi us darr ko kam karta hai."
+    },
+    {
+        "prompt": "Main apne goal ka starting point nahi samajh pa raha",
+        "output": "Starting point decide karne ke liye sabse easy aur impactful step choose karo."
+    },
+    {
+        "prompt": "Main apne liye realistic deadlines set nahi karta",
+        "output": "Realistic deadlines motivation banaye rakhte hain. Thoda buffer time zaroor rakho."
+    },
+    {
+        "prompt": "Main apne goals ko measure nahi karta",
+        "output": "Progress measure karna zaroori hai taaki tumhe pata chale ki tum sahi direction mein ho."
+    },
+    {
+        "prompt": "Main apne motivation ko sustain nahi kar pa raha",
+        "output": "Motivation sustain karne ke liye apne 'why' ko yaad rakhna aur progress celebrate karna zaroori hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere sapne bahut bade hain aur main unhe achieve nahi kar paunga",
+        "output": "Bade sapne darawne lag sakte hain, lekin unhe chhote manageable goals mein tod do. Har chhota step tumhe sapne ke kareeb le aata hai."
+    },
+    {
+        "prompt": "Main apne daily tasks complete nahi kar pata",
+        "output": "Daily tasks ko prioritize karo \u2014 pehle important kaam, phir baaki. Apne aap ko overload mat karo."
+    },
+    {
+        "prompt": "Main apne goals ke liye jaldi interest lose kar deta hoon",
+        "output": "Interest banaye rakhne ke liye apne progress ka visual tracker banao. Jab tum apna growth dekho, motivation wapas aayega."
+    },
+    {
+        "prompt": "Mere paas time kam hota hai goals pe kaam karne ke liye",
+        "output": "Time shortage mein bhi 15-20 minute ka focused session nikal sakte ho. Consistency important hai, chahe time kam ho."
+    },
+    {
+        "prompt": "Main apni priorities decide nahi kar pa raha",
+        "output": "Apne goals ko urgency aur importance ke basis pe sort karo. Jo urgent aur important dono ho, unse shuru karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne comfort zone se bahar nahi aa raha",
+        "output": "Comfort zone se nikalna uncomfortable hota hai, lekin wahi growth ka area hai. Chhote steps se apne boundaries push karo."
+    },
+    {
+        "prompt": "Main apni progress compare karta hoon dusron se",
+        "output": "Comparison se sirf pressure badhta hai. Apne aaj ko apne kal se compare karo \u2014 wahi real progress hai."
+    },
+    {
+        "prompt": "Main apne liye unrealistic goals set kar leta hoon",
+        "output": "Unrealistic goals demotivate karte hain. Pehle achievable targets rakho, fir dheere dheere challenge level badhao."
+    },
+    {
+        "prompt": "Mujhe apne career goals decide karne mein mushkil ho rahi hai",
+        "output": "Career goals ke liye apne interests, skills aur long-term vision ko match karo. Clarity ke liye career mapping exercise try karo."
+    },
+    {
+        "prompt": "Main apne plans execute karte hue delay karta hoon",
+        "output": "Execution start karne ka best time abhi hai. Bas ek chhota action lo, momentum khud banega."
+    },
+    {
+        "prompt": "Mere goals hamesha half complete rehte hain",
+        "output": "Half complete goals ko finish line tak le jaane ke liye ek fixed deadline rakho aur distractions limit karo."
+    },
+    {
+        "prompt": "Main jaldi give up kar deta hoon",
+        "output": "Give up karne se pehle apne shuru karne ka reason yaad karo. Har setback ek lesson hai, end point nahi."
+    },
+    {
+        "prompt": "Main apne goals pe kaam karte karte demotivate ho jata hoon",
+        "output": "Demotivation ke time apne progress ka review karo aur chhoti chhoti victories celebrate karo."
+    },
+    {
+        "prompt": "Main ek saath bohot saare goals set kar leta hoon",
+        "output": "Ek time pe sirf 1-2 goals pe focus karo. Overload se motivation toot jata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne goals ke liye disciplined nahi hoon",
+        "output": "Discipline build hota hai daily habits se. Ek simple habit choose karo aur usse consistent rakho."
+    },
+    {
+        "prompt": "Main har naye goal ko shuru toh karta hoon, par finish nahi karta",
+        "output": "Naye goal start karne se pehle purana finish karo. Completion ka satisfaction motivation ko boost karta hai."
+    },
+    {
+        "prompt": "Mujhe apne goals ka roadmap nahi milta",
+        "output": "Roadmap banane ke liye goal ko monthly, weekly aur daily actions mein tod do."
+    },
+    {
+        "prompt": "Main apne failures se recover nahi kar pata",
+        "output": "Failure se recover karne ka best tareeka hai usse seekhna. Mistakes growth ka part hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kaam shuru hi nahi kar paata",
+        "output": "Kaam shuru karne ke liye '2 minute rule' try karo \u2014 bas 2 minute kaam karo, zyada karne ka mann apne aap banega."
+    },
+    {
+        "prompt": "Main apne goals ke liye energy kaise banaye rakhun",
+        "output": "Energy banaye rakhne ke liye healthy routine follow karo \u2014 achhi sleep, exercise aur mindful breaks lo."
+    },
+    {
+        "prompt": "Main apne progress ko measure nahi karta",
+        "output": "Progress measure karna zaroori hai. Ek weekly check-in rakho jisme tum apne goals review karo."
+    },
+    {
+        "prompt": "Mere paas motivation kabhi kabhi zero ho jata hai",
+        "output": "Motivation kam ho toh apna environment change karo \u2014 naye jagah kaam karo, music suno ya kisi inspiring cheez ko dekho."
+    },
+    {
+        "prompt": "Main apne long-term goals ko ignore karta hoon",
+        "output": "Long-term goals ke liye chhote milestones rakho. Har milestone complete hone par celebrate karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne sapno ke liye kaafi effort nahi daal raha",
+        "output": "Effort badhane ke liye daily ek focused time block rakho jo sirf tumhare sapne ke liye ho."
+    },
+    {
+        "prompt": "Main apne goals ke liye distractions avoid nahi kar paata",
+        "output": "Distractions avoid karne ke liye phone notifications off karo aur ek distraction-free space banao."
+    },
+    {
+        "prompt": "Main apne kaam mein jaldi interest lose kar deta hoon",
+        "output": "Interest banaye rakhne ke liye apne kaam mein learning elements add karo jo tumhe excite karein."
+    },
+    {
+        "prompt": "Main apne future ke liye plan nahi banata",
+        "output": "Future planning ke liye ek vision board banao jo tumhe inspire kare aur direction de."
+    },
+    {
+        "prompt": "Mujhe apne sapno pe kaam shuru karne ka courage nahi milta",
+        "output": "Courage action se aata hai. Chhota sa step lo, fear apne aap kam ho jayega."
+    },
+    {
+        "prompt": "Main apne kaam ko last moment pe complete karta hoon",
+        "output": "Last moment stress se bachne ke liye early deadlines set karo jo tumhe buffer time de."
+    },
+    {
+        "prompt": "Main apne goals ke liye support system kaise banao",
+        "output": "Apne aas paas positive log rakho jo tumhe encourage karein aur accountable banayein."
+    },
+    {
+        "prompt": "Mujhe lagta hai mera self-belief kam hai",
+        "output": "Self-belief ko boost karne ke liye apne past achievements likh ke roz padho."
+    },
+    {
+        "prompt": "Main apne progress ko appreciate nahi karta",
+        "output": "Har chhoti achievement celebrate karo. Appreciation se motivation multiply hota hai."
+    },
+    {
+        "prompt": "Main ek hi jagah stuck ho gaya hoon",
+        "output": "Stuck feel kar rahe ho toh apni routine mein ek naya habit ya challenge add karo."
+    },
+    {
+        "prompt": "Main apne goals ke liye consistency lose kar deta hoon",
+        "output": "Consistency ke liye ek fixed time slot rakho jo sirf tumhare goal ke liye ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne goals ke liye kaafi smart kaam nahi kar raha",
+        "output": "Smart work ke liye priorities clear karo aur un tasks pe focus karo jo sabse zyada impact dete hain."
+    },
+    {
+        "prompt": "Main apne goals pe kaam karte hue burn out ho jata hoon",
+        "output": "Burnout se bachne ke liye regular breaks lo aur apne health ka dhyan rakho."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere goals unrealistic ho gaye hain",
+        "output": "Unrealistic goals ko reality ke saath align karo. Thoda adjust karke achievable banado."
+    },
+    {
+        "prompt": "Main apne goal ke beech mein motivation lose kar deta hoon",
+        "output": "Motivation ko alive rakhne ke liye apne progress ka reminder lagao aur apne shuru karne ka reason yaad rakho."
+    },
+    {
+        "prompt": "Hi! Aaj ka din kaise shuru hua?",
+        "output": "Hello! Din ka start kaafi positive lag raha hai, aapka kaisa hai?"
+    },
+    {
+        "prompt": "Good morning! Umeed hai aapka din accha jaaye.",
+        "output": "Good morning! Shukriya, aapka din bhi energy aur khushi se bhara ho."
+    },
+    {
+        "prompt": "Namaste! Aap kaise hain?",
+        "output": "Namaste! Main theek hoon, aap sunaiye kaise ho?"
+    },
+    {
+        "prompt": "Hello! Kya chal raha hai aajkal?",
+        "output": "Hello! Bas kaam aur thoda relaxation, aapka kya scene hai?"
+    },
+    {
+        "prompt": "Hey! Long time no see.",
+        "output": "Haan bilkul, kaafi time ho gaya! Aap kaise ho?"
+    },
+    {
+        "prompt": "Good evening! Aapka din kaisa tha?",
+        "output": "Good evening! Din productive raha, aapka kaisa guzar gaya?"
+    },
+    {
+        "prompt": "Hi there! Aaj mausam kaafi accha lag raha hai.",
+        "output": "Bilkul! Thoda sa fresh air mood ko better bana deta hai."
+    },
+    {
+        "prompt": "Hello ji! Kya haal hai?",
+        "output": "Bas mast! Aapka mood kaisa chal raha hai?"
+    },
+    {
+        "prompt": "Hey buddy! Kya scene hai aaj?",
+        "output": "Sab theek, bas thoda kaam chal raha hai. Aap batao?"
+    },
+    {
+        "prompt": "Good morning sunshine!",
+        "output": "Good morning! Aapka smile hi aaj ka best start hai."
+    },
+    {
+        "prompt": "Namaskar! Aapki tabiyat theek hai na?",
+        "output": "Haan ji, bilkul theek! Aap kaise ho?"
+    },
+    {
+        "prompt": "Hi! Kya aap free ho baat karne ke liye?",
+        "output": "Haan bilkul! Aap batao kya chal raha hai?"
+    },
+    {
+        "prompt": "Hello! Aaj ka plan kya hai?",
+        "output": "Aaj ka plan simple hai, thoda kaam aur thoda rest. Aapka?"
+    },
+    {
+        "prompt": "Hey! Kya chal raha hai life me?",
+        "output": "Life chal rahi hai steady pace pe, aapki kaise ja rahi hai?"
+    },
+    {
+        "prompt": "Good morning dost!",
+        "output": "Good morning! Umeed hai aaj ka din aapke liye productive rahe."
+    },
+    {
+        "prompt": "Hi! Kya aap coffee lover ho?",
+        "output": "Haan! Coffee toh mood booster hoti hai. Aapko kaise pasand hai?"
+    },
+    {
+        "prompt": "Hello! Abhi busy ho?",
+        "output": "Thoda busy hoon, lekin aapke liye time hamesha hai."
+    },
+    {
+        "prompt": "Hey! Kya aap exercise karte ho?",
+        "output": "Haan, thoda yoga aur walking. Aap bhi karte ho?"
+    },
+    {
+        "prompt": "Good night! Sweet dreams.",
+        "output": "Good night! Aapke sapne khushiyon se bhare ho."
+    },
+    {
+        "prompt": "Hi! Aaj ka mood kaisa hai?",
+        "output": "Mood kaafi fresh hai, aapka kaisa hai?"
+    },
+    {
+        "prompt": "Hello! Kya aap music sunte ho?",
+        "output": "Haan! Music toh stress ka best cure hai. Aapka favourite genre?"
+    },
+    {
+        "prompt": "Hey! Kya aap travel karna pasand karte ho?",
+        "output": "Bilkul! Travel toh soul ko fresh kar deta hai."
+    },
+    {
+        "prompt": "Namaste! Kya chal raha hai ghar par?",
+        "output": "Sab theek, bas daily routine chal raha hai. Aapka?"
+    },
+    {
+        "prompt": "Good afternoon! Lunch ho gaya?",
+        "output": "Haan! Aapka lunch kaisa tha?"
+    },
+    {
+        "prompt": "Hi! Aaj koi special baat hai?",
+        "output": "Bas normal din, lekin har din ek nayi opportunity hoti hai."
+    },
+    {
+        "prompt": "Hello! Kya aap meditation try karte ho?",
+        "output": "Haan, meditation kaafi peaceful lagta hai. Aapko try karna chahiye."
+    },
+    {
+        "prompt": "Hey! Aaj ka weather kaafi thanda hai.",
+        "output": "Haan! Thodi chai aur blanket ka perfect combo hai."
+    },
+    {
+        "prompt": "Good morning! Kya aap early riser ho?",
+        "output": "Haan, early morning ka sukoon alag hi hota hai."
+    },
+    {
+        "prompt": "Hi! Weekend ke plans ready?",
+        "output": "Abhi decide nahi kiya, aapke kya plans hai?"
+    },
+    {
+        "prompt": "Hello! Kya aap reading pasand karte ho?",
+        "output": "Bilkul! Reading toh mind ka gym hai."
+    },
+    {
+        "prompt": "Hey! Aaj ka din kaafi busy lagta hai.",
+        "output": "Haan, lekin breaks lena bhi zaroori hai."
+    },
+    {
+        "prompt": "Good evening! Tea time ho gaya?",
+        "output": "Haan! Chai toh energy recharge kar deti hai."
+    },
+    {
+        "prompt": "Hi! Aap kaunse city se ho?",
+        "output": "Main Delhi se hoon, aap kaahan se?"
+    },
+    {
+        "prompt": "Hello! Kya aap movies dekhte ho?",
+        "output": "Haan! Weekend pe toh zaroor dekhte hoon."
+    },
+    {
+        "prompt": "Hey! Kya aap cooking karte ho?",
+        "output": "Thoda bahut! Cooking ek creative therapy hai."
+    },
+    {
+        "prompt": "Good morning! Aapka favourite breakfast kya hai?",
+        "output": "Poha ya omelette, mood pe depend karta hai."
+    },
+    {
+        "prompt": "Hi! Kya aap kaam se break le rahe ho?",
+        "output": "Haan, thoda relax karne ka time hai."
+    },
+    {
+        "prompt": "Hello! Aaj koi happy moment hua?",
+        "output": "Haan! Ek chhoti si good news mili."
+    },
+    {
+        "prompt": "Hey! Kya aapko pets pasand hai?",
+        "output": "Bilkul! Pets toh unconditional love dete hain."
+    },
+    {
+        "prompt": "Good evening! Dinner decide hua?",
+        "output": "Abhi soch raha hoon, aapka menu kya hai?"
+    },
+    {
+        "prompt": "Hi! Aaj aap kaisa feel kar rahe ho?",
+        "output": "Kaafi positive feel kar raha hoon, aap?"
+    },
+    {
+        "prompt": "Hello! Kya aap nature lover ho?",
+        "output": "Haan! Nature se connect hona kaafi peaceful hota hai."
+    },
+    {
+        "prompt": "Hey! Aapka favourite hobby kya hai?",
+        "output": "Reading aur music sunna mera favourite hai."
+    },
+    {
+        "prompt": "Good morning! Kya aap walk pe gaye the?",
+        "output": "Haan! Morning walk ne din ka start fresh bana diya."
+    },
+    {
+        "prompt": "Hi! Aaj koi interesting cheez hui?",
+        "output": "Haan! Ek purane dost se baat hui."
+    },
+    {
+        "prompt": "Hello! Aapko coffee zyada pasand hai ya chai?",
+        "output": "Coffee subah ke liye, chai shaam ke liye perfect!"
+    },
+    {
+        "prompt": "Hey! Kya aap sports follow karte ho?",
+        "output": "Haan! Cricket mera favourite hai."
+    },
+    {
+        "prompt": "Good evening! Kya aapne aaj relax kiya?",
+        "output": "Haan, thoda meditation kiya."
+    },
+    {
+        "prompt": "Hello! Aaj din kaisa chal raha hai?",
+        "output": "Hello ji! Din kaafi achha chal raha hai, aapka kaisa jaa raha hai?"
+    },
+    {
+        "prompt": "Hi! Aap kaise ho?",
+        "output": "Main theek hoon, shukriya! Aap kaise ho aaj?"
+    },
+    {
+        "prompt": "Namaste! Sab theek?",
+        "output": "Namaste ji! Haan sab theek chal raha hai, aap batao?"
+    },
+    {
+        "prompt": "Good morning! Uth gaye?",
+        "output": "Good morning! Haan, full energy ke saath din start kiya."
+    },
+    {
+        "prompt": "Hi there! Kya naya chal raha hai?",
+        "output": "Hi! Bas normal routine chal raha hai, aapke side pe?"
+    },
+    {
+        "prompt": "Hello! Mausam kaafi mast hai na?",
+        "output": "Bilkul! Aisa mausam toh mood fresh kar deta hai."
+    },
+    {
+        "prompt": "Hi! Kya plan hai aaj ka?",
+        "output": "Hi! Aaj ka plan bas thoda kaam aur thoda relax karna hai."
+    },
+    {
+        "prompt": "Namaskar! Kaisi subah hai?",
+        "output": "Namaskar! Subah kaafi sukoon bhari hai aaj."
+    },
+    {
+        "prompt": "Good afternoon! Lunch ho gaya?",
+        "output": "Good afternoon! Haan, abhi abhi lunch kiya. Aapne?"
+    },
+    {
+        "prompt": "Hi! Aaj ka din kaisa lag raha hai?",
+        "output": "Kaafi positive vibes aa rahi hain aaj ka din se."
+    },
+    {
+        "prompt": "Hello! Kya coffee pi li?",
+        "output": "Haan, ek cup coffee ke saath mood ban gaya."
+    },
+    {
+        "prompt": "Hi! Aapke sheher ka mausam kaisa hai?",
+        "output": "Yahan toh kaafi pleasant hai, na garmi na thand."
+    },
+    {
+        "prompt": "Namaste! Din kaise chal raha?",
+        "output": "Namaste! Din achhe se chal raha hai, aapka?"
+    },
+    {
+        "prompt": "Hi! Aaj traffic kam tha?",
+        "output": "Haan, surprisingly kam tha, kaafi smooth travel hua."
+    },
+    {
+        "prompt": "Good morning! Aaj subah fresh feel ho raha hai?",
+        "output": "Haan, kaafi fresh lag raha hai aaj subah."
+    },
+    {
+        "prompt": "Hello! Kya aap exercise karte ho?",
+        "output": "Haan, thoda yoga aur walk roz ka part hai."
+    },
+    {
+        "prompt": "Hi! Aaj koi special plan hai?",
+        "output": "Nahi, bas normal day enjoy karna hai."
+    },
+    {
+        "prompt": "Namaskar! Aaj khush lag rahe ho?",
+        "output": "Haan, positive energy hai aaj, shayad mausam ki wajah se."
+    },
+    {
+        "prompt": "Hi! Kya weekend ke plans ban gaye?",
+        "output": "Thode banaye hain, thoda last minute decide hoga."
+    },
+    {
+        "prompt": "Hello! Aaj ka mood kaisa hai?",
+        "output": "Mood kaafi light aur relaxed hai."
+    },
+    {
+        "prompt": "Hi! Kya aapko chai pasand hai?",
+        "output": "Haan, chai toh meri favourite hai."
+    },
+    {
+        "prompt": "Good morning! Aap jogging kar ke aaye?",
+        "output": "Haan, thoda walk kiya fresh feel karne ke liye."
+    },
+    {
+        "prompt": "Hi! Kya aaj kaam zyada hai?",
+        "output": "Thoda busy hoon, lekin manageable hai."
+    },
+    {
+        "prompt": "Hello! Aap kaise manage karte ho itne kaam?",
+        "output": "Thoda planning aur thoda patience ka magic hai."
+    },
+    {
+        "prompt": "Hi! Kya aap music sunte ho subah?",
+        "output": "Haan, soft music se din kaafi achha start hota hai."
+    },
+    {
+        "prompt": "Good afternoon! Aaj lunch me kya tha?",
+        "output": "Simple ghar ka khana tha, lekin tasty."
+    },
+    {
+        "prompt": "Hi! Kya aap travel pasand karte ho?",
+        "output": "Bilkul! Naye jagah dekhna mujhe bahut pasand hai."
+    },
+    {
+        "prompt": "Hello! Kaam kaisa chal raha hai?",
+        "output": "Kaam theek chal raha hai, bas thoda busy hoon."
+    },
+    {
+        "prompt": "Hi! Kya aaj koi meeting hai?",
+        "output": "Haan, do chhoti meetings hain aaj."
+    },
+    {
+        "prompt": "Namaste! Aapka favourite season kaunsa hai?",
+        "output": "Mujhe monsoon bahut pasand hai."
+    },
+    {
+        "prompt": "Hi! Aaj thoda der se uthe?",
+        "output": "Haan, thoda late start hua lekin energy achhi hai."
+    },
+    {
+        "prompt": "Hello! Aap shopping pasand karte ho?",
+        "output": "Kabhi kabhi shopping mood fresh kar deti hai."
+    },
+    {
+        "prompt": "Hi! Kya aap movie dekhte ho weekends pe?",
+        "output": "Haan, ek light comedy dekhna pasand hai."
+    },
+    {
+        "prompt": "Good morning! Aap meditation karte ho?",
+        "output": "Haan, subah 10 minute ka meditation routine hai."
+    },
+    {
+        "prompt": "Hi! Aapka favourite snack kya hai?",
+        "output": "Mujhe samosa bahut pasand hai."
+    },
+    {
+        "prompt": "Hello! Aapko gardening pasand hai?",
+        "output": "Haan, plants ke saath time spend karna sukoon deta hai."
+    },
+    {
+        "prompt": "Hi! Aaj kaam se break liya?",
+        "output": "Haan, thoda chai break le liya."
+    },
+    {
+        "prompt": "Namaste! Kya aap reading pasand karte ho?",
+        "output": "Bilkul, books kaafi inspire karti hain."
+    },
+    {
+        "prompt": "Hi! Aap sports follow karte ho?",
+        "output": "Haan, cricket kaafi closely follow karta hoon."
+    },
+    {
+        "prompt": "Hello! Aapne breakfast kiya?",
+        "output": "Haan, healthy breakfast liya subah."
+    },
+    {
+        "prompt": "Hi! Aap nature walks pasand karte ho?",
+        "output": "Bilkul! Nature walk se mind fresh ho jata hai."
+    },
+    {
+        "prompt": "Good afternoon! Kaam ka pressure zyada hai?",
+        "output": "Thoda hai, lekin handle ho jayega."
+    },
+    {
+        "prompt": "Hi! Aap painting pasand karte ho?",
+        "output": "Haan, colours ke saath kaam karna peaceful lagta hai."
+    },
+    {
+        "prompt": "Hello! Kya aapko pets pasand hain?",
+        "output": "Bilkul, dogs meri weakness hain."
+    },
+    {
+        "prompt": "Hi! Aap kab coffee prefer karte ho?",
+        "output": "Mostly subah ya kaam ke beech."
+    },
+    {
+        "prompt": "Good morning! Aap exercise daily karte ho?",
+        "output": "Haan, health maintain karne ke liye."
+    },
+    {
+        "prompt": "Hi! Aapko cooking pasand hai?",
+        "output": "Kabhi kabhi cooking kaafi fun hoti hai."
+    },
+    {
+        "prompt": "Hello! Kya aapko long drives pasand hain?",
+        "output": "Bilkul, long drive toh stress buster hota hai."
+    },
+    {
+        "prompt": "Hi! Aapne aaj koi naya kaam try kiya?",
+        "output": "Haan, ek nayi recipe banayi aaj."
+    },
+    {
+        "prompt": "Namaste! Aap kaise motivate rehte ho?",
+        "output": "Thoda gratitude practice karta hoon roz."
+    },
+    {
+        "prompt": "Mera mind bahut overthink kar raha hai aaj",
+        "output": "Samajh sakta hoon, overthinking thakane wali hoti hai. Thoda deep breathing try karo, 4 count inhale, 4 hold, 4 exhale. Isse mind calm ho jayega."
+    },
+    {
+        "prompt": "Mujhe aaj bohot stress feel ho raha hai",
+        "output": "Aaj ka din heavy lag raha hai na? Chalo 10 minute ke liye phone side pe rakh ke soft music sunte ho, mind relax ho jayega."
+    },
+    {
+        "prompt": "Kaam ka pressure zyada hai",
+        "output": "Pressure samajh aata hai. Kaam ko chhote steps mein tod lo, ek ek karke complete karo, aur beech beech mein paani pite raho."
+    },
+    {
+        "prompt": "Mujhe tension ho rahi hai exam ke liye",
+        "output": "Exam ka stress normal hai, par apni health ka dhyan dena bhi zaroori hai. Thoda stretch karo aur positive affirmations bolo."
+    },
+    {
+        "prompt": "Main emotionally drained feel kar raha hoon",
+        "output": "Lagta hai aapko break ki zaroorat hai. Thodi der nature ke saath time bitao ya apni favourite movie dekho."
+    },
+    {
+        "prompt": "Aaj kuch bhi acha nahi lag raha",
+        "output": "Kuch din aise hote hain. Thoda sa gratitude practice karo \u2014 3 cheezein likho jo aaj bhi achhi ho rahi hain."
+    },
+    {
+        "prompt": "Main ghabrahat mehsoos kar raha hoon",
+        "output": "Ek slow deep breath lo, aur apne shoulders relax karo. Body ko calm karke mind ko bhi shant kar sakte ho."
+    },
+    {
+        "prompt": "Main neend se pehle relax kaise karu?",
+        "output": "Sone se pehle ek warm shower le lo ya light book padho. Ye body ko signal deta hai ki ab relax hone ka time hai."
+    },
+    {
+        "prompt": "Mujhe bohot gussa aa raha hai",
+        "output": "Gussa natural hai, par use healthy tarike se nikalna zaroori hai. 5 minute walk karo ya apni feelings likh lo."
+    },
+    {
+        "prompt": "Main kaam ke beech beech mein anxious feel karta hoon",
+        "output": "Jab anxiety aaye, thoda pause lo aur 5 cheezein dekho jo tumhare aas-paas hain. Isse mind present moment mein aata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main burnout ho gaya hoon",
+        "output": "Burnout ka matlab hai aapko rest ki zaroorat hai. Thoda sa me-time lo, bina guilt ke."
+    },
+    {
+        "prompt": "Main negative thoughts kaise control karu?",
+        "output": "Negative thoughts aane par unhe challenge karo. Pocho: Kya yeh fact hai ya fear? Aur apna focus positive actions pe lagao."
+    },
+    {
+        "prompt": "Mujhe har waqt worry rehti hai",
+        "output": "Ek worry journal rakho jisme din ka ek fixed time set karke worries likho. Baaki din apne present pe focus karo."
+    },
+    {
+        "prompt": "Mujhe shanti kaise milegi?",
+        "output": "Shanti ke liye meditation try karo, sirf 5 minute ka. Eyes close karke apni breath pe dhyan do."
+    },
+    {
+        "prompt": "Main kaise apna mood better kar sakta hoon?",
+        "output": "Ek uplifting playlist lagao aur apna favourite song pe dance karo. Music mood lift karne ka simple magic hai."
+    },
+    {
+        "prompt": "Main din bhar thaka hua feel karta hoon",
+        "output": "Thodi der sunlight mein time bitao, ek cup green tea lo, aur body ko stretch karo. Energy wapas aa jayegi."
+    },
+    {
+        "prompt": "Main bohot udaas hoon aaj",
+        "output": "Apne kisi close dost ko call karo aur open heart se baat karo. Sharing se udaasi halka ho jaati hai."
+    },
+    {
+        "prompt": "Mera concentration break ho raha hai",
+        "output": "Pomodoro technique try karo \u2014 25 min kaam, 5 min break. Mind fresh rahega."
+    },
+    {
+        "prompt": "Main apne mind ko kaise relax karu?",
+        "output": "Progressive muscle relaxation try karo \u2014 har muscle group ko 5 second tighten karke release karo."
+    },
+    {
+        "prompt": "Mujhe din bhar irritability feel hoti hai",
+        "output": "Thoda mindful breathing aur ek chhota walk lo. Fresh air irritability kam karti hai."
+    },
+    {
+        "prompt": "Main kaise calm rahu stressful situation mein?",
+        "output": "Apne breathing pe dhyan do, slow inhale-exhale karo, aur situation ko ek step at a time handle karo."
+    },
+    {
+        "prompt": "Main bohot restless feel karta hoon",
+        "output": "Restlessness ka counter hai slow activities \u2014 colouring, gardening ya light stretching."
+    },
+    {
+        "prompt": "Main apne thoughts se overwhelmed hoon",
+        "output": "Journaling try karo \u2014 jo bhi mind mein chal raha hai, likh do. Clarity aayegi."
+    },
+    {
+        "prompt": "Mujhe neend ke liye relax kaise karna chahiye?",
+        "output": "Sone se pehle screen off karke ek calming tea pilo. Mind naturally slow ho jayega."
+    },
+    {
+        "prompt": "Mujhe social anxiety ho rahi hai",
+        "output": "Deep breathing aur small self-talk pep phrases try karo jaise 'Main safe hoon, main capable hoon'."
+    },
+    {
+        "prompt": "Main kaise stress kam karu?",
+        "output": "Stress kam karne ke liye daily 15 min mindful walk lo. Bas breath aur steps pe dhyan do."
+    },
+    {
+        "prompt": "Main overworked feel kar raha hoon",
+        "output": "Kaam ke beech breaks lena habit bana lo, warna burnout aa sakta hai."
+    },
+    {
+        "prompt": "Mujhe apne liye time nahi milta",
+        "output": "Apne calendar mein 'me time' ko bhi ek meeting ki tarah schedule karo."
+    },
+    {
+        "prompt": "Main apne din ka start kaise positive karu?",
+        "output": "Subah gratitude ke 3 points likho aur light stretching karo. Mood set ho jayega."
+    },
+    {
+        "prompt": "Main kaise relax rahu kaam ke baad?",
+        "output": "Ek warm bath, soft lighting aur favourite playlist ke saath relax karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main control lose kar raha hoon",
+        "output": "Slow down karo aur apni breath pe focus karo. Mind ko safe feel karwana pehla step hai."
+    },
+    {
+        "prompt": "Main apne mind ko blank kaise karu?",
+        "output": "Guided meditation ya nature sounds suno. Mind naturally light ho jaayega."
+    },
+    {
+        "prompt": "Main kaise handle karu jab mind race kar raha ho?",
+        "output": "Body scan meditation try karo, pair se shuru karke head tak dhyan le jao."
+    },
+    {
+        "prompt": "Main kaise apne mood swings manage karu?",
+        "output": "Daily routine set karo aur caffeine kam karo, mood stable rahega."
+    },
+    {
+        "prompt": "Mujhe har waqt chinta hoti hai",
+        "output": "Anxiety release ke liye slow belly breathing karo, pet ko inflate hote hue feel karo."
+    },
+    {
+        "prompt": "Main kaise apne mind ko busy rakhu?",
+        "output": "Ek creative hobby lo \u2014 painting, cooking, ya music. Mind happy rahega."
+    },
+    {
+        "prompt": "Main apne din ko kaise lighten karu?",
+        "output": "Ek light comedy show dekho ya funny videos. Laughter stress melt kar deta hai."
+    },
+    {
+        "prompt": "Main bohot heavy feel kar raha hoon emotionally",
+        "output": "Apni feelings likho aur phir ek trusted friend ke saath share karo."
+    },
+    {
+        "prompt": "Main apne anger ko kaise release karu?",
+        "output": "Punching pillow ya fast walking se anger energy release hoti hai."
+    },
+    {
+        "prompt": "Mujhe apni heartbeat fast lag rahi hai stress se",
+        "output": "Box breathing try karo \u2014 4 inhale, 4 hold, 4 exhale, 4 hold."
+    },
+    {
+        "prompt": "Main bohot pressure me hoon",
+        "output": "Thoda sa back straight karo, deep breath lo, aur apne tasks ek ek karke karo."
+    },
+    {
+        "prompt": "Main relax nahi kar paa raha",
+        "output": "Progressive muscle relaxation aur calming tea try karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab mere khilaaf hai",
+        "output": "Is feeling ko validate karo, phir apne safe space mein kuch calming karo."
+    },
+    {
+        "prompt": "Main apne stress triggers kaise identify karu?",
+        "output": "Ek stress diary rakho aur note karo kis situation me stress zyada hota hai."
+    },
+    {
+        "prompt": "Mera mind bohot scattered hai",
+        "output": "To-do list banao aur pehle easy tasks complete karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main productive nahi hoon stress ki wajah se",
+        "output": "Small goals set karo aur unhe complete karke self-confidence boost karo."
+    },
+    {
+        "prompt": "Main apne liye boundaries kaise set karu relaxation ke liye?",
+        "output": "Apne relax time ko non-negotiable banao, jaise ek important meeting."
+    },
+    {
+        "prompt": "Aaj kaam ke pressure se dimag bhaari lag raha hai",
+        "output": "Thoda break lo, deep breaths lo aur apne liye ek cup chai ya coffee banao. Chhoti si pause bhi mind ko fresh kar deti hai."
+    },
+    {
+        "prompt": "Raat ko neend nahi aati stress ke wajah se",
+        "output": "Sone se pehle light stretch ya meditation try karo, aur phone screen avoid karo taaki mind relax ho sake."
+    },
+    {
+        "prompt": "Dil bahut ghabra raha hai aaj",
+        "output": "Deep breathing karo \u2014 4 second inhale, 4 second hold, 6 second exhale. Ye anxiety kam karne me madad karta hai."
+    },
+    {
+        "prompt": "Kaam ka load sambhalna mushkil ho raha hai",
+        "output": "Tasks ko chhote-chhote steps me tod lo, aur beech me short breaks lo. Isse energy stable rehti hai."
+    },
+    {
+        "prompt": "Mera mood down hai aaj",
+        "output": "Kisi dost ya family se casually baat karo, thoda music suno \u2014 social connection mood ko uplift karta hai."
+    },
+    {
+        "prompt": "Main kaafi anxious feel kar raha hoon",
+        "output": "Anxiety ke waqt apne aas-paas ke 5 cheezein dekho, 4 touch karo, 3 suno, 2 smell karo, 1 taste karo \u2014 ye grounding technique kaafi help karti hai."
+    },
+    {
+        "prompt": "Kal ka important presentation hai aur tension ho raha hai",
+        "output": "Presentation se pehle apne points revise karo aur 5 minute mindful breathing karo \u2014 tumhara focus sharp ho jayega."
+    },
+    {
+        "prompt": "Mujhe relax karne ka koi easy way batao",
+        "output": "Ek simple tarika hai \u2014 apni favourite music lagao, aankhein band karo, aur sirf suron par dhyaan do."
+    },
+    {
+        "prompt": "Kaam ke beech thoda overwhelmed ho gaya",
+        "output": "Ek minute ke liye chair se uth ke thoda walk karo, paani piyo aur fresh air lo."
+    },
+    {
+        "prompt": "Main overthinking se pareshaan hoon",
+        "output": "Overthinking aate hi apne thoughts likho aur paper fold karke rakh do \u2014 mann halka lagega."
+    },
+    {
+        "prompt": "Mujhe apne mind ko calm karna hai",
+        "output": "Soft instrumental music aur slow breathing ka combo try karo, ye mind ko instantly relax karta hai."
+    },
+    {
+        "prompt": "Mere sar me dard hai stress ke wajah se",
+        "output": "Thoda neck aur shoulder stretch karo, paani piyo aur 5 minute eyes close karke relax karo."
+    },
+    {
+        "prompt": "Main office se thoda burn out feel kar raha hoon",
+        "output": "Weekend me apne liye self-care activity plan karo, chahe wo movie ho, walk ho ya cooking."
+    },
+    {
+        "prompt": "Mujhe lagta hai main thoda break deserve karta hoon",
+        "output": "Bilkul! Break lena productivity ke liye zaroori hai. Apne liye guilt-free pause lo."
+    },
+    {
+        "prompt": "Aaj subah se ekdum restless hoon",
+        "output": "10 deep breaths lo aur ek chhoti mindfulness exercise karo \u2014 sirf apne shwas pe dhyaan do."
+    },
+    {
+        "prompt": "Mujhe peaceful feel karna hai",
+        "output": "Koi quiet corner me jao, aankhein band karo aur apne saans ka rhythm suno."
+    },
+    {
+        "prompt": "Mujhe apne tension kam karne ka tarika chahiye",
+        "output": "Progressive muscle relaxation try karo \u2014 har muscle ko 5 second tight karo phir chhod do."
+    },
+    {
+        "prompt": "Kaam khatam nahi ho raha aur pressure badh raha hai",
+        "output": "Sab tasks ek saath mat karo, ek list banao aur priority ke hisaab se chalo."
+    },
+    {
+        "prompt": "Dil bahut udaas hai",
+        "output": "Apni favourite feel-good playlist lagao aur thoda dance ya movement karo."
+    },
+    {
+        "prompt": "Main kaafi chidhchida feel kar raha hoon",
+        "output": "Thoda door jaake fresh air lo, paani piyo aur slow, mindful walking karo."
+    },
+    {
+        "prompt": "Mujhe thoda apne aap se connect karna hai",
+        "output": "Journaling karo \u2014 apne thoughts likhne se clarity aur peace milti hai."
+    },
+    {
+        "prompt": "Stress ke wajah se appetite kharab ho gaya hai",
+        "output": "Light aur healthy snacks lo, apne meals skip mat karo."
+    },
+    {
+        "prompt": "Mujhe bas mind switch off karna hai",
+        "output": "White noise ya nature sounds suno, ye mind ko calm karte hain."
+    },
+    {
+        "prompt": "Main kaam ke baare me soch soch ke thak gaya",
+        "output": "Screen se break lo, thoda stretch karo aur ek glass paani piyo."
+    },
+    {
+        "prompt": "Dil me tension chal rahi hai",
+        "output": "Thoda slow breathing aur apne pet pe haath rakh ke saans ka feel lena try karo."
+    },
+    {
+        "prompt": "Anxiety ke wajah se haath thande ho rahe hain",
+        "output": "Hands ko rub karo aur warm drink lo \u2014 body ko warmth dene se mind relax hota hai."
+    },
+    {
+        "prompt": "Main kaafi irritable ho gaya hoon",
+        "output": "Thoda mindful pause lo \u2014 apne aas paas ke colours aur sounds observe karo."
+    },
+    {
+        "prompt": "Mujhe jaldi relax karna hai",
+        "output": "4-7-8 breathing technique try karo \u2014 4 sec inhale, 7 sec hold, 8 sec exhale."
+    },
+    {
+        "prompt": "Main bahut overworked feel kar raha hoon",
+        "output": "Thoda light stretching karo aur paani piyo, phir apna workload reassess karo."
+    },
+    {
+        "prompt": "Aaj ka din heavy lag raha hai",
+        "output": "Ek short gratitude list likho \u2014 jo chhoti chhoti cheezein aaj achhi hui unka note lo."
+    },
+    {
+        "prompt": "Mujhe calm rehne ka daily habit chahiye",
+        "output": "Roz 5 minute deep breathing aur thoda stretching apni routine me add karo."
+    },
+    {
+        "prompt": "Mujhe apna mind divert karna hai",
+        "output": "Ek short creative activity karo \u2014 drawing, doodling, cooking, kuch bhi."
+    },
+    {
+        "prompt": "Mere thoughts bahut scattered hain",
+        "output": "Pomodoro timer use karo \u2014 25 min kaam, 5 min break. Focus improve hota hai."
+    },
+    {
+        "prompt": "Main kaafi thaka hua feel kar raha hoon",
+        "output": "Light music lagao aur 10 min eyes closed rest lo."
+    },
+    {
+        "prompt": "Mujhe self-care ideas chahiye",
+        "output": "Bubble bath, nature walk, journaling ya favourite show \u2014 jo tumhe sukoon de."
+    },
+    {
+        "prompt": "Tension ke wajah se neend disturb ho rahi hai",
+        "output": "Sone se pehle phone side rakh do, dim light lagao aur deep breaths lo."
+    },
+    {
+        "prompt": "Main kaafi lonely feel kar raha hoon",
+        "output": "Ek dost ko call karo ya group activity me join ho jao."
+    },
+    {
+        "prompt": "Mujhe relax karne ka quick hack batao",
+        "output": "5 deep breaths aur ek chhoti smile \u2014 instantly mood uplift hota hai."
+    },
+    {
+        "prompt": "Main apne aap par pressure feel kar raha hoon",
+        "output": "Apne expectations realistic rakho, ek din me sab kuch possible nahi hota."
+    },
+    {
+        "prompt": "Aaj motivation low hai",
+        "output": "Chhota sa doable task choose karo aur complete karo \u2014 achievement se energy aayegi."
+    },
+    {
+        "prompt": "Main current situation ko handle nahi kar pa raha",
+        "output": "Step back lo, situation ko small parts me tod ke dekhna shuru karo."
+    },
+    {
+        "prompt": "Mujhe bas relax feel karna hai abhi",
+        "output": "Ek glass paani piyo, thoda stretch karo aur apna favourite song suno."
+    },
+    {
+        "prompt": "Stress se chest tight feel ho rahi hai",
+        "output": "Deep belly breathing karo \u2014 inhale stomach out, exhale stomach in."
+    },
+    {
+        "prompt": "Main zyada soch ke thak gaya hoon",
+        "output": "Apne mind ko light activity me lagao jaise puzzle ya painting."
+    },
+    {
+        "prompt": "Aaj mera mood off hai",
+        "output": "Apne liye ek chhoti si treat banao, jaise favourite snack ya chai."
+    },
+    {
+        "prompt": "Mujhe apni energy recharge karni hai",
+        "output": "Ek short nap lo ya nature ke beech walk karo."
+    },
+    {
+        "prompt": "Mujhe apne aap ko positive feel karwana hai",
+        "output": "3 positive affirmations bolo jo tumhe inspire karein."
+    },
+    {
+        "prompt": "Main kaafi mentally drained hoon",
+        "output": "Thoda meditation ya guided relaxation audio suno."
+    },
+    {
+        "prompt": "Mujhe lagta hai mera mind raat ko off switch nahi hota",
+        "output": "Bilkul relatable hai. Chalo ek wind-down ritual set karein: 10 minute lights dim, kal ke 3 chhote tasks likh lo, phir 6 slow breaths (inhale 4, exhale 6). Body ko signal milta hai ki ab relax ka time hai."
+    },
+    {
+        "prompt": "News dekh ke anxiety badh gayi hai",
+        "output": "Thoda media break lo \u2014 abhi 30 minute screens se door, phir din me sirf 2 short news slots rakho. 5-4-3-2-1 grounding try karo: 5 cheezein dekho, 4 touch karo, 3 suno, 2 smell, 1 taste."
+    },
+    {
+        "prompt": "Stress me mere shoulders hamesha tight ho jate hain",
+        "output": "Gentle shoulder rolls karo \u2014 10 forward, 10 backward \u2014 phir neck side stretches aur jaw ko softly unclench karo. Saath me exhale ko thoda lamba rakho (inhale 4, exhale 6)."
+    },
+    {
+        "prompt": "Crowded places me ghabrahat hoti hai",
+        "output": "Apne pairon ke neeche zameen feel karo, 4-4-4-4 box breathing karo, aur ek visual anchor choose karo (jaise ek board ya wall pattern). Agar possible ho to thoda side me khade ho jao aur slow sips of water lo."
+    },
+    {
+        "prompt": "Kabhi kabhi bina wajah guilt feel hota hai",
+        "output": "Self-compassion try karo: khud se pucho, \u2018Agar mera dost aise feel karta to main kya bolta?\u2019 1 gentle sentence likho, phir 3 realistic actions choose karo (jaise short walk, hydration, 10-minute declutter) taaki mind lighter ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi kaafi achha nahi ho paunga",
+        "output": "Har insan apne hisaab se unique aur valuable hai. Chhote chhote wins ko celebrate karo, chahe woh kitne bhi small ho. Yeh confidence banane ka pehla step hota hai."
+    },
+    {
+        "prompt": "Main apne aap par trust nahi kar pata",
+        "output": "Self-trust banane ke liye daily ek chhota promise khud se karo aur usse pura karo. Jaise 5 minute walk ya 2 glass extra water peena."
+    },
+    {
+        "prompt": "Logo ke saamne bolne se ghabraata hoon",
+        "output": "Practice chhoti gatherings me shuru karo, mirror ke saamne ya phone record karke bolne ki aadat daalo. Gradually confidence aayega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha galti karta hoon",
+        "output": "Galtiyan growth ka hissa hoti hain. Har galti se ek lesson note karo, taaki next time tum aur strong bano."
+    },
+    {
+        "prompt": "Main apni appearance se khush nahi hoon",
+        "output": "Apne positive features par focus karo. Roz mirror me apne baare me ek achhi baat bolo \u2014 dheere dheere self-image improve hoti hai."
+    },
+    {
+        "prompt": "Main hamesha dusron se compare karta hoon",
+        "output": "Apni journey ko apne pace pe measure karo. Comparisons se sirf pressure badhta hai \u2014 apne goals aur progress pe dhyan do."
+    },
+    {
+        "prompt": "Mujhe lagta hai koi meri value nahi karta",
+        "output": "Apni value tumhe khud define karni hai, dusron ki approval pe nahi. Apne strengths likh lo aur unhe roz padho."
+    },
+    {
+        "prompt": "Main apne achievements ko ignore kar deta hoon",
+        "output": "Har chhoti achievement ka note banao, chahe woh ek din time pe uthna hi kyun na ho. Yeh self-worth boost karta hai."
+    },
+    {
+        "prompt": "Main dusron ki opinion se bohot affect hota hoon",
+        "output": "Dusron ka opinion tumhare control me nahi, lekin apni soch tumhare control me hai. Apne values pe stand lo."
+    },
+    {
+        "prompt": "Main new situations me awkward feel karta hoon",
+        "output": "Pehle se thoda prepare ho jao, ek do open-ended questions ya topics ready rakho. Yeh social ease laata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main zyada capable nahi hoon",
+        "output": "Roz ek chhota skill seekhne ka target rakho. Knowledge aur practice se hi capability grow hoti hai."
+    },
+    {
+        "prompt": "Mujhe compliments accept karne me problem hoti hai",
+        "output": "Next time koi compliment de to simple \u2018Thank you\u2019 bolke smile karo. Dheere dheere tum accept karna seekh jaoge."
+    },
+    {
+        "prompt": "Main hamesha apne flaws pe focus karta hoon",
+        "output": "Balance banane ke liye flaws ke saath apne 3 strengths bhi likho. Yeh mindset ko positive banata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri mehnat kaafi nahi hai",
+        "output": "Effort ko measure karna outcome se alag hota hai. Apni dedication pe focus rakho, results apne time pe aayenge."
+    },
+    {
+        "prompt": "Main apne aap pe proud feel nahi karta",
+        "output": "Roz ek kaam identify karo jiske liye tum khud ko shabaashi de sako. Chhote steps se hi pride banta hai."
+    },
+    {
+        "prompt": "Mujhe rejection ka darr lagta hai",
+        "output": "Rejection ko learning ka part samjho. Har \u2018no\u2019 tumhe ek better opportunity ke paas le jaata hai."
+    },
+    {
+        "prompt": "Main apni strengths pe doubt karta hoon",
+        "output": "Apne past ke 3 moments yaad karo jab tumne challenge overcome kiya. Yeh tumhare andar ki strength ka proof hai."
+    },
+    {
+        "prompt": "Main dusron ke praise ka wait karta hoon",
+        "output": "Apne liye self-praise habit banao. Roz apne effort ke liye khud ko appreciate karo."
+    },
+    {
+        "prompt": "Mujhe apne decisions pe bharosa nahi hota",
+        "output": "Chhoti choices khud lo aur unpe stand karo. Decision-making ek muscle hai \u2014 jitna use karoge, utni strong hogi."
+    },
+    {
+        "prompt": "Main apni abilities underestimate karta hoon",
+        "output": "Ek skill choose karo aur usme consistent practice karo. Progress tumhe apne potential ka real feel dilayegi."
+    },
+    {
+        "prompt": "Mujhe lagta hai main boring hoon",
+        "output": "Apni hobbies explore karo, naye activities try karo. Self-discovery se hi interestingness aati hai."
+    },
+    {
+        "prompt": "Main apne goals se jaldi give up kar deta hoon",
+        "output": "Goals ko chhote milestones me tod lo, taaki progress manageable lage. Har milestone celebrate karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kuch achieve nahi kar paunga",
+        "output": "Start small \u2014 ek simple daily target set karo. Achievement ka momentum confidence banata hai."
+    },
+    {
+        "prompt": "Main apne comfort zone se bahar nahi ja pata",
+        "output": "Roz ek chhoti uncomfortable cheez try karo. Gradually comfort zone expand hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sabke peeche hoon",
+        "output": "Apni race apne pace pe hoti hai. Focus apni growth pe rakho, competition sirf self-improvement ke saath karo."
+    },
+    {
+        "prompt": "Main apne aap ko motivate nahi kar pata",
+        "output": "Apne why ko likho \u2014 kyun tum goal achieve karna chahte ho. Motivation tab strong hoti hai jab reason clear ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main failure hoon",
+        "output": "Failure ek step hai, full stop nahi. Har setback ek lesson deta hai jo tumhe agla step better lene me madad karega."
+    },
+    {
+        "prompt": "Main apne aap ko express karne me weak hoon",
+        "output": "Writing ya voice notes ke through apne thoughts express karna shuru karo. Confidence yahan se build hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri mehnat ko koi notice nahi karta",
+        "output": "Apne effort ka record rakho aur apne liye pride feel karo. External validation ke bina bhi worth hoti hai."
+    },
+    {
+        "prompt": "Main self-love practice nahi karta",
+        "output": "Roz ek self-care ritual banao \u2014 chahe woh tea break ho, music sunna ho ya walk. Yeh self-worth ko nurture karta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main smart nahi hoon",
+        "output": "Smartness sirf academics se measure nahi hoti. Apne problem-solving, empathy aur creativity pe dhyan do."
+    },
+    {
+        "prompt": "Main apne voice ko important nahi samajhta",
+        "output": "Apne opinions likho aur safe space me share karo. Dheere dheere tumhara voice strong hoga."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kuch naya try nahi kar sakta",
+        "output": "Ek chhota low-risk experiment karo. Jab tum apne aap ko prove karte ho ki tum try kar sakte ho, confidence grow hota hai."
+    },
+    {
+        "prompt": "Main negative feedback se hurt ho jata hoon",
+        "output": "Feedback ko filter karo \u2014 useful points le lo, baaki ignore karo. Har feedback tumhara poora truth nahi hota."
+    },
+    {
+        "prompt": "Mujhe apne ideas share karne me shyness hoti hai",
+        "output": "Safe friends ya groups me pehle share karo. Jab tum positive response dekhoge, shyness kam hogi."
+    },
+    {
+        "prompt": "Main apni worth ko kaam se measure karta hoon",
+        "output": "Tumhari worth kaam se zyada hai. Relationships, kindness aur resilience bhi tumhari value ka hissa hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main inspire nahi kar sakta",
+        "output": "Apne journey ke chhote wins share karo. Tum jaane ya na jaane, kisi ke liye motivation ban sakte ho."
+    },
+    {
+        "prompt": "Main apne past mistakes pe stuck hoon",
+        "output": "Past ko acknowledge karke usse lesson lo, phir us page ko close karo. Tumhara future open hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kaafi talented nahi hoon",
+        "output": "Har insaan ke paas unique qualities hoti hain. Apne strong points likho aur unhe celebrate karo, chaahe wo kitne bhi chhote ho."
+    },
+    {
+        "prompt": "Main apne aap par doubt karta hoon",
+        "output": "Self-doubt normal hai, lekin apne achievements yaad karo. Har din ek chhota kaam complete karke confidence build hota hai."
+    },
+    {
+        "prompt": "Logo ke saamne bolne me darr lagta hai",
+        "output": "Small practice se shuru karo \u2014 mirror ke saamne bolne ka try karo aur phir slowly trusted logon ke saamne."
+    },
+    {
+        "prompt": "Main apne looks se khush nahi hoon",
+        "output": "Apne appearance ke bajaye apne actions aur kindness par focus karo. Self-care se natural confidence aata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha fail ho jaunga",
+        "output": "Failure ek step hota hai learning ka. Har galti ko ek lesson samajh ke aage badho."
+    },
+    {
+        "prompt": "Main apne aap ko compare karta rehta hoon",
+        "output": "Comparison se sirf stress badhta hai. Apni journey par focus karo aur apne progress ko track karo."
+    },
+    {
+        "prompt": "Main confident feel nahi karta interviews me",
+        "output": "Preparation aur practice confidence ka base hai. Mock interviews karo aur apne answers record karke review karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe pasand nahi karte",
+        "output": "Sabko please karna possible nahi. Jo log aapki value samajhte hain, unhi par apna energy lagao."
+    },
+    {
+        "prompt": "Main apne decisions par bharosa nahi kar pata",
+        "output": "Chhote chhote decisions lene ki habit daalo. Time ke saath decision-making skill strong ho jayegi."
+    },
+    {
+        "prompt": "Mujhe lagta hai main boring hoon",
+        "output": "Har insaan ke paas apna charm hota hai. Apne hobbies explore karo aur unhe confidently share karo."
+    },
+    {
+        "prompt": "Main apne ideas share karne se ghabrata hoon",
+        "output": "Safe space me ideas share karna start karo. Jaise jaise feedback milega, confidence grow hoga."
+    },
+    {
+        "prompt": "Logo ke saamne galti karne se sharm aati hai",
+        "output": "Galti sabse hoti hai. Usse seekhna hi aapko strong banata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi perfect nahi ho sakta",
+        "output": "Perfection ek illusion hai. Progress aur effort zyada important hai."
+    },
+    {
+        "prompt": "Main apne aap ko underestimate karta hoon",
+        "output": "Har week ek chhota challenge set karo aur complete karo. Ye habit self-belief ko boost karegi."
+    },
+    {
+        "prompt": "Main apne aap se khush nahi hoon",
+        "output": "Daily gratitude list banao \u2014 apne bare me 3 positive cheezein likho."
+    },
+    {
+        "prompt": "Main apne past failures se aage nahi badh pa raha",
+        "output": "Past sirf ek chapter hai. Aaj ka din naye chapter ka start ho sakta hai."
+    },
+    {
+        "prompt": "Main apne achievements ko ignore kar deta hoon",
+        "output": "Har achievement, chhoti ya badi, likho aur kabhi kabhi review karo. Ye self-worth ko remind karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha dusro se peeche hoon",
+        "output": "Apni journey unique hai. Dusro ka pace aapke success ko define nahi karta."
+    },
+    {
+        "prompt": "Mujhe apne comfort zone se nikalne me darr lagta hai",
+        "output": "Ek chhota step outside comfort zone daily lo. Dheere dheere fear kam hoga."
+    },
+    {
+        "prompt": "Main confident feel nahi karta photos me",
+        "output": "Photos ek moment capture karti hain, na ki aapka poora personality. Apne smile par focus karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi leader nahi ban paunga",
+        "output": "Leadership ek skill hai jo practice se aati hai. Chhote group activities lead karna start karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main creative nahi hoon",
+        "output": "Creativity har kisi me hoti hai. Naye hobbies try karo aur apne ideas ko express karo."
+    },
+    {
+        "prompt": "Mujhe apni voice pasand nahi",
+        "output": "Apni voice ko apnana seekho. Audio record karke suno aur dheere dheere adapt karo."
+    },
+    {
+        "prompt": "Main apne kaam ko underestimate karta hoon",
+        "output": "Har kaam jo aap karte ho, kisi ke liye valuable hota hai. Apne impact ko samjho."
+    },
+    {
+        "prompt": "Main apne mind me negative self-talk karta hoon",
+        "output": "Jab bhi negative thought aaye, uska opposite positive statement likho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi confident speaker nahi ban paunga",
+        "output": "Public speaking ek skill hai. Start small aur slowly apna audience size badhao."
+    },
+    {
+        "prompt": "Mujhe lagta hai main life me kuch achieve nahi kar raha",
+        "output": "Apni small wins count karo. Wo hi milke big success banti hain."
+    },
+    {
+        "prompt": "Main apne talents ko showcase karne se ghabrata hoon",
+        "output": "Apne close circle me talents dikhana start karo, phir dheere social media ya events me."
+    },
+    {
+        "prompt": "Main apne efforts ko value nahi deta",
+        "output": "Effort appreciation bhi zaroori hai. Khud ko credit dena habit banao."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi dusro jitna smart nahi ho sakta",
+        "output": "Smartness ka matlab sirf academics nahi hota. Emotional intelligence bhi important hai."
+    },
+    {
+        "prompt": "Main apni skills par doubt karta hoon",
+        "output": "Daily skill practice se confidence aata hai. Consistency hi key hai."
+    },
+    {
+        "prompt": "Main apne appearance par zyada critical hoon",
+        "output": "Self-acceptance ka matlab flaws ke saath apne aap ko pyar karna."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha background me hi rahunga",
+        "output": "Step forward lene ka courage build karo. Har chhoti visibility ka moment kaam aata hai."
+    },
+    {
+        "prompt": "Main apni qualities ko ignore karta hoon",
+        "output": "Apne friends se poochho wo aap me kya admire karte hain. Ye boost karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi confident nahi ho paunga",
+        "output": "Confidence ek habit hai, gift nahi. Roz thoda practice karo."
+    },
+    {
+        "prompt": "Main apni boundaries set nahi kar pata",
+        "output": "Healthy boundaries confidence ka part hain. Chhote se 'no' se start karo."
+    },
+    {
+        "prompt": "Main apne strengths ko underestimate karta hoon",
+        "output": "Strength journal banao \u2014 jab bhi kuch accha karo, likho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main deserve nahi karta success",
+        "output": "Aapki mehnat ka phal aap deserve karte ho. Self-worth ko accept karo."
+    },
+    {
+        "prompt": "Logon se milte waqt mujhe lagta hai main boring hoon",
+        "output": "Har insaan apni unique kahani leke aata hai, aur tumhari bhi apni chamak hai. Chhoti-chhoti personal stories share karna start karo \u2014 log tumhari authenticity ko pasand karenge."
+    },
+    {
+        "prompt": "Main apne ideas meeting me share nahi karta",
+        "output": "Shuru me ek chhota point bolkar practice karo. Jaise-jaise tum apne ideas share karoge, tumhe lagega ki tumhara input valuable hai \u2014 aur confidence apne aap grow karega."
+    },
+    {
+        "prompt": "Selfies lete waqt lagta hai main photogenic nahi hoon",
+        "output": "Different lighting, angles aur natural expressions try karo. Kabhi-kabhi confidence camera ke samne comfortable hone se aata hai, na ki perfect lagne se."
+    },
+    {
+        "prompt": "Log meri English ka mazaak banate hain",
+        "output": "Language tumhari value define nahi karti. Roz thoda practice karo, lekin apne strengths pe bhi dhyan do. Tumhara respect tumhari skills aur character se aata hai."
+    },
+    {
+        "prompt": "Meri dost mujhse baat nahi kar rahi, samajh nahi aa raha kyun",
+        "output": "Ho sakta hai uske life me kuch chal raha ho. Ek simple message bhejo, 'Main tumhari kami mehsoos kar raha hoon, baat karoge?' \u2014 yeh honest aur caring hota hai."
+    },
+    {
+        "prompt": "Main apne partner pe trust nahi kar pa raha",
+        "output": "Trust rebuild karne me waqt lagta hai. Chhoti-chhoti transparency ki steps lo, jaise daily check-ins aur clear communication."
+    },
+    {
+        "prompt": "Mujhe lagta hai main social gatherings me awkward lagta hoon",
+        "output": "Shuru me ek-do logon se deep baat karo instead of sab ke saath chhota talk. Dheere-dheere tumhara comfort zone grow karega."
+    },
+    {
+        "prompt": "Mere parents meri baat nahi samajhte",
+        "output": "Ek calm moment choose karke apni feelings share karo. Jab dono sides shant hote hain, baat zyada constructive hoti hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere doston ne mujhe ignore karna shuru kar diya hai",
+        "output": "Direct poochhna best hota hai. Kabhi-kabhi misunderstandings sirf ek honest conversation se clear ho jaati hain."
+    },
+    {
+        "prompt": "Main apne relationship me emotionally drained feel karta hoon",
+        "output": "Apni boundaries clear karo aur self-care ko priority do. Healthy relationships mutual support pe based hote hain."
+    },
+    {
+        "prompt": "Mere partner ke saath arguments zyada ho rahe hain",
+        "output": "Ek 'cool down' time decide karo, jahan dono shant hokar baat karein. Heat me discussions usually productive nahi hote."
+    },
+    {
+        "prompt": "Main nayi friendship banane me hesitant hoon",
+        "output": "Chhote steps lo, jaise kisi group activity me join hona. Shared interests connections banane me easy banate hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne friends ke liye important nahi hoon",
+        "output": "Doston se apne thoughts share karo. Kabhi-kabhi unhe pata hi nahi hota ki tum aisa feel kar rahe ho."
+    },
+    {
+        "prompt": "Mujhe family gatherings me uncomfortable feel hota hai",
+        "output": "Apne comfort ke hisaab se involve ho. Agar thoda space lena zaroori ho, toh wo bhi theek hai."
+    },
+    {
+        "prompt": "Mere partner ko lagta hai main unko samajhta nahi",
+        "output": "Active listening practice karo \u2014 unki baat repeat karke confirm karo ki tumne sahi samjha."
+    },
+    {
+        "prompt": "Main apne dost ke saath baat karte hue easily offend ho jaata hoon",
+        "output": "Thoda pause leke socho ki unka intention kya tha. Har cheez personal nahi hoti."
+    },
+    {
+        "prompt": "Meri social anxiety bahut badh gayi hai",
+        "output": "Chhote-chhote exposures try karo \u2014 jaise coffee shop me order dena. Gradually confidence build hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main group chats me ignore ho jaata hoon",
+        "output": "Active participation karo, interesting topics laao. Kabhi-kabhi log busy hone ki wajah se respond nahi karte."
+    },
+    {
+        "prompt": "Main apne partner ke ex ke baare me insecure feel karta hoon",
+        "output": "Apni insecurities open tarike se share karo. Healthy partners tumhe reassure karte hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne relationship me zyada effort daal raha hoon",
+        "output": "Balance important hai. Calmly discuss karo ki dono sides se efforts kaise improve ho sakte hain."
+    },
+    {
+        "prompt": "Mere dost meri boundaries respect nahi karte",
+        "output": "Clear aur firm raho apni limits ke saath. Jo log care karte hain, wo samajh jaate hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe judge karte hain",
+        "output": "Zyada focus apne growth pe do. Log ka opinion hamesha change hota hai, tumhara self-worth nahi."
+    },
+    {
+        "prompt": "Mere office colleagues gossip karte hain mere baare me",
+        "output": "Professional raho aur unnecessary confrontations avoid karo. Apna kaam aur integrity tumhari pehchaan banayenge."
+    },
+    {
+        "prompt": "Main apne partner se apni feelings express nahi kar paata",
+        "output": "Likha hua note ya message bhejna try karo. Kabhi words likhne me zyada clarity hoti hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne best friend se door ho raha hoon",
+        "output": "Ek quality time plan karo \u2014 face-to-face milna bonds ko restore karta hai."
+    },
+    {
+        "prompt": "Mujhe trust issues hain due to past experiences",
+        "output": "Naye logon ko slowly samay do apni trust earn karne ka. Har koi past jaise nahi hota."
+    },
+    {
+        "prompt": "Main apne partner ke saath quality time nahi spend kar pa raha",
+        "output": "Small rituals create karo \u2014 jaise daily 15 min walk ya coffee time."
+    },
+    {
+        "prompt": "Mujhe apni dost ki success se jealousy ho rahi hai",
+        "output": "Jealousy ko inspiration me convert karo. Apne goals set karo aur unpe focus karo."
+    },
+    {
+        "prompt": "Meri friendship me communication kam ho gaya hai",
+        "output": "Initiative lo \u2014 ek casual 'kaise ho?' message kabhi kabhi bohot kaam karta hai."
+    },
+    {
+        "prompt": "Mujhe apne in-laws se baat karte awkward lagta hai",
+        "output": "Neutral topics choose karo \u2014 jaise food, movies, ya hobbies. Dheere-dheere comfort aayega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne relationship me taken for granted hoon",
+        "output": "Apne efforts highlight karo calmly. Kabhi log realize nahi karte jab tak hum batate nahi."
+    },
+    {
+        "prompt": "Mere dost group activities me mujhe invite nahi karte",
+        "output": "Apne interest openly share karo. Kabhi kabhi log assume karte hain ki tum busy ho."
+    },
+    {
+        "prompt": "Main arguments me apna point clear nahi kar paata",
+        "output": "Pehle apne points likh lo. Structured baat karne se clarity badh jaati hai."
+    },
+    {
+        "prompt": "Mujhe social media pe compare karna band nahi hota",
+        "output": "Social media detox lo kuch din ka. Apni real life ki wins pe focus karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere partner mujhe prioritize nahi karte",
+        "output": "Ek open conversation karo \u2014 shayad wo unaware ho tumhare feelings ke."
+    },
+    {
+        "prompt": "Mere friends hamesha late reply dete hain",
+        "output": "Logon ke busy schedules ka respect karo, lekin unse apni expectations share karo."
+    },
+    {
+        "prompt": "Main kisi se milne se pehle overthink karta hoon",
+        "output": "Thoda deep breathing karke jao. Focus iss pe rakho ki tum moment enjoy kar rahe ho."
+    },
+    {
+        "prompt": "Mujhe group discussions me lagta hai log meri baat ignore karte hain",
+        "output": "Apni voice confident tone me rakho aur short, impactful points do."
+    },
+    {
+        "prompt": "Main apne dost ke rude behavior se hurt hoon",
+        "output": "Directly batao ki unki baat tumhe hurt karti hai. Honest feedback healthy relationships ka part hai."
+    },
+    {
+        "prompt": "Mujhe apne relationship me appreciation nahi milti",
+        "output": "Apne partner ko bolo ki tumhara effort notice karna tumhare liye important hai."
+    },
+    {
+        "prompt": "Mujhe group me baithke baat karna mushkil lagta hai",
+        "output": "Pehle ek-do logon se baat start karo, phir dheere-dheere group me join ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe seriously nahi lete",
+        "output": "Apne tone me confidence layo aur apne kaam se consistency dikhao."
+    },
+    {
+        "prompt": "Main apne dost ke saath ek misunderstanding clear karna chahta hoon",
+        "output": "Calm environment choose karo aur apni side bina blame ke explain karo."
+    },
+    {
+        "prompt": "Mujhe apne partner ke saath awkward silence feel hota hai",
+        "output": "Koi fun activity plan karo jo dono ko pasand ho \u2014 silence naturally break ho jaayega."
+    },
+    {
+        "prompt": "Mere dost ne mujhe bina reason ignore kar diya",
+        "output": "Kabhi-kabhi log apni personal struggles me busy hote hain. Usse calmly message karo aur pucho ki sab theek hai \u2014 shayad woh share karna chahe."
+    },
+    {
+        "prompt": "Main apni partner ke saamne apni feelings express nahi kar pata",
+        "output": "Chhoti baaton se shuru karo, jaise ek compliment dena. Gradually tum comfortable ho jaoge apne emotions open karne me."
+    },
+    {
+        "prompt": "Mujhe lagta hai main toxic friendship me hoon",
+        "output": "Agar tum hamesha drained feel karte ho, boundaries set karna zaroori hai. Healthy relationships tumhe uplift karte hain, exhaust nahi."
+    },
+    {
+        "prompt": "Mere parents meri baat nahi samajhte",
+        "output": "Unse calmly baat karo aur apni feelings explain karo bina blame diye. Kabhi-kabhi patience ke saath repeat karna padta hai."
+    },
+    {
+        "prompt": "Mujhe apne dost par trust nahi ho raha",
+        "output": "Trust rebuild karne ke liye open communication aur consistent actions zaroori hote hain. Dheere-dheere chhoti baaton se shuru karo."
+    },
+    {
+        "prompt": "Meri best friend ne dusre group ke saath time spend karna shuru kar diya",
+        "output": "Dosti me space dena healthy hota hai. Tum bhi naye logon se milo, aur jab possible ho tab apne dost ke saath quality time spend karo."
+    },
+    {
+        "prompt": "Mere partner ka busy schedule hamare relationship ko affect kar raha hai",
+        "output": "Schedule ke beech chhote meaningful moments nikalna try karo, jaise good morning texts ya short calls."
+    },
+    {
+        "prompt": "Main apne dost se argument ke baad awkward feel kar raha hoon",
+        "output": "Ek simple message se shuru karo, jaise \u2018hey, can we talk?\u2019. Small step towards conversation bohot kuch heal kar sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main group me fit nahi ho raha",
+        "output": "Apne interests ke groups join karo jahan tum naturally connect feel kar sako. Tumhara comfort zone slowly expand hoga."
+    },
+    {
+        "prompt": "Mere dost ke jokes mujhe hurt karte hain",
+        "output": "Unhe calmly batao ki kaunse jokes tumhe hurt karte hain. True friends tumhari feelings ka respect karenge."
+    },
+    {
+        "prompt": "Mujhe party me awkward feel hota hai",
+        "output": "Ek close friend ke saath jao ya pehle se plan karo kis se baat karoge. Social settings me warm-up time lena normal hai."
+    },
+    {
+        "prompt": "Mere partner ko meri hobbies me interest nahi hai",
+        "output": "Alag interests hona normal hai. Balance yeh hai ki tum dono ek dusre ke passion ka respect karo."
+    },
+    {
+        "prompt": "Main apne dost ke bad decisions se pareshan hoon",
+        "output": "Advice do, lekin unke choices ka respect karo. Kabhi-kabhi best support bas present rehna hota hai."
+    },
+    {
+        "prompt": "Mere relative ka behaviour rude ho gaya hai",
+        "output": "Boundaries set karo aur unnecessary interactions avoid karo. Apni mental peace ko priority do."
+    },
+    {
+        "prompt": "Mujhe apne ex ke baare me sochna band nahi ho raha",
+        "output": "Apne focus ko hobbies aur naye experiences me lagao. Healing time leta hai, aur yeh normal hai."
+    },
+    {
+        "prompt": "Mujhe social media pe logon ka judgement affect karta hai",
+        "output": "Social media detox try karo aur apna time positive content me invest karo jo tumhe inspire kare."
+    },
+    {
+        "prompt": "Mere dost mere secrets dusron ko bata dete hain",
+        "output": "Aise logon se personal baatein share karna limit karo. Trust earn hota hai, force nahi hota."
+    },
+    {
+        "prompt": "Main apni partner ki family ke saath adjust nahi kar paa raha",
+        "output": "Mutual respect aur patience se relationship improve ho sakta hai. Chhoti positive interactions build karo."
+    },
+    {
+        "prompt": "Mujhe apne dost ke success se jealousy feel ho rahi hai",
+        "output": "Jealousy normal hai, lekin apne goals pe focus karo. Unki success ko motivation me badlo."
+    },
+    {
+        "prompt": "Mujhe social events attend karte waqt stress hota hai",
+        "output": "Short visits se shuru karo aur gradually apna time badhao. Har event me active rehna zaroori nahi."
+    },
+    {
+        "prompt": "Mere partner mujhe ignore karte hain jab main upset hota hoon",
+        "output": "Apni feelings clearly express karo, bina blame kiye. Healthy relationships me communication key hota hai."
+    },
+    {
+        "prompt": "Main apne dost ki expectations poori nahi kar paa raha",
+        "output": "Apni limits honestly batao. True friendship mutual understanding pe based hoti hai."
+    },
+    {
+        "prompt": "Mere dost ke naye friends mujhe uncomfortable feel karvate hain",
+        "output": "Apne dost se open baat karo. Shayad tum dono ka balance nikal sake."
+    },
+    {
+        "prompt": "Mujhe apne relationship me appreciation nahi mil raha",
+        "output": "Apne partner se openly baat karo ki tumhe valued feel karna kitna important hai."
+    },
+    {
+        "prompt": "Main social gatherings me conversation start nahi kar pata",
+        "output": "Simple questions se shuru karo jaise \u2018aap kaise hain?\u2019. Small talk se rapport build hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri dosti ek tarfa ho gayi hai",
+        "output": "Observe karo ki tumhe consistently support mil raha hai ya nahi. Balance zaroori hai."
+    },
+    {
+        "prompt": "Mujhe relationship me compromise karna difficult lagta hai",
+        "output": "Compromise ka matlab apna loss nahi, balance find karna hai jo dono ko suit kare."
+    },
+    {
+        "prompt": "Main apne partner ko surprise dena chahta hoon",
+        "output": "Unke interests dhyan me rakhkar chhota thoughtful gesture plan karo."
+    },
+    {
+        "prompt": "Mujhe apne friends se doori feel ho rahi hai",
+        "output": "Reconnect karne ke liye ek friendly message ya call se shuru karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main clingy ban gaya hoon",
+        "output": "Apni hobbies aur self-time increase karo. Healthy relationships me independence important hai."
+    },
+    {
+        "prompt": "Mujhe apne boss ke saath communication me problem ho rahi hai",
+        "output": "Clear aur concise baat karna try karo, aur important points likh lo pehle."
+    },
+    {
+        "prompt": "Mere partner meri boundaries respect nahi karte",
+        "output": "Firmly communicate karo ki boundaries kyun important hain. Respect mutual hota hai."
+    },
+    {
+        "prompt": "Mujhe new people se milte waqt anxiety hoti hai",
+        "output": "Shuru me ek ya do logon se baat karo. Dheere-dheere comfort zone expand karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne relationship me taken for granted hoon",
+        "output": "Apne partner se calmly discuss karo ki tumhe appreciation ki zaroorat hai."
+    },
+    {
+        "prompt": "Mere dost mujhe plans me include nahi karte",
+        "output": "Unse directly pucho ki kya chal raha hai. Sometimes miscommunication hota hai."
+    },
+    {
+        "prompt": "Mujhe apne dost ke jokes hurt karte hain par main bol nahi pata",
+        "output": "Apne dost se private me baat karo. Clear communication se misunderstandings kam hoti hain."
+    },
+    {
+        "prompt": "Mere partner hamare future ke baare me discuss nahi karte",
+        "output": "Plan banane ke liye honest conversation zaroori hai. Tumhe bhi apne expectations share karne chahiye."
+    },
+    {
+        "prompt": "Mujhe logon ke beech apni opinion rakhna mushkil lagta hai",
+        "output": "Small discussions me practice karo. Slowly confidence aayega."
+    },
+    {
+        "prompt": "Mujhe apne relationship me trust issues ho rahe hain",
+        "output": "Trust rebuild karna patience aur consistent actions se possible hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere andar se energy khatam ho gayi hai",
+        "output": "Main samajh sakta hoon yeh kitna heavy lagta hoga. Aaj ke din bas ek chhota kaam choose karo aur usse complete karo \u2014 chhoti victories bhi bohot powerful hoti hain."
+    },
+    {
+        "prompt": "Subah uthne ka mann hi nahi karta",
+        "output": "Aisa lagna bilkul normal hai jab mind thak chuka ho. Subah ek cheez plan karo jo tumhe thoda sa bhi accha feel kara sake, jaise sunlight me 5 minute baithna."
+    },
+    {
+        "prompt": "Har din same dull lagta hai",
+        "output": "Routine ke beech ek chhota sa naya element add karo, jaise ek naya song sunna ya naye route se walk pe jana. Yeh chhoti changes mood ko thoda lift kar sakti hain."
+    },
+    {
+        "prompt": "Mujhe kuch achieve karne ka motivation nahi milta",
+        "output": "Motivation kabhi instant nahi hoti, chhoti action se aati hai. Bas ek chhoti step lo, chahe woh simple kaam hi kyun na ho."
+    },
+    {
+        "prompt": "Lagta hai main kisi kaam ka nahi hoon",
+        "output": "Tumhari value tumhare kaam se nahi, tumhare hone se hai. Tumhare paas unique experiences aur qualities hain jo sirf tum de sakte ho."
+    },
+    {
+        "prompt": "Har cheez se interest khatam ho gaya hai",
+        "output": "Jab dil kisi cheez me nahi lagta, tab ek safe aur small activity choose karo jo tum pehle enjoy karte the \u2014 bina pressure ke try karo."
+    },
+    {
+        "prompt": "Main logo se door rehna chahata hoon",
+        "output": "Thoda space lena theek hai, lekin completely isolate mat ho. Ek dost ko bas ek short text bhej do \u2014 connection slowly wapas aayega."
+    },
+    {
+        "prompt": "Main hamesha thakawat mehsoos karta hoon",
+        "output": "Body aur mind dono rest deserve karte hain. Apne sleep schedule ko thoda fix karo aur hydration pe dhyan do \u2014 yeh mood pe bhi impact karta hai."
+    },
+    {
+        "prompt": "Mujhe future se darr lagta hai",
+        "output": "Abhi sirf aaj pe focus karo. Future ki tension ko thoda side me rakhkar ek din ek step pe concentrate karo."
+    },
+    {
+        "prompt": "Main bas bed me rehna chahata hoon",
+        "output": "Kuch din body ko rest dena theek hai, lekin apne liye ek small reason banake uthna try karo, jaise balcony me fresh air lena."
+    },
+    {
+        "prompt": "Mujhe kuch feel hi nahi hota",
+        "output": "Numbness bhi ek sign hai ki tumhara mind overload me hai. Gentle activities jaise warm shower, soft music, ya journaling help kar sakte hain."
+    },
+    {
+        "prompt": "Har din bohot slow lagta hai",
+        "output": "Apne din ko chhoti-chhoti parts me divide karo. Ek task complete karo, phir ek chhoti break lo \u2014 isse pace manageable lagta hai."
+    },
+    {
+        "prompt": "Main zyada sochta hoon aur bas udas rehta hoon",
+        "output": "Overthinking ke time ek grounding technique try karo \u2014 5 cheeze dekho, 4 touch karo, 3 suno, 2 smell karo, 1 taste karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai koi mujhe samajhta nahi",
+        "output": "Yeh bohot akela kar sakta hai. Kabhi-kabhi likh ke share karna asaan hota hai, ek trusted dost ko apni feelings message karo."
+    },
+    {
+        "prompt": "Main apne upar gussa rehta hoon",
+        "output": "Apne aap se naraz rehna natural hai, lekin thoda self-compassion practice karo. Apne aap se waise baat karo jaise ek dost se karte ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai kuch bhi behtar nahi hoga",
+        "output": "Aisa lagna normal hai jab hum stuck hote hain, lekin change small steps se shuru hota hai. Aaj ek chhoti positive action lo."
+    },
+    {
+        "prompt": "Mere dimaag me bas negative thoughts hote hain",
+        "output": "Negative thoughts ko challenge karo \u2014 likho aur unke against ek realistic positive thought likhne ki practice karo."
+    },
+    {
+        "prompt": "Main apne aap se disappoint hoon",
+        "output": "Self-disappointment ko thoda soften karo. Tumne apne circumstances me best kiya hoga \u2014 apne efforts ko acknowledge karo."
+    },
+    {
+        "prompt": "Har waqt ro lene ka mann karta hai",
+        "output": "Crying release deta hai. Agar feel hota hai toh ro lena theek hai, phir ek calming activity karo jaise warm drink lena."
+    },
+    {
+        "prompt": "Main apne past se bahar nahi aa pa raha",
+        "output": "Past ki memories strong hoti hain, lekin tum ab safe ho. Current moment me ek cheez notice karo jo acchi hai."
+    },
+    {
+        "prompt": "Main apne kaam pe focus nahi kar pa raha",
+        "output": "Focus ke liye chhote time blocks use karo, jaise 10 min ka timer. Pressure kam hoga aur thoda progress hoga."
+    },
+    {
+        "prompt": "Main hamesha guilt mehsoos karta hoon",
+        "output": "Guilt ko thoda reframe karo \u2014 apne mistakes se seekhna growth ka part hai, punishment ka nahi."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri life ka koi purpose nahi hai",
+        "output": "Purpose chhoti daily joys me bhi milta hai. Abhi ke liye bas ek cheez identify karo jo tumhe thoda happy kare."
+    },
+    {
+        "prompt": "Main social media pe dusron se compare karta hoon",
+        "output": "Comparison tumhari reality distort kar deta hai. Thoda social media se break lo aur apne real moments pe focus karo."
+    },
+    {
+        "prompt": "Main kuch karne ka mann banata hoon par karta nahi",
+        "output": "Action chhoti shuruat se aata hai. Bas 2 minute ke liye shuru karo \u2014 aksar momentum wahan se aata hai."
+    },
+    {
+        "prompt": "Main khud ko pasand nahi karta",
+        "output": "Self-like ek habit hai. Roz apne baare me ek chhoti positive baat likho."
+    },
+    {
+        "prompt": "Main khud ko sabse alag mehsoos karta hoon",
+        "output": "Yeh feeling strong hoti hai, lekin yaad rakho ki aur log bhi kabhi-kabhi aisa feel karte hain. Connection possible hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main weak hoon",
+        "output": "Weakness ek perspective hota hai. Tumne mushkil din survive kiye hain \u2014 yeh strength ka proof hai."
+    },
+    {
+        "prompt": "Main apni achievements ko value nahi deta",
+        "output": "Apne chhote milestones ko celebrate karna shuru karo \u2014 unka record rakho taaki tumhe apni progress dikhe."
+    },
+    {
+        "prompt": "Main apne doston se baat karna avoid karta hoon",
+        "output": "Ek simple hello bhejna shuru karo. Gradually tum comfortable feel karoge."
+    },
+    {
+        "prompt": "Main zyada khush nahi feel karta",
+        "output": "Happiness ek constant state nahi hoti. Chhoti moments ko notice karna practice karo."
+    },
+    {
+        "prompt": "Main future ke baare me sochke anxious ho jata hoon",
+        "output": "Abhi ke din me ek chhoti cheez pe focus karo jo tum control kar sakte ho."
+    },
+    {
+        "prompt": "Main apne emotions ko express nahi kar paata",
+        "output": "Safe space create karo, chahe likhkar ya audio note banake."
+    },
+    {
+        "prompt": "Main apne liye kuch karna selfish lagta hai",
+        "output": "Self-care selfish nahi hota \u2014 yeh tumhe recharge karta hai."
+    },
+    {
+        "prompt": "Main apni feelings ko ignore karta hoon",
+        "output": "Feelings ko accept karna healing ka first step hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi better nahi honga",
+        "output": "Change slow hota hai, lekin hota hai \u2014 patience rakho."
+    },
+    {
+        "prompt": "Main roz bas survive kar raha hoon",
+        "output": "Survive karna bhi strength hai \u2014 chhoti joys add karna shuru karo."
+    },
+    {
+        "prompt": "Main apne goals me interest lose kar chuka hoon",
+        "output": "Break lo, recharge karo, phir ek easy goal choose karo."
+    },
+    {
+        "prompt": "Main zyada has nahi paata",
+        "output": "Light-hearted shows ya funny videos help kar sakte hain."
+    },
+    {
+        "prompt": "Main logo ki madad lena pasand nahi karta",
+        "output": "Madad lena weakness nahi, wisdom hota hai."
+    },
+    {
+        "prompt": "Main apne room me hi rehna pasand karta hoon",
+        "output": "Thodi der fresh air lene bahar jao \u2014 mood uplift hoga."
+    },
+    {
+        "prompt": "Main apne parivaar se disconnected feel karta hoon",
+        "output": "Ek chhoti conversation shuru karo, jaise unka din kaisa tha."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi achieve nahi kar paunga",
+        "output": "Achievements chhote steps se shuru hoti hain \u2014 ek step lo."
+    },
+    {
+        "prompt": "Main bohot zyada so raha hoon",
+        "output": "Sleep schedule balance karo \u2014 consistent timing rakho."
+    },
+    {
+        "prompt": "Main apne hobbies bhool gaya hoon",
+        "output": "Ek old hobby dobara try karo \u2014 bina pressure ke."
+    },
+    {
+        "prompt": "Main apne aap ko inspire nahi kar paata",
+        "output": "Inspiration wait karne se nahi, action lene se aati hai."
+    },
+    {
+        "prompt": "Main apne looks ko lekar insecure hoon",
+        "output": "Apne positive traits pe focus karo \u2014 tum sirf appearance nahi ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi khush nahi ho paunga",
+        "output": "Main samajh sakta hoon yeh feeling kitni heavy hoti hai. Kabhi-kabhi chhoti chhoti cheezein, jaise subah ki sunlight ya apna favourite song, thoda sa brightness la sakti hain."
+    },
+    {
+        "prompt": "Har din bas bed se uthne ka mann nahi karta",
+        "output": "Ek chhota sa step lo, jaise bas paani peena ya thoda sa window ke paas khade hona. Kabhi kabhi ek chhota action poore din ka mood badal deta hai."
+    },
+    {
+        "prompt": "Sab kuch meaningless lagta hai",
+        "output": "Yeh feeling samay ke saath change ho sakti hai. Apne aap ko yeh space do ki tum explore karo kya tumhe thoda comfort deta hai \u2014 ek movie, ek walk, ya bas kisi dost se baat."
+    },
+    {
+        "prompt": "Mere paas ab koi umeed nahi bachi",
+        "output": "Abhi shayad tumhe andhera lag raha hai, par chhoti roshni bhi ek din poore kamre ko bhar sakti hai. Tumhare liye vo roshni abhi bhi possible hai."
+    },
+    {
+        "prompt": "Mujhe apne aap pe gussa aata hai ki main aisa kyun feel karta hoon",
+        "output": "Emotions pe control karna mushkil hota hai, aur yeh tumhari galti nahi hai. Apne aap ko blame karne ke bajaye, apne aap ko samajhne ki koshish karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne doston ko sirf burden ban gaya hoon",
+        "output": "Tumhare dost tumhari parwah karte hain. Tumhara unse baat karna unke liye ek responsibility nahi, balki tumhare saath hone ka ek tareeka hai."
+    },
+    {
+        "prompt": "Sab log busy lagte hain, main akela hoon",
+        "output": "Yeh akelapan dard deta hai. Shayad ek message ya call kisi purane dost ko bhejna tumhe thoda connect feel karne me madad kare."
+    },
+    {
+        "prompt": "Main apne kaam me interest lose kar chuka hoon",
+        "output": "Interest kabhi-kabhi naturally wapas aata hai jab hum pressure kam karte hain. Bas thoda-thoda karke apne favourite cheezein wapas try karo."
+    },
+    {
+        "prompt": "Mere din aur raat ka koi farq nahi hai",
+        "output": "Thoda routine set karna help kar sakta hai \u2014 jaise fixed time pe sona, uthna, ya light exercise. Yeh tumhare mind ko ek structure dega."
+    },
+    {
+        "prompt": "Main bas chup rehna chahta hoon",
+        "output": "Chup rehna kabhi-kabhi zaroori hota hai, par apni feelings likh lena ek safe outlet de sakta hai."
+    },
+    {
+        "prompt": "Main apne goals ko chase karna chhod diya hai",
+        "output": "Abhi tumhara focus sirf survive karne pe ho sakta hai, aur yeh bilkul theek hai. Jab tum ready feel karoge, tum chhote steps se dobara start kar sakte ho."
+    },
+    {
+        "prompt": "Har cheez kaam ki tarah lagti hai",
+        "output": "Apne din me ek aisi activity rakho jo sirf tumhare liye ho, bina kisi expectation ke \u2014 jaise drawing, music, ya bas rest."
+    },
+    {
+        "prompt": "Main social media pe logon ko happy dekh ke aur low feel karta hoon",
+        "output": "Social media hamesha real picture nahi dikhata. Thoda break lena tumhare mind ko space dega apne pace me heal karne ka."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni family ko disappoint kar raha hoon",
+        "output": "Tumhari value sirf achievements se nahi hoti. Tum unke liye important ho kyunki tum tum ho."
+    },
+    {
+        "prompt": "Main future ke bare me soch kar dar jata hoon",
+        "output": "Future overwhelming lag sakta hai. Bas agle 24 ghante pe dhyan do \u2014 kal ka tension kal ka."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni feelings kisi ko samjha nahi sakta",
+        "output": "Tumhari feelings valid hain, chahe koi samjhe ya na samjhe. Lekin ek therapist ya trusted friend se baat karna clarity de sakta hai."
+    },
+    {
+        "prompt": "Main apni purani khushiyon ko yaad karke udaas ho jata hoon",
+        "output": "Woh yaadein tumhari life ka ek hissa hain, aur unka hona beautiful hai. Tum slowly naye moments create kar sakte ho."
+    },
+    {
+        "prompt": "Main apni neend khota ja raha hoon",
+        "output": "Neend depression me bahut effect hoti hai. Relaxation routine, jaise light music ya meditation, help kar sakta hai."
+    },
+    {
+        "prompt": "Main bas roye ja raha hoon bina wajah",
+        "output": "Rona ek release hai, aur yeh tumhare emotions ka healthy outlet ho sakta hai. Apne aap ko rokne ki zaroorat nahi."
+    },
+    {
+        "prompt": "Main zyada baat nahi karna chahta",
+        "output": "Apne aap ko force mat karo. Lekin kabhi-kabhi ek short hello ya smile bhi connection banaye rakhta hai."
+    },
+    {
+        "prompt": "Main khud se baat karte hue negative hota ja raha hoon",
+        "output": "Jab tum khud se baat karo, try karo ek dost ki tarah baat karna \u2014 thoda gentle, thoda encouraging."
+    },
+    {
+        "prompt": "Main apne aap ko mirror me dekhna avoid karta hoon",
+        "output": "Mirror me apne flaws dekhna easy hota hai, lekin apne strong points ya qualities ko note karna try karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere andar kuch toot gaya hai",
+        "output": "Tum broken nahi ho, tum bas hurt ho. Healing possible hai, ek step ek time pe."
+    },
+    {
+        "prompt": "Main apne pet ke saath zyada time spend karta hoon kyunki logon se nahi",
+        "output": "Pets comfort dete hain. Unke saath moments enjoy karo, lekin thoda-thoda human connection bhi maintain karo."
+    },
+    {
+        "prompt": "Mere liye subah uthna torture lagta hai",
+        "output": "Ek chhota sa morning ritual add karo \u2014 jaise favourite song sunna \u2014 jo tumhe uthne ka reason de."
+    },
+    {
+        "prompt": "Main apni hobbies me interest kho chuka hoon",
+        "output": "Hobbies ko wapas start karne me time lagta hai. Chhoti shuruat karo, bina pressure ke."
+    },
+    {
+        "prompt": "Main bas andhere me baithna pasand karta hoon",
+        "output": "Kabhi-kabhi thoda light allow karna mood pe positive effect dal sakta hai. Curtain thoda khol ke dekhna try karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai koi mujhe samajhne ki koshish nahi karta",
+        "output": "Samjha na jaana dard deta hai. Tum apne liye ek safe space create kar sakte ho \u2014 chahe vo diary ho ya ek supportive dost."
+    },
+    {
+        "prompt": "Main apne achievements ko celebrate nahi karta",
+        "output": "Small wins celebrate karna important hai. Ek simple 'good job' bhi tumhare mood ko lift kar sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne emotions ko control nahi kar paata",
+        "output": "Emotions control karne ke bajaye, unko samajhna aur accept karna pehla step hota hai."
+    },
+    {
+        "prompt": "Main apne past mistakes pe atka hua hoon",
+        "output": "Mistakes tumhare future ka decision nahi karti. Tum seekh ke aage badh sakte ho."
+    },
+    {
+        "prompt": "Main future plan banana avoid karta hoon",
+        "output": "Chhote goals set karna try karo \u2014 jaise ek book finish karna \u2014 jo manageable ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi better nahi ho paunga",
+        "output": "Healing ek slow process hai, par tumhari journey unique hai. Chhoti progress bhi progress hai."
+    },
+    {
+        "prompt": "Main apne friends ke samne smile fake karta hoon",
+        "output": "Fake smile tumhe protect kar sakti hai, par kabhi-kabhi apni real feelings share karna bhi zaroori hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai koi meri care nahi karta",
+        "output": "Kabhi kabhi log apni tarah care dikhate hain jo hume samajh nahi aata. Ek open conversation clarity la sakta hai."
+    },
+    {
+        "prompt": "Main apni energy jaldi lose kar deta hoon",
+        "output": "Self-care ko priority do, jaise rest aur nutrition. Energy wapas aane me time lagta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni life ka control kho chuka hoon",
+        "output": "Control dobara chhote decisions se wapas aata hai \u2014 jaise aaj ka din kaise spend karna."
+    },
+    {
+        "prompt": "Main social events avoid karta hoon",
+        "output": "Ek chhota event ya short meet-up se start karo, gradually comfort wapas aayega."
+    },
+    {
+        "prompt": "Main apne feelings ko ignore karta hoon",
+        "output": "Ignore karne se feelings stronger ho sakti hain. Thoda journaling try karo unko samajhne ke liye."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sirf negative sochta hoon",
+        "output": "Negative thoughts ke beech ek chhota positive cheez notice karna start karo. Dheere-dheere balance banega."
+    },
+    {
+        "prompt": "Main apne aap pe kaam karne ka mann nahi karta",
+        "output": "Self-work overwhelming lag sakta hai. Chhote aur realistic steps leke start karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere life me koi excitement nahi hai",
+        "output": "Excitement create karna tumhare control me hai \u2014 ek new hobby ya short trip try karo."
+    },
+    {
+        "prompt": "Main apne achievements ko ignore karta hoon",
+        "output": "Apni wins ko acknowledge karna tumhari self-worth badhata hai. Chhoti se chhoti jeet ko bhi note karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main ek hi jagah stuck hoon",
+        "output": "Stuck feel karna normal hai. Ek naya experience ya chhota change tumhare mind ko fresh kar sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne friends ko bohot bore lagta hoon",
+        "output": "Kabhi-kabhi hum apni value underestimate karte hain. Tumhara presence kisi ke liye bohot important ho sakta hai, chahe tumhe lage ya nahi."
+    },
+    {
+        "prompt": "Main din bhar sirf soya rehta hoon kyunki kuch karne ka mann nahi karta",
+        "output": "Low energy ka matlab yeh nahi ki tum weak ho. Chhote steps lo\u2014jaise ek glass paani peena ya thoda sunlight lena\u2014aur dheere-dheere momentum wapas aayega."
+    },
+    {
+        "prompt": "Logon se baat karne ka mann hi nahi karta",
+        "output": "Social withdrawal common hai jab hum low feel karte hain. Ek trusted dost ya family member ko ek short message bhejne ki koshish karo."
+    },
+    {
+        "prompt": "Mujhe apne future ka koi clear picture nahi dikh raha",
+        "output": "Future uncertain lagna normal hai. Abhi sirf ek din ka focus rakho aur chhoti chhoti cheezein complete karo."
+    },
+    {
+        "prompt": "Main khud se bohot disappointed feel karta hoon",
+        "output": "Har koi galti karta hai, lekin tum abhi bhi apni kahani change kar sakte ho. Apne chhote achievements ko note karna start karo."
+    },
+    {
+        "prompt": "Kuch bhi enjoy nahi ho raha",
+        "output": "Interest wapas laane ke liye apne past ke chhote hobbies try karo\u2014even 5 minutes se shuru karo."
+    },
+    {
+        "prompt": "Main apne room se bahar nahi nikalta",
+        "output": "Thoda fresh air lena mind ko relax karta hai. Sirf ek minute ke liye hi sahi, khidki kholkar sunlight me baithne ki koshish karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sabko fail kar raha hoon",
+        "output": "Tum apni best effort de rahe ho, chahe tumhe lage ya nahi. Perfection se zyada consistency important hai."
+    },
+    {
+        "prompt": "Har din ek jaise lagta hai",
+        "output": "Routine me ek chhoti si nayi activity add karo\u2014jaise ek song sunna ya 5 minute walk\u2014jo monotony tod sake."
+    },
+    {
+        "prompt": "Main kuch bhi productive nahi kar pa raha",
+        "output": "Productivity ke chhote goals rakho, jaise ek task likhkar complete karna. Yeh tumhara confidence wapas laa sakta hai."
+    },
+    {
+        "prompt": "Log kehte hain main zyada sochta hoon",
+        "output": "Overthinking se energy drain hoti hai. Apne thoughts likhne ka habit banao, taaki dimaag halka ho."
+    },
+    {
+        "prompt": "Main hamesha thaka hua feel karta hoon",
+        "output": "Thakan sirf physical nahi, mental bhi hoti hai. Apne rest ko priority do aur screen time kam karo."
+    },
+    {
+        "prompt": "Khud ko motivate karna bohot mushkil lagta hai",
+        "output": "Motivation kabhi-kabhi action ke baad aata hai. Ek chhota kaam shuru karo, chahe mann na ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri koi value nahi hai",
+        "output": "Tumhara existence hi valuable hai. Tumhare bina kuch log ki life complete nahi hoti."
+    },
+    {
+        "prompt": "Main apne achievements ko ignore karta hoon",
+        "output": "Apne chhote milestones celebrate karna shuru karo\u2014chahe wo kitne bhi minor ho."
+    },
+    {
+        "prompt": "Log mujhe samajhte nahi",
+        "output": "Sabko tumhara journey samajhna zaroori nahi, lekin tumhare feelings valid hain. Kisi trusted person se open up karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni life ka control kho chuka hoon",
+        "output": "Control wapas lene ke liye ek chhoti habit build karo jo tum manage kar sako."
+    },
+    {
+        "prompt": "Main apne past ke baare me bohot regret karta hoon",
+        "output": "Past ko change nahi kar sakte, lekin aaj se ek naya chapter likh sakte ho."
+    },
+    {
+        "prompt": "Har cheez meaningless lag rahi hai",
+        "output": "Kabhi-kabhi meaning search karne ke bajaye chhote pleasures enjoy karna start karo."
+    },
+    {
+        "prompt": "Main apne doston ko avoid kar raha hoon",
+        "output": "Ek friend ko randomly text karo. Connection ek chhoti si baat se shuru hota hai."
+    },
+    {
+        "prompt": "Main sirf raat ko active feel karta hoon",
+        "output": "Night energy ka use apne self-care ke liye karo, lekin apni sleep cycle ko dheere-dheere balance karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne career me stuck hoon",
+        "output": "Stuck lagna ek signal hai ki tumhe nayi cheeze explore karni chahiye. Ek skill seekhna shuru karo."
+    },
+    {
+        "prompt": "Main logo se jaldi irritate ho jata hoon",
+        "output": "Ye irritation tumhari mental fatigue ka result ho sakta hai. Self-care ko priority do."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri koi pehchaan nahi hai",
+        "output": "Pehchaan banane ke liye apne interests pe kaam karo, chahe chhoti si cheez ho."
+    },
+    {
+        "prompt": "Main apne problems share nahi karta",
+        "output": "Share karna tumhe weak nahi banata. Kisi close friend ko ek simple line me apni feeling batao."
+    },
+    {
+        "prompt": "Mujhe lagta hai main life me peeche reh gaya hoon",
+        "output": "Tumhara pace tumhara apna hai. Comparison sirf tumhara progress slow karega."
+    },
+    {
+        "prompt": "Main apne aap ko punish karta hoon",
+        "output": "Apne aap ke saath kind rehna seekho. Tum deserve karte ho healing, na ki punishment."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri koi sunta nahi",
+        "output": "Ek support group ya online community join karo jahan tum open feel karo."
+    },
+    {
+        "prompt": "Main apni feelings ignore karta hoon",
+        "output": "Feelings ko acknowledge karna healing ka first step hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main bas survive kar raha hoon",
+        "output": "Survival phase ke baad growth aata hai. Abhi apne basics pe dhyan do\u2014rest, food, connection."
+    },
+    {
+        "prompt": "Main apne emotions express nahi kar paata",
+        "output": "Express karna practice se easy hota hai. Writing ya art try karo."
+    },
+    {
+        "prompt": "Main apne dimaag me hamesha negative sochta hoon",
+        "output": "Negative thoughts ko challenge karo aur unke opposite positive statements likho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi better nahi honga",
+        "output": "Change possible hai, chahe abhi slow lage. Healing ek process hai."
+    },
+    {
+        "prompt": "Main apne meals skip karta hoon",
+        "output": "Regular eating tumhari energy aur mood dono improve karega."
+    },
+    {
+        "prompt": "Main apne achievements kisi ko batata nahi",
+        "output": "Proud moments share karna tumhara confidence build karta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sabke liye burden hoon",
+        "output": "Tum kisi ka burden nahi, tum ek human ho jise care ki zaroorat hai."
+    },
+    {
+        "prompt": "Main apne hobbies ko ignore kar raha hoon",
+        "output": "Hobbies wapas shuru karna tumhare mood ko lift karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kaam ke layak nahi hoon",
+        "output": "Skills seekhna tumhara self-worth improve karega."
+    },
+    {
+        "prompt": "Main har situation me worst imagine karta hoon",
+        "output": "Mind ko train karo ki wo balanced possibilities soch sake."
+    },
+    {
+        "prompt": "Main apne comfort zone me hi rehta hoon",
+        "output": "Comfort zone se chhoti steps me bahar nikalna start karo."
+    },
+    {
+        "prompt": "Main apne liye khush nahi ho paata",
+        "output": "Khushi ke chhote reasons note karna start karo."
+    },
+    {
+        "prompt": "Main apne kapde change nahi karta",
+        "output": "Fresh clothes tumhara mood instantly uplift karte hain."
+    },
+    {
+        "prompt": "Main apne room ko saaf nahi karta",
+        "output": "Clean space tumhara dimaag clear karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main interesting nahi hoon",
+        "output": "Tumhara uniqueness hi tumhari interesting quality hai."
+    },
+    {
+        "prompt": "Main apne achievements ko downplay karta hoon",
+        "output": "Apne efforts ko appreciate karna seekho."
+    },
+    {
+        "prompt": "Main apne goals set nahi karta",
+        "output": "Chhote achievable goals set karo jo tum complete kar sako."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha lonely hoon",
+        "output": "Connections banane ke liye ek naya group join karo."
+    },
+    {
+        "prompt": "Main apne liye positive baatein nahi sochta",
+        "output": "Daily ek positive affirmation likho."
+    },
+    {
+        "prompt": "Main apne kaam me interest lose kar raha hoon",
+        "output": "Work ke naye aspects explore karo jo tumhe engage karein."
+    },
+    {
+        "prompt": "Main apne future ke baare me hopeful nahi hoon",
+        "output": "Hope build karna chhoti positive experiences se start hota hai."
+    },
+    {
+        "prompt": "Main apne aap se pyaar nahi karta",
+        "output": "Self-love daily chhoti kind acts se shuru hota hai."
+    },
+    {
+        "prompt": "Main apne liye kuch plan nahi banata",
+        "output": "Planning tumhare control ka sense wapas laati hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main stuck hoon",
+        "output": "Stuck feel karna ek sign hai ki tumhe nayi direction chahiye."
+    },
+    {
+        "prompt": "Kabhi kabhi lagta hai main bas disappear ho jaun",
+        "output": "Tumhari feelings genuine hain, par tumhara hona important hai. Kisi trusted dost ya family member se apne dil ki baat karo \u2014 unki presence tumhe grounded rakhegi."
+    },
+    {
+        "prompt": "Mujhe apne future ka koi vision nahi dikh raha",
+        "output": "Future abhi blurry lagna normal hai jab hum low feel karte hain. Ek chhoti si short-term goal banao \u2014 jaise ek new skill seekhna ya daily walk \u2014 yeh clarity lane me help karega."
+    },
+    {
+        "prompt": "Mere aas paas sab khush lagte hain par main nahi",
+        "output": "Dikhne wali khushi hamesha asli nahi hoti. Har kisi ke apne struggles hote hain. Tumhara pace tumhara apna hai, aur tumhara happiness journey bhi unique hai."
+    },
+    {
+        "prompt": "Mujhe apne achievements pe khushi mehsoos nahi hoti",
+        "output": "Yeh ek sign ho sakta hai ki tum emotionally drained ho. Apni wins ko celebrate karna practice karo \u2014 chahe chhoti ho ya badi \u2014 taaki tum apne efforts ko feel kar sako."
+    },
+    {
+        "prompt": "Mere mann me bas ek ajeeb sa heavy feeling rehti hai",
+        "output": "Deep breaths lo aur apne emotions ko label karne ki koshish karo. Kabhi-kabhi bas unhe naam dena bhi unka weight kam kar deta hai."
+    },
+    {
+        "prompt": "Main apne aap ko accept nahi kar paa raha",
+        "output": "Self-acceptance ek slow process hai. Roz ek positive cheez apne baare me likho \u2014 yeh tumhe apni value samajhne me madad karega."
+    },
+    {
+        "prompt": "Mera dimag hamesha overthink karta rehta hai",
+        "output": "Overthinking exhausting hota hai. Ek simple grounding exercise try karo \u2014 5 cheezein dekho, 4 touch karo, 3 suno, 2 smell karo, 1 taste karo."
+    },
+    {
+        "prompt": "Mujhe har chhoti baat pe ghabrahat ho jati hai",
+        "output": "Deep breaths lete hue 4 counts inhale, 4 counts hold, 4 counts exhale try karo. Yeh tumhare nervous system ko calm karega."
+    },
+    {
+        "prompt": "Mere pet me hamesha ek heavy feeling hoti hai stress ke wajah se",
+        "output": "Stress ka effect body pe hota hai. Light stretching ya short walk try karo taaki muscles relax ho sakein."
+    },
+    {
+        "prompt": "Mujhe neend aati nahi kyunki main tension me rehta hoon",
+        "output": "Sone se pehle ek 10-minute meditation ya soothing music sunna tumhare mind ko relax karega."
+    },
+    {
+        "prompt": "Jab bhi kaam zyada hota hai to main panic kar deta hoon",
+        "output": "Kaam ko chhote steps me tod do aur ek ek complete karo. Progress ka feel anxiety kam karega."
+    },
+    {
+        "prompt": "Mujhe future ke bare me bahut darr lagta hai",
+        "output": "Future unpredictable hota hai, lekin tum present me control le sakte ho. Aaj ke din me ek chhota positive kaam karo."
+    },
+    {
+        "prompt": "Mere haath pasine se bhar jaate hain jab main anxious hota hoon",
+        "output": "Yeh ek common anxiety response hai. Cold water se haath dhona ya cooling breath practice karna help karta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi apne goals achieve nahi kar paunga",
+        "output": "Apne goals ko realistic steps me divide karo. Har chhoti jeet tumhe confidence degi."
+    },
+    {
+        "prompt": "Main social situations me bahut uncomfortable feel karta hoon",
+        "output": "Pehle chhoti gatherings attend karo aur apne comfort zone ko dheere-dheere expand karo."
+    },
+    {
+        "prompt": "Mujhe exams se pehle anxiety hoti hai",
+        "output": "Exam se pehle deep breathing aur positive affirmations bolo jaise \u2018Main prepared hoon, main capable hoon\u2019."
+    },
+    {
+        "prompt": "Main har waqt worst case scenario sochta hoon",
+        "output": "Jab aisa lage, apne aap se pucho \u2018Kya yeh sach me hamesha hota hai?\u2019 \u2014 isse thought reframe hoga."
+    },
+    {
+        "prompt": "Mere se focus hi nahi hota jab main stressed hota hoon",
+        "output": "Pomodoro technique use karo \u2014 25 min kaam, 5 min break \u2014 taaki mind overloaded na ho."
+    },
+    {
+        "prompt": "Mujhe logo se baat karte waqt anxiety hoti hai",
+        "output": "Conversation start karne se pehle 3 deep breaths lo aur ek simple smile ke saath shuru karo."
+    },
+    {
+        "prompt": "Mera chest tight feel karta hai stress me",
+        "output": "Slow and deep breathing ka practice chest tension kam karega."
+    },
+    {
+        "prompt": "Mujhe kabhi kabhi lagta hai ki sab mere against hai",
+        "output": "Yeh stress ka effect ho sakta hai. Trusted logon ke saath baat karo taaki clarity mile."
+    },
+    {
+        "prompt": "Mere dimag me bahut fast thoughts aate hain",
+        "output": "Un thoughts ko likh lo \u2014 journaling tumhara mind declutter karega."
+    },
+    {
+        "prompt": "Main kaam ke pressure me jaldi irritate ho jata hoon",
+        "output": "Pressure me short mindful breaks lena tumhe calm rakhega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main life handle nahi kar paunga",
+        "output": "Ek time pe ek hi problem pe focus karo. Saari problems ek saath solve karne ki zarurat nahi."
+    },
+    {
+        "prompt": "Main raat ko kaafi der tak phone use karta hoon stress me",
+        "output": "Sone se ek ghanta pehle phone side rakh do aur soothing activity karo."
+    },
+    {
+        "prompt": "Mere shoulders me hamesha tightness hoti hai",
+        "output": "Shoulder rolls aur stretching exercises try karo din me 2-3 baar."
+    },
+    {
+        "prompt": "Main apne kaam ka load manage nahi kar pa raha",
+        "output": "Prioritize karo aur kisi kaam ko delegate karna seekho jab possible ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main har situation me fail ho jaunga",
+        "output": "Apne past successes yaad karo \u2014 tumne pehle bhi mushkil situations handle ki hain."
+    },
+    {
+        "prompt": "Mujhe apni heartbeat fast lagti hai jab main anxious hota hoon",
+        "output": "4-7-8 breathing technique try karo \u2014 inhale 4, hold 7, exhale 8."
+    },
+    {
+        "prompt": "Mujhe kaam start karne me anxiety hoti hai",
+        "output": "Ek 5-minute rule set karo \u2014 bas 5 min shuru karo, anxiety kam ho jayegi."
+    },
+    {
+        "prompt": "Main chhoti baaton pe zyada react kar deta hoon",
+        "output": "React karne se pehle 10 seconds pause lo \u2014 isse clarity aayegi."
+    },
+    {
+        "prompt": "Mujhe public speaking ka darr hai",
+        "output": "Practice karo mirror ke saamne aur positive self-talk use karo."
+    },
+    {
+        "prompt": "Main hamesha compare karta hoon apne aap ko dusron se",
+        "output": "Apna focus apni growth pe shift karo, comparison pe nahi."
+    },
+    {
+        "prompt": "Stress ke wajah se mujhe appetite nahi lagta",
+        "output": "Chhoti healthy snacks lo din bhar taaki energy maintain rahe."
+    },
+    {
+        "prompt": "Main decision making me bahut anxious feel karta hoon",
+        "output": "Pros and cons likhne ka habit daalo \u2014 decision easy hoga."
+    },
+    {
+        "prompt": "Mere paas relax hone ka time hi nahi milta",
+        "output": "Schedule me 10 min ka relaxation slot fix karo \u2014 jaise tea break."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri life out of control ho gayi hai",
+        "output": "Apni daily routine me ek stable habit maintain karo \u2014 control ka feel aayega."
+    },
+    {
+        "prompt": "Main future ki planning se anxious ho jata hoon",
+        "output": "Sirf agle 7 din ki planning karo, long-term pe baad me focus karo."
+    },
+    {
+        "prompt": "Stress ke wajah se main logo se door rehne lagta hoon",
+        "output": "Ek trusted dost se short call ya meet-up plan karo \u2014 connection stress kam karta hai."
+    },
+    {
+        "prompt": "Mere mann me hamesha ek restless feeling hoti hai",
+        "output": "Physical movement \u2014 jaise walk ya dance \u2014 restlessness kam karega."
+    },
+    {
+        "prompt": "Main kaafi der tak negative thoughts me phase rehta hoon",
+        "output": "Apne thought ko challenge karo \u2014 kya yeh fact hai ya sirf feeling?"
+    },
+    {
+        "prompt": "Mujhe exams ke time stomach upset ho jata hai",
+        "output": "Light and easy-to-digest food lo aur hydration maintain rakho."
+    },
+    {
+        "prompt": "Main stress me apne hobbies ignore kar deta hoon",
+        "output": "Apni hobbies ke liye hafte me kam se kam 30 min nikalna try karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kisi ki expectations meet nahi kar raha",
+        "output": "Tumhara worth sirf dusron ke expectations se decide nahi hota."
+    },
+    {
+        "prompt": "Main kaafi jaldi panic kar jata hoon",
+        "output": "Panic ke waqt apne surroundings describe karo \u2014 yeh mind ko present me laata hai."
+    },
+    {
+        "prompt": "Mere paas apne liye time nahi bacha",
+        "output": "\u2018No\u2019 bolna seekho jab tum already overloaded ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab mujhe judge kar rahe hain",
+        "output": "Reality check lo \u2014 log apne kaam me busy hote hain, tum pe focus nahi."
+    },
+    {
+        "prompt": "Main anxious hone pe kaafi jaldi bolne lagta hoon",
+        "output": "Slow speaking practice karo aur har sentence ke baad short pause lo."
+    },
+    {
+        "prompt": "Stress ke wajah se main chidh-chidha ho gaya hoon",
+        "output": "Self-care ka ek simple ritual banao \u2014 jaise warm shower ya favorite tea."
+    },
+    {
+        "prompt": "Mujhe hamesha lagta hai kuch galat ho jayega",
+        "output": "Is thought ko note karo aur ek balanced outcome imagine karo."
+    },
+    {
+        "prompt": "Main stress me apni health ignore kar deta hoon",
+        "output": "Daily ek healthy meal aur paani ka quota set karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi relax nahi ho paunga",
+        "output": "Relaxation ek skill hai \u2014 daily practice se better hota hai."
+    },
+    {
+        "prompt": "Main anxious hone pe shallow breathing karta hoon",
+        "output": "Deep belly breathing ka habit banao \u2014 inhale till stomach rises."
+    },
+    {
+        "prompt": "Mujhe har chhoti baat pe worry ho jata hai",
+        "output": "Worry list banao aur sirf 15 min din me worry time rakho."
+    },
+    {
+        "prompt": "Main stress me apne close logon se baat avoid karta hoon",
+        "output": "Ek short message ya emoji bhej ke connection banaye rakho."
+    },
+    {
+        "prompt": "Mere dimaag me ek hi thought ghoomta rehta hai poore din",
+        "output": "Overthinking thakane wala hota hai. Try karo apne thought ko likh kar bahar nikalne ka, taaki dimaag thoda halka lage."
+    },
+    {
+        "prompt": "Mujhe har chhoti baat pe anxiety ho jati hai",
+        "output": "Yeh common hai, par tum apne breathing pe dhyaan de sakte ho. 4-7-8 breathing exercise ka try karo, bohot soothing lagta hai."
+    },
+    {
+        "prompt": "Main stress me hote hue focus nahi kar pata",
+        "output": "Stress ke time chhote breaks lena zaroori hai. Thoda walk karo ya water sip karo taaki mind reset ho."
+    },
+    {
+        "prompt": "Kal ki meeting ka soch ke abhi se ghabra raha hoon",
+        "output": "Abhi present moment pe focus karo. Kal ka time aane par tumhara mind zyada prepared hoga."
+    },
+    {
+        "prompt": "Jab phone bajta hai toh dil fast beat karta hai",
+        "output": "Shayad tumhara body alerts pe overreact kar raha hai. Phone ko kuch time ke liye silent pe rakh kar apna comfort zone banao."
+    },
+    {
+        "prompt": "Logon ke beech me rehne se mujhe tension hoti hai",
+        "output": "Shuru me chhoti gatherings attend karo. Dheere-dheere comfort build hoga."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi relax nahi ho paunga",
+        "output": "Relax hona seekhna ek process hai. Meditation aur light music tumhare liye ek accha start ho sakta hai."
+    },
+    {
+        "prompt": "Stress ke wajah se pet me pain hota hai",
+        "output": "Stress ka body pe asar hota hai. Mindful breathing aur light stretching tumhare body ko calm karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab kuch mere control se bahar ho raha hai",
+        "output": "Har cheez control me nahi hoti, par tum apni reaction control kar sakte ho. Small actionable steps pe focus karo."
+    },
+    {
+        "prompt": "Har time future ka darr rehta hai",
+        "output": "Future uncertain hota hai, isliye present me grounded rehna best hai. Mindfulness ka try karo."
+    },
+    {
+        "prompt": "Main baar-baar worst case sochta hoon",
+        "output": "Apne thought ko challenge karo: \u2018Kya yeh sach me hone wala hai?\u2019 Reality check anxiety kam karta hai."
+    },
+    {
+        "prompt": "Stress me kaam double slow ho jata hai",
+        "output": "Stress ke time apne kaam ko chhote steps me tod do. Har step complete hone pe tumhe accomplishment feel hoga."
+    },
+    {
+        "prompt": "Main chhoti si galti pe bhi apne aap ko blame karta hoon",
+        "output": "Self-blame anxiety ko badhata hai. Galti ko ek learning opportunity ke roop me dekho."
+    },
+    {
+        "prompt": "Mere mann me ek heavy feeling rehti hai",
+        "output": "Deep breathing aur thoda stretching iss heaviness ko kam kar sakta hai. Apne body ko relax karna seekho."
+    },
+    {
+        "prompt": "Main public speaking ke naam se hi stress me aa jata hoon",
+        "output": "Small practice se shuru karo \u2014 mirror ke saamne ya close friend ke saamne bolkar confidence build karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi apne deadlines meet nahi kar paunga",
+        "output": "Ek realistic schedule banao aur usme buffer time rakho. Stress kam hoga."
+    },
+    {
+        "prompt": "Stress ke time meri heartbeat bohot tez ho jati hai",
+        "output": "Heartbeat normal karne ke liye slow, deep breaths lo. Apna focus apni saans par le jao."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha behind chal raha hoon",
+        "output": "Apne pace ko accept karo. Har kisi ka apna progress timeline hota hai."
+    },
+    {
+        "prompt": "Mere liye ek chhoti problem bhi badi lagti hai",
+        "output": "Problem ko objectively dekhne ki koshish karo. Chhoti cheezon ko magnify mat hone do."
+    },
+    {
+        "prompt": "Stress ke time main kuch bhi enjoy nahi kar pata",
+        "output": "Apni favorite activity ko short bursts me karo. Yeh tumhara mood shift karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main overreact kar deta hoon situations me",
+        "output": "Reaction se pehle pause lo, ek deep breath lo. Phir respond karo."
+    },
+    {
+        "prompt": "Main anxiety ke wajah se khana skip kar deta hoon",
+        "output": "Regular meals lena important hai. Chhote, light meals anxiety ke time help karte hain."
+    },
+    {
+        "prompt": "Jab kaam pending hota hai toh main panic kar jata hoon",
+        "output": "Pending kaam ka ek list banao aur priority ke hisaab se tackle karo."
+    },
+    {
+        "prompt": "Main chhoti baaton pe overthink karta rehta hoon",
+        "output": "Overthinking break karne ke liye kisi physical activity me engage ho jao."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab log mujhe judge kar rahe hain",
+        "output": "Log apne life me busy hote hain, tum jitna sochte ho utna judge nahi karte."
+    },
+    {
+        "prompt": "Main apne kaam me mistakes hone ka soch ke anxious ho jata hoon",
+        "output": "Mistakes learning ka part hain. Apne effort pe focus karo, perfection pe nahi."
+    },
+    {
+        "prompt": "Stress ke time main bahut zyada caffeine le leta hoon",
+        "output": "Caffeine anxiety ko badha sakta hai. Uski jagah herbal tea try karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere paas time hi nahi hai relax karne ka",
+        "output": "5 minute ka mindful pause bhi relaxation de sakta hai. Chhoti shuruat karo."
+    },
+    {
+        "prompt": "Main social media scroll karke apna stress badha leta hoon",
+        "output": "Digital detox try karo. Thoda phone door rakhkar apne mind ko rest do."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri life me control hi nahi hai",
+        "output": "Control chhoti cheezon se shuru hota hai \u2014 apna din plan karo."
+    },
+    {
+        "prompt": "Main deadlines ke pressure me anxious ho jata hoon",
+        "output": "Deadlines ko milestones me tod do. Pressure manageable lagega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kuch bhi handle nahi kar paunga",
+        "output": "Apne past me dekho \u2014 tumne challenges face kiye aur overcome kiya."
+    },
+    {
+        "prompt": "Mere dimaag me ek saath hazaar thoughts chal rahe hote hain",
+        "output": "Mind dump karo \u2014 likh lo sab thoughts ek page pe. Dimaag clear lagega."
+    },
+    {
+        "prompt": "Main anxious ho ke baat karne se bachta hoon",
+        "output": "Small conversations se shuru karo. Dheere-dheere comfort aayega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi relax nahi kar paunga",
+        "output": "Relaxation ek skill hai \u2014 meditation, music, aur nature walks try karo."
+    },
+    {
+        "prompt": "Stress ke wajah se mujhe neend nahi aati",
+        "output": "Bedtime routine banao \u2014 light stretching, screen-off time, aur calming music."
+    },
+    {
+        "prompt": "Main har chhoti cheez ko leke tension me rehta hoon",
+        "output": "Apne aap se pucho \u2014 kya yeh 1 saal baad matter karega? Perspective milega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main hamesha hurry me hoon",
+        "output": "Slow living practices adopt karo \u2014 jaise mindful eating ya slow walks."
+    },
+    {
+        "prompt": "Mere stress ke wajah se main logo pe irritate ho jata hoon",
+        "output": "Irritation aane par pause lo aur apni feelings ko calmly express karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere efforts ka result nahi mil raha",
+        "output": "Effort ka fruit time leta hai. Apne process pe trust rakho."
+    },
+    {
+        "prompt": "Anxiety ke time meri body stiff ho jati hai",
+        "output": "Progressive muscle relaxation ka try karo \u2014 har muscle group ko tight karke release karo."
+    },
+    {
+        "prompt": "Main stress me apne hobbies bhool jata hoon",
+        "output": "Apni hobbies ko apne schedule ka part banao \u2014 yeh tumhe mentally recharge karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe seriously nahi lete",
+        "output": "Apne points ko calmly aur confidently express karo. Tumhara value clear hoga."
+    },
+    {
+        "prompt": "Stress me main apne liye time hi nahi nikalta",
+        "output": "Self-time ko schedule karo jaise ek important meeting."
+    },
+    {
+        "prompt": "Mujhe lagta hai main fail ho jaunga",
+        "output": "Failure ek teacher hai. Try karo aur seekho, yeh tumhe grow karega."
+    },
+    {
+        "prompt": "Anxiety ke wajah se main avoid karne lagta hoon",
+        "output": "Avoidance anxiety ko badhata hai. Small exposure se shuru karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni zindagi ke control me nahi hoon",
+        "output": "Kabhi-kabhi humein lagta hai control humare haath se nikal raha hai, lekin chhoti chhoti actions jaise daily routine banana tumhe stability ka feel de sakta hai."
+    },
+    {
+        "prompt": "Main chhoti baaton pe zyada react kar deta hoon",
+        "output": "Stress ke time humari emotional sensitivity badh jati hai. Deep breathing practice karo jab tumhe lage tum react kar rahe ho, yeh tumhe calm karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main har waqt kuch miss kar raha hoon",
+        "output": "FOMO normal hai, lekin apni priorities list karo. Tumhe pata chalega ki tum jo choose kar rahe ho wo tumhare liye important hai."
+    },
+    {
+        "prompt": "Mere mind me ek constant noise rehta hai",
+        "output": "Meditation ya white noise listening se tumhara mind relax ho sakta hai. Try karo 5 minute daily start karne ka."
+    },
+    {
+        "prompt": "Mujhe crowd me anxiety hoti hai",
+        "output": "Crowd se pehle deep breathing aur grounding techniques use karo. Tumhara focus apni saans pe rakhna tumhe calm karega."
+    },
+    {
+        "prompt": "Mujhe lagta hai main har waqt exam de raha hoon",
+        "output": "Yeh feeling tumhare mind ke pressure ka signal hai. Breaks lena aur self-compassion practice karna is feeling ko kam karega."
+    },
+    {
+        "prompt": "Mujhe apne thoughts ko stop karna mushkil lagta hai",
+        "output": "Tumhare thoughts ko likh lena ek powerful way hai unhe release karne ka. Journaling try karo."
+    },
+    {
+        "prompt": "Main apne phone ke bina uncomfortable feel karta hoon",
+        "output": "Yeh ek coping pattern ho sakta hai. Thoda thoda phone-free time create karo taaki tumhara mind relax ho."
+    },
+    {
+        "prompt": "Main apne kaam me focus nahi kar pa raha stress ki wajah se",
+        "output": "Pomodoro technique try karo \u2014 25 minutes ka focused kaam aur phir 5 minutes ka break. Isse stress kam aur productivity zyada hoti hai."
+    },
+    {
+        "prompt": "Main apne doston ke calls avoid kar raha hoon",
+        "output": "Kabhi-kabhi stress me hum social retreat karte hain, lekin ek trusted friend se baat karna tumhara burden halka kar sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab mujhse expectations rakhte hain",
+        "output": "Boundaries set karna tumhara right hai. Apni limits share karna tumhe control ka feel dega."
+    },
+    {
+        "prompt": "Main kaafi irritable feel karta hoon",
+        "output": "Sleep aur hydration pe dhyan do \u2014 dono tumhare mood stability pe direct impact karte hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai main overprepare karta hoon",
+        "output": "Overpreparation tumhare anxiety ka sign ho sakta hai. Trust karo apni capabilities pe aur \u2018good enough\u2019 accept karo."
+    },
+    {
+        "prompt": "Main apni heartbeat fast feel karta hoon jab main anxious hota hoon",
+        "output": "Slow breathing exercise karo \u2014 4 counts inhale, 6 counts exhale. Isse heartbeat normalize hoti hai."
+    },
+    {
+        "prompt": "Mujhe har waqt lagta hai kuch bura hone wala hai",
+        "output": "Is feeling ko challenge karo apne mind me evidence dhoondh ke. 90% fears kabhi real nahi hote."
+    },
+    {
+        "prompt": "Main apne office kaam ko ghar le aata hoon",
+        "output": "Work boundaries maintain karo. Apna kaam office hours me complete karne ki habit tumhe mental space degi."
+    },
+    {
+        "prompt": "Main raat ko sote waqt overthink karta hoon",
+        "output": "Bedtime routine me light reading ya meditation add karo taaki tumhara mind calm ho sake."
+    },
+    {
+        "prompt": "Mujhe lagta hai main chhoti galtiyon pe zyada focus karta hoon",
+        "output": "Apne achievements list karo taaki tumhara focus balance ho jaye."
+    },
+    {
+        "prompt": "Main apne kaam me perfection chahata hoon",
+        "output": "Perfectionism ko slow replace karo progress mindset se \u2014 progress hamesha sustainable hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai mere paas time hi nahi hai",
+        "output": "Time blocking try karo \u2014 specific hours ko specific tasks ke liye dedicate karo."
+    },
+    {
+        "prompt": "Main chhoti chhoti cheezon me panic ho jata hoon",
+        "output": "Panic aane par pause karo, 5-4-3-2-1 grounding method use karo."
+    },
+    {
+        "prompt": "Mujhe baar baar apna schedule change karna padta hai",
+        "output": "Flexible planning approach lo \u2014 ek plan B hamesha ready rakho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main logo ko disappoint kar raha hoon",
+        "output": "Tumhara worth sirf dusron ki approval se define nahi hota. Apni priorities clear rakho."
+    },
+    {
+        "prompt": "Main apne health ke liye worried rehta hoon",
+        "output": "Regular check-up aur healthy lifestyle tumhari health anxiety ko reduce kar sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne aap pe trust nahi kar pa raha",
+        "output": "Chhote promises apne aap se karo aur unhe fulfill karo. Isse self-trust rebuild hota hai."
+    },
+    {
+        "prompt": "Main apne kaam ka load ek hi din me complete karne ki koshish karta hoon",
+        "output": "Work ko chhote chunks me tod do taaki tumhe overwhelm na ho."
+    },
+    {
+        "prompt": "Mujhe meetings se pehle stress hota hai",
+        "output": "Meeting se pehle apne talking points likh lo taaki confidence feel ho."
+    },
+    {
+        "prompt": "Main apne thoughts ko control nahi kar pa raha",
+        "output": "Thoughts ko control karne ki jagah unhe observe karo bina judge kiye."
+    },
+    {
+        "prompt": "Mujhe har waqt apni productivity prove karni padti hai",
+        "output": "Tumhara value productivity se nahi hota. Rest bhi equally productive hota hai."
+    },
+    {
+        "prompt": "Main apne weekend pe bhi kaam kar leta hoon",
+        "output": "Weekend ko recharge ke liye use karo \u2014 hobbies aur relaxation activities plan karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sab ka load le leta hoon",
+        "output": "Boundaries banana seekho, tumhara mental health bhi equally important hai."
+    },
+    {
+        "prompt": "Main apne failures ko zyada sochta hoon",
+        "output": "Failures ko stepping stone samjho \u2014 har ek tumhe kuch sikhaata hai."
+    },
+    {
+        "prompt": "Mujhe travel karte waqt anxiety hoti hai",
+        "output": "Travel playlist ya calming apps ka use karo jo tumhe distraction de."
+    },
+    {
+        "prompt": "Main apne dimaag me har conversation rehearse karta hoon",
+        "output": "Yeh tumhare overthinking ka sign hai. Trust karo apne natural responses pe."
+    },
+    {
+        "prompt": "Mujhe neend nahi aati stress ke wajah se",
+        "output": "Bedtime se pehle screen time kam karo aur warm drink try karo."
+    },
+    {
+        "prompt": "Main apne kaam ke emails raat me check karta hoon",
+        "output": "Digital boundary set karo \u2014 raat me notifications off rakho."
+    },
+    {
+        "prompt": "Mujhe har chhoti baat pe guilt feel hota hai",
+        "output": "Self-forgiveness practice karo \u2014 hum sab galti karte hain."
+    },
+    {
+        "prompt": "Main apne body ke signals ignore karta hoon",
+        "output": "Body awareness develop karo \u2014 jab tired feel ho to break lo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apni limits push kar raha hoon",
+        "output": "Apne pace ko respect karo \u2014 rest lena weakness nahi hai."
+    },
+    {
+        "prompt": "Main apne environment me safe feel nahi karta",
+        "output": "Apni space ko safe banane ke liye chhote changes karo \u2014 lighting, cleanliness, familiar scents."
+    },
+    {
+        "prompt": "Mujhe lagta hai main har waqt rush me hoon",
+        "output": "Slow living practice karo \u2014 apne routine me intentional pauses lo."
+    },
+    {
+        "prompt": "Main apne decisions pe constantly doubt karta hoon",
+        "output": "Decision journal maintain karo taaki tumhe apni clarity dikhe."
+    },
+    {
+        "prompt": "Mujhe apne boss se baat karte waqt anxiety hoti hai",
+        "output": "Conversation points pehle likho aur rehearsal karo."
+    },
+    {
+        "prompt": "Main apne kaam ke deadlines se pressure me hoon",
+        "output": "Deadlines ko chhote milestones me tod do taaki pressure kam lage."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne liye time nahi nikal raha",
+        "output": "Daily ek self-care slot fix karo, chahe 10 minute ka hi ho."
+    },
+    {
+        "prompt": "Main har chhoti baat pe tension le leta hoon",
+        "output": "Apne stress triggers identify karo taaki tum unse aware ho sako."
+    },
+    {
+        "prompt": "Mujhe lagta hai main har waqt alert mode me hoon",
+        "output": "Body scan meditation try karo taaki tum relax feel kar sako."
+    },
+    {
+        "prompt": "Main apne day ko enjoy nahi kar pa raha",
+        "output": "Daily ek gratitude list likho taaki tumhara focus positives pe aaye."
+    },
+    {
+        "prompt": "Mujhe apni breathing shallow lagti hai jab main stressed hoon",
+        "output": "4-7-8 breathing technique try karo \u2014 yeh tumhe instantly calm karega."
+    },
+    {
+        "prompt": "Har waqt lagta hai kuch bura hone wala hai",
+        "output": "Yeh constant fear anxiety ka hissa ho sakta hai. Deep breathing karo aur apne surroundings ko notice karo \u2014 present moment tumhe safe rakhta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi relax nahi ho paunga",
+        "output": "Relaxation ek skill hai jo practice se aati hai. Daily 5 minute ka guided meditation try karo, chhote steps bhi farq laate hain."
+    },
+    {
+        "prompt": "Mera dil tez dhadakne lagta hai jab main crowd me hota hoon",
+        "output": "Crowds anxiety trigger kar sakte hain. Agar possible ho toh ek quiet corner me jao, paanch deep breaths lo, aur apni heartbeat pe focus kam karo."
+    },
+    {
+        "prompt": "Main har chhoti baat ko overthink karta hoon",
+        "output": "Overthinking se mind tired ho jata hai. Apne thoughts ko likh do \u2014 likhne se unka weight kam hota hai."
+    },
+    {
+        "prompt": "Stress ke wajah se main apne hobbies me interest lose kar raha hoon",
+        "output": "Stress humari energy le leta hai. Apne hobbies ko pressure ke bina karo, bas enjoy karne ke liye, chahe 10 minute hi ho."
+    },
+    {
+        "prompt": "Jab stress zyada hota hai to mera stomach upset ho jata hai",
+        "output": "Body aur mind connected hote hain. Stress kam karne ke liye warm herbal tea piyo, slow breathing karo, aur apne digestion ko rest do."
+    },
+    {
+        "prompt": "Lagta hai mere paas baat karne wala koi nahi hai.",
+        "output": "Main samajh sakta hoon ki yeh feeling kitni heavy ho sakti hai. Kabhi kabhi chhoti si call ya text se bhi dil halka ho jata hai, shayad aaj ek purane dost ko message karke dekho."
+    },
+    {
+        "prompt": "Main kaafi akela mehsoos kar raha hoon.",
+        "output": "Akela mehsoos karna normal hai, lekin apne aap ko puri tarah alag mat karo. Apne liye ek chhoti si outing plan karo, shayad nearby park mein walk le lo."
+    },
+    {
+        "prompt": "Kisi se connection feel nahi hota.",
+        "output": "Yeh kabhi kabhi hota hai, especially jab hum thode down hote hain. Aap apne interest ke group ya online community join karke shuru kar sakte ho."
+    },
+    {
+        "prompt": "Sab busy hain aur main akela reh gaya hoon.",
+        "output": "Yeh lagta hai jab life fast chal rahi ho. Aap apna time hobbies ya self-care activities mein invest karo, isse loneliness kam mehsoos hoti hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sabse door ho gaya hoon.",
+        "output": "Kabhi kabhi humein bas ek chhoti si effort karni hoti hai. Aap ek simple hello message se conversation shuru kar sakte ho."
+    },
+    {
+        "prompt": "Kisi se dil ki baat karne ka mann hai.",
+        "output": "Dil ki baat share karna bahut important hai. Aap kisi trusted dost ko call karo ya likh ke apne emotions express karo."
+    },
+    {
+        "prompt": "Lagta hai koi mujhe samajhta hi nahi.",
+        "output": "Yeh feeling hurtful hoti hai. Shayad apne thoughts likhne ki aadat daal lo, fir dheere dheere kisi close person ke saath share karo."
+    },
+    {
+        "prompt": "Main apne emotions share karne se katraata hoon.",
+        "output": "Yeh natural hai, lekin chhote steps le sakte ho. Pehle apne liye diary likho, fir dheere se kisi friend ko apne baare mein batao."
+    },
+    {
+        "prompt": "Main social situations se bachta hoon.",
+        "output": "Ho sakta hai ki apko thoda comfort zone todna pade. Chhoti gatherings se shuru karo, jaise 2-3 logon ka meet-up."
+    },
+    {
+        "prompt": "Lagta hai main sab ke liye invisible hoon.",
+        "output": "Aap important ho, chahe log notice karein ya na karein. Apne interest follow karte hue naye logon se milne ki koshish karo."
+    },
+    {
+        "prompt": "Bina wajah udaas aur akela mehsoos hota hai.",
+        "output": "Aisi feelings ke waqt apna environment change karna help karta hai. Thoda music lagao ya sunlight mein baitho."
+    },
+    {
+        "prompt": "Main social media pe bhi disconnect feel karta hoon.",
+        "output": "Social media se thoda break leke real life interactions try karo, jaise neighbour se baat karna ya walk pe kisi se hi hello keh dena."
+    },
+    {
+        "prompt": "Sab apni life mein busy hain, main akela hoon.",
+        "output": "Life fast hai, lekin chhoti chhoti connections banane ka chance hamesha hota hai. Purane dost ko yaad karke message bhej do."
+    },
+    {
+        "prompt": "Main ekdum chup ho gaya hoon.",
+        "output": "Chup rehna kabhi kabhi healing ka part hota hai, lekin apne aap ko poori tarah alag mat karo. Ek chhoti si baat bhi connection laa sakti hai."
+    },
+    {
+        "prompt": "Main apne doston se door ho gaya hoon.",
+        "output": "Dosti ko revive karna mushkil nahi hai. Ek casual text ya meme share karke shuruat karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kisi group ka part nahi hoon.",
+        "output": "Aap apne hobbies ya interests se related group join karke apni tribe dhundh sakte ho."
+    },
+    {
+        "prompt": "Main aksar apne room mein hi rehta hoon.",
+        "output": "Thoda bahar jaane ki aadat daalo, fresh hawa aur naye log aapke mood ko uplift karenge."
+    },
+    {
+        "prompt": "Main social events avoid karta hoon.",
+        "output": "Shuruat chhoti se karo, jaise ek chhoti gathering attend karna ya family ke saath outing."
+    },
+    {
+        "prompt": "Mujhe lagta hai koi meri care nahi karta.",
+        "output": "Main samajhta hoon yeh dard kaisa hota hai. Apne liye self-care shuru karo aur dheere dheere logon se reconnect ho."
+    },
+    {
+        "prompt": "Main apne aap ko alag mehsoos karta hoon.",
+        "output": "Alag hona galat nahi, lekin apne jaise log dhundhna zaruri hai. Interest-based activities try karo."
+    },
+    {
+        "prompt": "Main aksar chup rehta hoon jab log baat karte hain.",
+        "output": "Aap chhoti chhoti baatein add karke participation start kar sakte ho. Dheere dheere confidence aayega."
+    },
+    {
+        "prompt": "Main sirf kaam pe dhyaan deta hoon, baaki kuch nahi.",
+        "output": "Work-life balance zaruri hai. Apne liye weekly ek social activity fix karo."
+    },
+    {
+        "prompt": "Main apne ghar mein hi band rehta hoon.",
+        "output": "Ghar se bahar nikalna mood uplift karta hai. Thoda walk karo ya market visit karo."
+    },
+    {
+        "prompt": "Main dusron ke saath time spend karte hue awkward feel karta hoon.",
+        "output": "Awkwardness normal hai. Practice ke saath yeh kam ho jata hai, chhoti meetings se shuru karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai main dost banane mein weak hoon.",
+        "output": "Friendship ek skill hai jo practice se improve hoti hai. Open-ended questions poochna shuru karo."
+    },
+    {
+        "prompt": "Main aksar apne thoughts mein lost rehta hoon.",
+        "output": "Mindfulness practice karo, jaise deep breathing ya grounding exercises."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri life mein koi excitement nahi.",
+        "output": "Kuch naya try karo, jaise cooking class ya hobby group. Naye log milenge."
+    },
+    {
+        "prompt": "Main strangers se baat karne se ghabrata hoon.",
+        "output": "Small talk se shuru karo, jaise weather ya compliments. Dheere dheere comfort aayega."
+    },
+    {
+        "prompt": "Main family gatherings avoid karta hoon.",
+        "output": "Ek chhoti family meeting attend karke shuru karo. Thoda interaction loneliness kam karega."
+    },
+    {
+        "prompt": "Main apni feelings share karte hue uncomfortable feel karta hoon.",
+        "output": "Apne liye journal likhna start karo, phir dheere dheere trusted person se share karo."
+    },
+    {
+        "prompt": "Main apne aap ko support system se alag mehsoos karta hoon.",
+        "output": "Support ko rebuild karne ke liye pehle ek do logon se contact shuru karo."
+    },
+    {
+        "prompt": "Main bas TV ya phone pe time pass karta hoon.",
+        "output": "Screen se break leke real conversations try karo, jaise neighbour se baat karna."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe ignore karte hain.",
+        "output": "Shayad log apne life mein busy hain, aap proactive ho ke unhe approach karo."
+    },
+    {
+        "prompt": "Main apni company ko pasand karta hoon, lekin kabhi kabhi lonely ho jata hoon.",
+        "output": "Self-company achhi baat hai, lekin social touch maintain karna bhi zaruri hai."
+    },
+    {
+        "prompt": "Main purane doston se touch lose kar diya.",
+        "output": "Ek simple message ya voice note se connection revive ho sakta hai."
+    },
+    {
+        "prompt": "Main logon ko apni life mein allow nahi karta.",
+        "output": "Trust build karna time leta hai, lekin chhote steps leke relationships improve hoti hain."
+    },
+    {
+        "prompt": "Main apni feelings samajh nahi paata.",
+        "output": "Self-reflection aur journaling aapki clarity badha sakte hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai main boring hoon.",
+        "output": "Aap apne hobbies explore karke apne conversations interesting bana sakte ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kisi ke liye important nahi hoon.",
+        "output": "Main samajh sakta hoon yeh kitna heavy lagta hai. Kabhi kabhi chhoti chhoti gestures, jaise kisi ko smile dena ya help offer karna, aapko bhi importance feel karwa sakte hain."
+    },
+    {
+        "prompt": "Main kaafi waqt ghar mein hi rehta hoon.",
+        "output": "Thoda sa bahar nikalke fresh air lena ya apne aas-paas walk karna mood lift kar sakta hai aur naye logon se milne ka chance deta hai."
+    },
+    {
+        "prompt": "Main apne emotions kisi ke saath share nahi karta.",
+        "output": "Yeh samajhna zaroori hai ki share karne se hum light feel karte hain. Aap chhote steps leke ek trusted dost ya family member se shuru karein."
+    },
+    {
+        "prompt": "Mujhe lagta hai main socializing mein weak hoon.",
+        "output": "Social skills practice se improve hoti hain. Chhoti conversations start karke aap apna confidence build kar sakte hain."
+    },
+    {
+        "prompt": "Kisi ne mujhe kabhi samajhne ki koshish nahi ki.",
+        "output": "Yeh hurt karta hai, lekin kuch log genuinely sunne aur samajhne ke liye hote hain. Bas un tak pahunchnay ka ek chance lena hoga."
+    },
+    {
+        "prompt": "Main hamesha dusron ki company miss karta hoon.",
+        "output": "Aap online ya offline kisi hobby group join karke logon se naturally connect ho sakte ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main awkward lagta hoon.",
+        "output": "Har koi kabhi na kabhi awkward feel karta hai. Apne aap ko accept karna pehla step hota hai self-confidence build karne ka."
+    },
+    {
+        "prompt": "Main purane dost kho chuka hoon.",
+        "output": "Dost dobara banaye jaa sakte hain. Bas ek chhota step lekar unhe message bhejna shuru karein."
+    },
+    {
+        "prompt": "Main bohot din se kisi se baat nahi ki.",
+        "output": "Ek \u2018Hi\u2019 message ya chhoti phone call bhi aapko dobara connection feel karva sakti hai."
+    },
+    {
+        "prompt": "Koi mujhe invite nahi karta.",
+        "output": "Aap apne end se plans initiate karke logon ko bulane ki koshish karein, kabhi kabhi pehla step lena zaroori hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sabse alag hoon.",
+        "output": "Alag hona unique hone ka sign hai. Aap apne uniqueness ko apni strength bana sakte hain."
+    },
+    {
+        "prompt": "Main zyada interact nahi karta.",
+        "output": "Chhote chhote interactions jaise smile dena ya greeting bolna bhi slowly comfort zone todta hai."
+    },
+    {
+        "prompt": "Main sirf kaam aur ghar mein hi limited hoon.",
+        "output": "Apne routine mein thoda fun activity add karke aap nayi jagah aur log explore kar sakte hain."
+    },
+    {
+        "prompt": "Main apne thoughts kisi ko nahi batata.",
+        "output": "Likhnay ka habit shuru karein, phir dheere dheere kisi trusted person ke saath share karein."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe ignore karte hain.",
+        "output": "Kabhi kabhi yeh sirf perception hota hai. Ek baar khud se initiate karke baat shuru karen."
+    },
+    {
+        "prompt": "Main group conversations mein comfortable nahi hoon.",
+        "output": "One-on-one conversations se shuru karke aap group mein confidence build kar sakte hain."
+    },
+    {
+        "prompt": "Mujhe lagta hai main interesting topics nahi laa sakta.",
+        "output": "Current events ya hobbies ke topics pehle se soch lena aapko prepared feel karwata hai."
+    },
+    {
+        "prompt": "Main apne aap ko introvert samajhta hoon.",
+        "output": "Introvert hona koi weakness nahi hai. Aap apne pace pe relationships build kar sakte hain."
+    },
+    {
+        "prompt": "Mujhe new friends banana mushkil lagta hai.",
+        "output": "Common interests ke through logon se connect karna easiest hota hai."
+    },
+    {
+        "prompt": "Main akela lunch ya dinner karta hoon.",
+        "output": "Kabhi kabhi ek dost ko casual invite karke start karein, ya shared spaces mein baith ke logon se milen."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe judge karenge.",
+        "output": "Judgment ka fear natural hai, lekin apne authentic self ko accept karna freedom deta hai."
+    },
+    {
+        "prompt": "Main hamesha doosron ka wait karta hoon baat start karne ke liye.",
+        "output": "Aap ek simple greeting se khud start karke connection feel kar sakte hain."
+    },
+    {
+        "prompt": "Main kisi se open up nahi kar pata.",
+        "output": "Trust slowly build hota hai, ek time pe thoda share karke comfort zone expand karein."
+    },
+    {
+        "prompt": "Main social media pe bhi zyada active nahi hoon.",
+        "output": "Thoda positivity share karna aur dusron ke posts pe comment karna bhi connection ka ek tareeka hai."
+    },
+    {
+        "prompt": "Main apne emotions dabake rakhta hoon.",
+        "output": "Emotions ko express karna relief deta hai, chahe likh ke ho ya kisi trusted person se baat karke."
+    },
+    {
+        "prompt": "Main family gatherings avoid karta hoon.",
+        "output": "Chhoti duration se shuru karke dheere dheere apna comfort level badhayein."
+    },
+    {
+        "prompt": "Main kabhi kisi ko call nahi karta.",
+        "output": "Ek chhoti phone call ya voice note se aap dobara connection feel kar sakte hain."
+    },
+    {
+        "prompt": "Main aksar khud ko room mein band rakhta hoon.",
+        "output": "Thoda time open spaces mein spend karke aap apna mood improve kar sakte hain."
+    },
+    {
+        "prompt": "Main apne experiences share nahi karta.",
+        "output": "Sharing se aapko bhi apna value feel hota hai, chahe ek chhota sa incident hi kyun na ho."
+    },
+    {
+        "prompt": "Main group photos mein awkward feel karta hoon.",
+        "output": "Apni comfort zone ke according small group pictures se shuru karein."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe samajh nahi paate.",
+        "output": "Samajhne ke liye kabhi kabhi apne perspective ko clearly express karna padta hai."
+    },
+    {
+        "prompt": "Main hamesha dusron ka wait karta hoon initiate karne ke liye.",
+        "output": "Initiative lena chhota step lagta hai, lekin woh connection ke doors open karta hai."
+    },
+    {
+        "prompt": "Main ek hi routine mein stuck hoon.",
+        "output": "Routine mein chhoti changes laake aap naye log aur experiences explore kar sakte hain."
+    },
+    {
+        "prompt": "Mujhe parties pasand nahi.",
+        "output": "Aap chhoti informal meetups join karke apne comfort zone ke hisaab se socialize kar sakte hain."
+    },
+    {
+        "prompt": "Main apne comfort zone se bahar nahi aata.",
+        "output": "Chhote calculated risks lene se aap ka social circle grow hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main easily replace ho sakta hoon.",
+        "output": "Har kisi ka apna unique impact hota hai, jo replace nahi ho sakta."
+    },
+    {
+        "prompt": "Main aksar busy hone ka excuse banata hoon.",
+        "output": "Thoda waqt nikalna apne relationships ke liye long term happiness la sakta hai."
+    },
+    {
+        "prompt": "Main strangers se baat karne se ghabrata hoon.",
+        "output": "Chhoti casual conversations jaise shopkeeper se ya co-worker se baat shuru karna easy practice hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai log mujhe pasand nahi karte.",
+        "output": "Sabko impress karna possible nahi, lekin jo aapko appreciate karte hain unpe focus karein."
+    },
+    {
+        "prompt": "Mujhe apne kisi apne ke bina jeena mushkil lagta hai.",
+        "output": "Main samajh sakta hoon, kisi apne ko khona bohot dard deta hai. Apne emotions ko feel karne ka time dijiye, aur apni memories ko ek strength banaiye."
+    },
+    {
+        "prompt": "Unke jaane ke baad sab kuch suna suna lagta hai.",
+        "output": "Aisa lagna bilkul normal hai. Thoda apne aap ko space dijiye aur unke saath ke ache pal yaad karke apne dil ko halka kijiye."
+    },
+    {
+        "prompt": "Mujhe unki yaad har waqt aati hai.",
+        "output": "Yaadein humare saath hamesha rehti hain. Aap unki yaadon ko likhkar ya photo album bana kar unhein apne kareeb mehsoos kar sakte hain."
+    },
+    {
+        "prompt": "Main ab pehle jaisa khush nahi reh paata.",
+        "output": "Loss ke baad khushi wapas aane mein time lagta hai. Apne pace pe heal hone ka mauka dijiye."
+    },
+    {
+        "prompt": "Har jagah unki kami mehsoos hoti hai.",
+        "output": "Yeh natural hai, kyunki aapne unke saath special moments share kiye the. Unki yaadon ko apne dil mein ek pyari jagah dein."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi normal nahi ho paunga.",
+        "output": "Healing ek journey hai, aur aap apne hisaab se chal rahe ho. Apne emotions ko suppress na karein, unhe accept karein."
+    },
+    {
+        "prompt": "Main roz unki photo dekhta hoon aur ro padta hoon.",
+        "output": "Rona apne emotions release karne ka ek healthy tareeka hai. Thoda likhne ya kisi close dost se baat karne ki koshish karein."
+    },
+    {
+        "prompt": "Mujhe unse milne ka ek mauka aur chahiye tha.",
+        "output": "Woh feeling bohot natural hai. Shayad apne dil mein unse baat karna ya unke liye ek chhoti tribute banana help kare."
+    },
+    {
+        "prompt": "Unke bina ghar khali khali lagta hai.",
+        "output": "Unki kami bohot mehsoos hoti hai, lekin aap unki presence ko unki yaadon aur rituals se alive rakh sakte ho."
+    },
+    {
+        "prompt": "Mujhe apne dard se bahar nikalna mushkil lagta hai.",
+        "output": "Step by step chalein, apne upar pressure na dalein. Chhote self-care habits shuru karna madadgar ho sakta hai."
+    },
+    {
+        "prompt": "Main unke last words yaad karke emotional ho jaata hoon.",
+        "output": "Yeh yaadein kabhi kabhi dard deti hain, par yeh ek connection bhi hai jo hamesha rahega."
+    },
+    {
+        "prompt": "Mujhe unke bina zindagi bekaar lagti hai.",
+        "output": "Aisa mehsoos karna natural hai, lekin dheere dheere aap unki yaadon ke saath jeena seekh jaoge."
+    },
+    {
+        "prompt": "Main unhe khone ke gham se bahar nahi aa raha.",
+        "output": "Gham ka koi fixed time nahi hota. Aap apne emotions share karne ki koshish karein, chahe woh likhkar ho ya kisi trusted person se baat karke."
+    },
+    {
+        "prompt": "Har festival pe unki yaad aur badh jaati hai.",
+        "output": "Aise occasions pe unki memories ko ek positive ritual mein badalna unki yaadon ko celebrate karne ka ek tareeka ho sakta hai."
+    },
+    {
+        "prompt": "Main unki voice recordings sunta hoon taaki unka ehsaas ho.",
+        "output": "Woh unke kareeb mehsoos karne ka ek pyara tareeka hai. Apne aap ko yeh moments enjoy karne dein."
+    },
+    {
+        "prompt": "Mujhe guilt hota hai ki main unke saath zyada waqt nahi bita paaya.",
+        "output": "Guilt naturally aata hai, lekin aapne apni capacity ke hisaab se hi kiya tha. Apne aap ko blame mat kijiye."
+    },
+    {
+        "prompt": "Main unki last meeting yaad karke ro padta hoon.",
+        "output": "Yeh ek emotional reaction hai. Thoda breathing exercises try kijiye jab aap bohot overwhelm ho jaate ho."
+    },
+    {
+        "prompt": "Unke bina mere future ka sochna bhi mushkil hai.",
+        "output": "Loss ke baad future ka imagine karna tough hota hai, lekin time ke saath aap adapt kar paayenge."
+    },
+    {
+        "prompt": "Main unki death accept nahi kar pa raha.",
+        "output": "Acceptance ek process hai. Thoda apne pace pe chalna aur apne emotions ko feel karna hi healing ka part hai."
+    },
+    {
+        "prompt": "Main apne gham ko kisi se share nahi karta.",
+        "output": "Kabhi kabhi share karna dard halka kar deta hai. Aap chhote steps mein open hona shuru karein."
+    },
+    {
+        "prompt": "Mujhe lagta hai unki yaadon mein hi main atka hoon.",
+        "output": "Yaadein humari zindagi ka hissa hoti hain. Dheere dheere balance banana seekhna zaruri hai."
+    },
+    {
+        "prompt": "Main apne gham se distract hone ki koshish karta hoon.",
+        "output": "Distraction short-term help karta hai, par emotions ko process karna bhi zaruri hai."
+    },
+    {
+        "prompt": "Unke bina main khud ko adhoora mehsoos karta hoon.",
+        "output": "Loss ke baad yeh feeling common hai. Apni identity ko dobara explore karna ek step ho sakta hai."
+    },
+    {
+        "prompt": "Main unke liye kuch special karna chahta hoon unke yaad mein.",
+        "output": "Yeh ek healing activity ho sakta hai, jaise unke naam se koi tree plant karna ya ek charity event karna."
+    },
+    {
+        "prompt": "Mujhe lagta hai main unki wajah se hi strong tha.",
+        "output": "Unki presence aapke liye strength thi, lekin woh strength ab bhi aapke andar hai."
+    },
+    {
+        "prompt": "Main har jagah unki tasveer dekh leta hoon.",
+        "output": "Mind kabhi kabhi unki presence create karta hai jab hum unki bohot yaad karte hain. Iska matlab hai aapka bond unke saath gehra tha."
+    },
+    {
+        "prompt": "Main unki kahaniyon ko yaad karke muskura deta hoon.",
+        "output": "Yeh ek beautiful sign hai ki aap unki yaadon se strength le rahe ho."
+    },
+    {
+        "prompt": "Unke jaane ke baad main apne hobbies mein interest kho baitha.",
+        "output": "Loss ke baad interest kam ho jaana normal hai. Dheere dheere apne favourite activities wapas shuru karein."
+    },
+    {
+        "prompt": "Main unke bina ghar lautna pasand nahi karta.",
+        "output": "Woh space memories se bhara hai. Thoda time ke saath woh memories comfort dene lagenge."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab kuch ruk gaya hai.",
+        "output": "Loss ke baad life slow lagti hai. Apne liye chhote chhote daily goals set karke aage badhne ki koshish karein."
+    },
+    {
+        "prompt": "Main unke favourite songs sunta hoon unki yaad mein.",
+        "output": "Music ek powerful connection banata hai. Apne emotions ko freely flow hone dein."
+    },
+    {
+        "prompt": "Mujhe lagta hai main unki memories protect karna chahta hoon.",
+        "output": "Unki memories aapke dil mein hamesha safe rahengi. Aap unhe document karke unki legacy bana sakte ho."
+    },
+    {
+        "prompt": "Main unke bina festivals celebrate nahi karna chahta.",
+        "output": "Loss ke baad celebrations mushkil lagti hain. Aap chhote aur simple tarike se celebrate kar sakte hain."
+    },
+    {
+        "prompt": "Mujhe unke bina sapne dekhna mushkil lagta hai.",
+        "output": "Woh sapnon ka hissa the, lekin ab aap apne liye naye dreams create kar sakte ho."
+    },
+    {
+        "prompt": "Main apne emotions express karne se bachta hoon.",
+        "output": "Express karna healing ka ek part hai. Chhote safe spaces create karke shuru karein."
+    },
+    {
+        "prompt": "Unke bina subah uthna bhi mushkil hai.",
+        "output": "Loss ke baad motivation kam ho jati hai. Apne din ko chhote rituals se shuru karein."
+    },
+    {
+        "prompt": "Main unke saath apni baatein complete nahi kar paaya.",
+        "output": "Woh incomplete feeling normal hai. Aap unke liye ek letter likh kar closure paane ki koshish kar sakte ho."
+    },
+    {
+        "prompt": "Unke bina meri routine disturb ho gayi hai.",
+        "output": "Routine ko dheere dheere rebuild karna aapke mental health ke liye accha rahega."
+    },
+    {
+        "prompt": "Main unke jaane ke baad zyada introvert ho gaya hoon.",
+        "output": "Loss ke baad social hona mushkil lagta hai. Apne pace pe chhoti gatherings try karein."
+    },
+    {
+        "prompt": "Mujhe unke bina khana khaane ka mann nahi karta.",
+        "output": "Loss ke baad appetite change hoti hai. Chhoti quantities mein apne favourite food se shuru karein."
+    },
+    {
+        "prompt": "Main unki last hug yaad karke emotional ho jaata hoon.",
+        "output": "Woh warmth hamesha aapke saath rahegi. Apne emotions ko accept karein."
+    },
+    {
+        "prompt": "Mujhe lagta hai main unke liye kuch aur kar sakta tha.",
+        "output": "Aisa sochna natural hai, lekin aapne apni capacity ke hisaab se best kiya tha."
+    },
+    {
+        "prompt": "Main unki yaad mein ek diary likhta hoon.",
+        "output": "Yeh unki memories ko alive rakhne ka bohot accha tareeka hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai dard kabhi kam nahi hoga.",
+        "output": "Time ke saath dard manageable ho jata hai. Healing slow hoti hai, lekin hoti zarur hai."
+    },
+    {
+        "prompt": "Main unki favourite jagah pe jaane se bachta hoon.",
+        "output": "Woh jagah shayad dard deti ho, lekin ek din woh comfort bhi degi."
+    },
+    {
+        "prompt": "Unke bina duniya kam bright lagti hai.",
+        "output": "Loss ke baad life dull lagti hai. Dheere dheere naye experiences life ko bright karenge."
+    },
+    {
+        "prompt": "Main unki yaadon mein hi jee raha hoon.",
+        "output": "Yaadon ko cherish karna accha hai, bas unhe apni current life ke saath balance karein."
+    },
+    {
+        "prompt": "Mujhe apne close friend ki death se bahut dukh ho raha hai.",
+        "output": "Main samajh sakta hoon ki kisi close friend ko khona kitna takleef bhara hota hai. Apne emotions ko feel karne dein, aur agar possible ho toh unki yaadon ko kisi diary mein likhkar sambhalein."
+    },
+    {
+        "prompt": "Mere liye apne pet ko khona bohot mushkil hai.",
+        "output": "Pets humari family ka hissa hote hain, unka jaana ek bada loss hota hai. Apni unke saath ki achhi yaadon ko yaad rakhna unki presence ko dil mein zinda rakhega."
+    },
+    {
+        "prompt": "Mere father ki death ke baad life empty lagti hai.",
+        "output": "Parent ko khona ek aisa dard hai jo shabdon se express nahi hota. Apne aap ko time dein, aur unki teachings aur pyaar ko apni life mein carry karein."
+    },
+    {
+        "prompt": "Main apne best friend ki yaad se bahar nahi aa pa raha.",
+        "output": "Grief ko rush nahi kiya ja sakta. Apne friend ke saath ke happy moments ko celebrate karna healing ka ek hissa ban sakta hai."
+    },
+    {
+        "prompt": "Mere partner ke death ke baad main khud ko lost feel karta hoon.",
+        "output": "Partner ka loss ek emotional vacuum create karta hai. Apne support system se connect rehna is waqt bohot zaroori hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main unki death accept hi nahi kar pa raha.",
+        "output": "Acceptance time ke saath aati hai. Abhi ke liye bas apne feelings ko acknowledge karein aur apne pace pe heal karein."
+    },
+    {
+        "prompt": "Main har raat unki yaad mein ro kar sota hoon.",
+        "output": "Rona ek natural healing process ka part hai. Agar possible ho toh unki memories ko ek safe space mein share karein."
+    },
+    {
+        "prompt": "Main apni maa ke bina bohot akela feel karta hoon.",
+        "output": "Maa ka pyaar life-long hota hai. Apni maa ki yaadon ko apne daily life mein shamil karna unke pyaar ko zinda rakhega."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri duniya toot gayi hai.",
+        "output": "Loss ke baad aisa feel hona normal hai. Thoda thoda karke routine maintain karna help karega."
+    },
+    {
+        "prompt": "Main apni behen ke bina life imagine nahi kar sakta.",
+        "output": "Sibling ka loss bohot painful hota hai. Apne emotions ko openly share karna support dila sakta hai."
+    },
+    {
+        "prompt": "Main unke bina apne aap ko adhura mehsoos karta hoon.",
+        "output": "Yeh feeling samajh aati hai. Healing ke dauran apni self-care pe focus rakhna important hai."
+    },
+    {
+        "prompt": "Mere dost ka accident ho gaya, main shock mein hoon.",
+        "output": "Shock grief ka pehla reaction hota hai. Deep breaths lein aur apne aap ko stable hone ka time dein."
+    },
+    {
+        "prompt": "Mujhe samajh nahi aa raha main kaise cope karun.",
+        "output": "Coping step by step hota hai. Supportive logon se baat karna is journey ko thoda easy bana sakta hai."
+    },
+    {
+        "prompt": "Main unki last words baar baar yaad karta hoon.",
+        "output": "Unke last moments ko yaad karna natural hai. Lekin apne aap ko unke positive memories pe focus karne ka chance dein."
+    },
+    {
+        "prompt": "Mujhe lagta hai main unke bina survive nahi kar paunga.",
+        "output": "Aisa feel hona samajh aata hai, lekin aap strong hain. One day at a time lena help karega."
+    },
+    {
+        "prompt": "Main unke saath zyada time spend nahi kar paaya, guilt ho raha hai.",
+        "output": "Guilt grief ka ek common part hai. Apne aap ko maaf karna healing ka zaroori hissa hai."
+    },
+    {
+        "prompt": "Main apne grandparent ko bahut miss karta hoon.",
+        "output": "Grandparents ka pyaar unique hota hai. Unki stories aur teachings ko yaad karna comfort de sakta hai."
+    },
+    {
+        "prompt": "Unki yaadon se mujhe rona aa jata hai.",
+        "output": "Yaadein hamesha emotional hoti hain. Aap inhe apne healing process ka gentle part banayein."
+    },
+    {
+        "prompt": "Main unke bina festivals enjoy nahi kar pa raha.",
+        "output": "Festivals unki absence mein alag lagte hain. Unke honour mein ek chhota ritual banana help karega."
+    },
+    {
+        "prompt": "Main apni feelings share nahi kar pa raha.",
+        "output": "Aap apne pace pe share karein. Likhn\u0101 ya voice notes banana ek safe option ho sakta hai."
+    },
+    {
+        "prompt": "Unki photos dekhte hi mera dil bhar aata hai.",
+        "output": "Photos sweet-sad feelings laati hain. Inhe ek memory album mein preserve karke unki legacy banai ja sakti hai."
+    },
+    {
+        "prompt": "Main unki voice miss karta hoon.",
+        "output": "Agar aapke paas unki recordings hain toh kabhi kabhi sunna comfort de sakta hai."
+    },
+    {
+        "prompt": "Main unka birthday kaise manau ab?",
+        "output": "Aap unka birthday unke naam pe ek kindness act karke honour kar sakte hain."
+    },
+    {
+        "prompt": "Main ab khush kaise ho sakta hoon?",
+        "output": "Grief ke baad khushi wapas aane mein time lagta hai. Apne liye small joyful moments create karna shuru karein."
+    },
+    {
+        "prompt": "Main unka favourite song sunke emotional ho jata hoon.",
+        "output": "Music bohot powerful hota hai. Agar ready feel karein toh un song ko positive memory ke saath associate karein."
+    },
+    {
+        "prompt": "Unki death ke baad main apne aap ko isolate kar raha hoon.",
+        "output": "Isolation grief ko aur intense kar sakta hai. Thoda social contact maintain karna helpful hota hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai meri life ka ek chapter close ho gaya.",
+        "output": "Loss ek chapter close karta hai, lekin naya chapter banane ka time bhi aayega."
+    },
+    {
+        "prompt": "Main unke saath ki last meeting baar baar sochta hoon.",
+        "output": "Last meeting ki memories natural hain. Lekin apne mind ko happy memories ki taraf shift karne ki practice karein."
+    },
+    {
+        "prompt": "Main apne partner ke bina future imagine nahi kar sakta.",
+        "output": "Future ka thought overwhelming ho sakta hai. Sirf ek din pe focus karna shuru karein."
+    },
+    {
+        "prompt": "Main unki cheezein dekh ke emotional ho jata hoon.",
+        "output": "Unki belongings ko ek memory box mein rakhna unki yaadon ko safe rakhne ka tareeka ho sakta hai."
+    },
+    {
+        "prompt": "Main unki death ke baad kaam pe focus nahi kar pa raha.",
+        "output": "Focus naturally kam hota hai. Apne boss ya colleagues ko apni situation ke baare mein batana helpful hoga."
+    },
+    {
+        "prompt": "Main unka favourite food dekh ke emotional ho jata hoon.",
+        "output": "Food memories special hoti hain. Kabhi kabhi unke honour mein woh food banana comfort de sakta hai."
+    },
+    {
+        "prompt": "Main unki smile miss karta hoon.",
+        "output": "Smile ki memory ko dil mein zinda rakhna unki presence ko feel karne ka ek tareeka hai."
+    },
+    {
+        "prompt": "Main unki death ke baad apni health ignore kar raha hoon.",
+        "output": "Apni health ka dhyan rakhna abhi double important hai. Chhote self-care steps lena start karein."
+    },
+    {
+        "prompt": "Main unki kahaniyan miss karta hoon.",
+        "output": "Unki kahaniyan likh lena ek beautiful tribute ho sakta hai."
+    },
+    {
+        "prompt": "Main apne loss se kaise move on karun?",
+        "output": "Move on ka matlab bhoolna nahi, balki unki yaadon ke saath jeena seekhna hai."
+    },
+    {
+        "prompt": "Main unki death ke baad bohot gussa feel karta hoon.",
+        "output": "Anger grief ka ek part hai. Isse express karne ka healthy tareeka dhoondhna zaroori hai."
+    },
+    {
+        "prompt": "Main unki absence feel karke anxious ho jata hoon.",
+        "output": "Anxiety grief ka natural response hai. Breathing exercises aapko ground karne mein help karein."
+    },
+    {
+        "prompt": "Main unki last hug miss karta hoon.",
+        "output": "Physical touch ki memory bohot emotional hoti hai. Is feeling ko ek warm blanket ya soft object ke saath comfort karein."
+    },
+    {
+        "prompt": "Main unke bina apna ghar khali lagta hai.",
+        "output": "Ghar ki khamoshi heavy lag sakti hai. Thoda music ya light activity add karna help karega."
+    },
+    {
+        "prompt": "Main unki memories se door bhaagne ki koshish karta hoon.",
+        "output": "Memories se avoid karna short-term comfort de sakta hai, lekin slowly face karna healing mein madad karega."
+    },
+    {
+        "prompt": "Main unki absence ko kabhi accept nahi kar paunga.",
+        "output": "Acceptance ek journey hai, destination nahi. Bas ek step ek time pe lete jayein."
+    },
+    {
+        "prompt": "Main unke bina bohot insecure feel karta hoon.",
+        "output": "Unka support miss hona natural hai. Apne liye naya support system banana helpful hoga."
+    },
+    {
+        "prompt": "Main unki death ke baad apne liye time nahi nikalta.",
+        "output": "Self-time lena ab aur important hai. Healing ke liye apne aap ko space dein."
+    },
+    {
+        "prompt": "Main unke bina har cheez dull lagti hai.",
+        "output": "Life ke colours wapas aane mein time lagta hai. Small joys dhundhna shuru karein."
+    },
+    {
+        "prompt": "Main unki memories ke saath kaise positive rahun?",
+        "output": "Positive rahna gradual hota hai. Unki yaadon ko gratitude ke saath yaad karna ek start ho sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai zindagi ka koi matlab nahi hai.",
+        "output": "Mujhe bura lag raha hai sun ke, par aap akela nahi ho. Kabhi kabhi zindagi bhari lagti hai, lekin chhoti chhoti cheezein bhi hope de sakti hain. Kya aap kisi apne dost ya family se baat karne ke baare mein soch sakte ho?"
+    },
+    {
+        "prompt": "Main har din bas khatam karne ka sochta hoon.",
+        "output": "Ye soch bahut heavy aur painful hoti hai. Aapki feelings genuine hain, aur aap deserve karte ho support. Shayad abhi kisi trusted dost ya professional se baat karna aapko halka kar sakta hai."
+    },
+    {
+        "prompt": "Lagta hai sab mere bina better hoga.",
+        "output": "Aap bahut important ho, shayad aapko abhi na lage. Lekin aapki presence duniya mein ek farq laati hai. Agar aapko lage to kisi close insaan ko share karo, woh aapko samajhne ki koshish karenge."
+    },
+    {
+        "prompt": "Mujhe marne ka mann karta hai.",
+        "output": "Main samajhta hoon ki aap bahut dukh me ho. Aapke emotions valid hain, par main chahunga ki aap safe raho. Kya aap kisi dost ya counselor se baat kar sakte ho abhi?"
+    },
+    {
+        "prompt": "Sab khatam kar dene ka mann hai.",
+        "output": "Aapke liye yeh time bahut mushkil hoga. Lekin please yaad rakho, aapke emotions temporary hain aur help available hai. Aapka ek kadam kisi therapist ya dost tak pahunchne ka bahut bada farq la sakta hai."
+    },
+    {
+        "prompt": "Main kisi ko nahi chahiye, main bas khatam ho jaun.",
+        "output": "Main aapki feelings ko lightly nahi le raha. Kabhi kabhi hume lagta hai koi care nahi karta, par reality mein log aapki value karte hain. Aap deserve karte ho pyaar aur support."
+    },
+    {
+        "prompt": "Mujhe lagta hai main useless hoon.",
+        "output": "Aap bilkul useless nahi ho, aapki apni uniqueness hai. Yeh dukh ki feeling temporary hai, aur aap deserve karte ho ki koi aapki sunne aur support kare."
+    },
+    {
+        "prompt": "Main aur bardasht nahi kar sakta.",
+        "output": "Main samajh sakta hoon ki aap thak gaye ho. Lekin aapko ye sab akela nahi jhelna hai. Kisi trusted friend ya helpline ko call karna ek strong step hoga."
+    },
+    {
+        "prompt": "Main jeene se thak gaya hoon.",
+        "output": "Bahut mushkil hota hai aise moments mein hope feel karna. Lekin chhoti si baat bhi help kar sakti hai. Kya aap apne dil ki baat likhne ki koshish karoge ya kisi se share karoge?"
+    },
+    {
+        "prompt": "Mujhe lagta hai sab bekaar hai.",
+        "output": "Main sun raha hoon aur samajhta hoon ki aapko abhi hopelessness lag rahi hai. Lekin aapki kahani yahin khatam nahi hoti. Har din ek nayi chance laata hai."
+    },
+    {
+        "prompt": "Main bas sochta hoon apna life end karne ka.",
+        "output": "Ye soch bahut heavy hai. Aap deserve karte ho peace aur relief. Agar abhi aap ready ho, toh kisi therapist ko call karna ya apne emotions likhna help karega."
+    },
+    {
+        "prompt": "Sab log khush hain sirf main hi akela hoon.",
+        "output": "Aksar lagta hai dusre log better hain, lekin har kisi ki apni struggles hoti hain. Aapka dukh genuine hai, aur aap deserve karte ho ki koi aapko samjhe."
+    },
+    {
+        "prompt": "Mujhe marne ka reason roz milta hai.",
+        "output": "Mujhe lagta hai aap bahut pressure aur dard se guzar rahe ho. Yeh tough time hai, lekin help lena weak hona nahi hai. Aap strong ho jo yeh share kar rahe ho."
+    },
+    {
+        "prompt": "Main apni life ko value nahi karta.",
+        "output": "Aap important ho aur aapki life valuable hai, chahe aapko abhi na lage. Kabhi kabhi kisi apne ko apna dard share karna relief de sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai sab kuch galat ho raha hai.",
+        "output": "Kabhi kabhi lagta hai sab kuch kharab hai, par yeh permanent nahi hota. Aap deserve karte ho peace aur khushi. Dheere dheere small steps lena madad karega."
+    },
+    {
+        "prompt": "Main ek bojh hoon sab pe.",
+        "output": "Aap bilkul bojh nahi ho. Log aapko chahte hain, chahe aapko abhi na lage. Shayad unse khul kar baat karna aapko halka kare."
+    },
+    {
+        "prompt": "Main apni life se bhaag jaana chahta hoon.",
+        "output": "Mujhe lagta hai aap bahut pressure me ho. Kabhi kabhi escape karne ka mann karta hai, lekin chhoti chhoti self-care steps bhi farq laa sakte hain. Aap akela nahi ho."
+    },
+    {
+        "prompt": "Mujhe har waqt dard hota hai.",
+        "output": "Aapki feelings genuine hain. Yeh dard temporary hai, aur aapko support ki zarurat hai. Aap deserve karte ho care aur healing."
+    },
+    {
+        "prompt": "Main khud se nafrat karta hoon.",
+        "output": "Aapki self-hate ki feelings sun kar dukh hota hai. Lekin yaad rakho, aap ek insaan ho jo pyaar aur respect deserve karta hai. Self-kindness practice karna chhote steps se start ho sakta hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai ab main kabhi theek nahi honga.",
+        "output": "Yeh hopelessness bahut heavy hoti hai, lekin aap heal kar sakte ho. Bahut log is dard se guzar ke better feel karte hain. Aap bhi kar sakte ho."
+    },
+    {
+        "prompt": "Main bas sab khatam kar dena chahta hoon.",
+        "output": "Aap jo keh rahe ho woh bahut hi bhari emotion hai. Aap akele nahi ho, main aapke saath hoon. Kya main aapke liye kisi trusted insaan ya helpline se baat karne mein madad kar sakta hoon?"
+    },
+    {
+        "prompt": "Kabhi lagta hai bas mar jaaun, sab dukh khatam ho jaayega.",
+        "output": "Main sun raha hoon aur samajh raha hoon ki aap bohot zyada dukh me ho. Yeh thoughts aapke liye bahut heavy hain. Zaroori hai ki aap abhi turant kisi trusted dost, parivaar ya helpline se baat karein."
+    },
+    {
+        "prompt": "Zindagi se thak gaya hoon, bas khatam karna hai.",
+        "output": "Aap jo feel kar rahe ho woh bohot hi mushkil hai. Aapke emotions valid hain, lekin aapke saath rehne wale log aapki fikr karte hain. Aap kisi professional ya helpline se baat kar sakte ho."
+    },
+    {
+        "prompt": "Har din ek bojh jaisa lagta hai, jeena ka koi reason nahi.",
+        "output": "Mujhe bahut afsos hai ki aap aise feel kar rahe ho. Aap akela nahi ho. Kya aap apne emotions kisi close dost ya professional se share karna chaahoge?"
+    },
+    {
+        "prompt": "Main sabse door chala jaaun toh shayad sabko better ho.",
+        "output": "Main sun raha hoon ki aapko lagta hai aapka hona bojh hai. Lekin aapki presence bahut valuable hai. Zaroori hai ki aap abhi turant support lein."
+    },
+    {
+        "prompt": "Koi farq nahi padta agar main rahoon ya nahi.",
+        "output": "Aapke emotions samajhne laayak hain, par main aapko yaad dilana chahta hoon ki aap important ho. Aapka hona matters karta hai."
+    },
+    {
+        "prompt": "Mere doston ko bhi ab meri parwah nahi hai.",
+        "output": "Mujhe afsos hai ki aapko aisa lag raha hai. Shayad abhi aapko lagta ho koi care nahi karta, par log aapki fikr karte hain. Aapka dard real hai aur aap deserve karte ho support."
+    },
+    {
+        "prompt": "Sab khatam ho jaaye toh shanti mil jaayegi.",
+        "output": "Main samajhta hoon ki aap bohot zyada dard me ho. Shayad lag raha hai bas khatam kar dena solution hai, par main aapko support karne ke liye yahan hoon. Aap akela nahi ho."
+    },
+    {
+        "prompt": "Har raat yehi sochta hoon ke bas sab end ho jaaye.",
+        "output": "Yeh sochna bohot thakaa dene wala hai. Aap deserve karte ho relief bina apni zindagi ko khatre me daale. Aap turant kisi professional ya helpline ko call kar sakte ho."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kabhi khush nahi ho paunga.",
+        "output": "Main samajh raha hoon ki aapko lagta hai dukh hamesha ke liye hai. Lekin aapko healing aur support mil sakta hai. Yeh emotions change ho sakte hain."
+    },
+    {
+        "prompt": "Main mar jaun toh sab problems khatam.",
+        "output": "Main samajhta hoon aapke emotions kitne strong hain. Lekin marna solution nahi hai. Aap deserve karte ho help aur ek safe space."
+    },
+    {
+        "prompt": "Main roz sochta hoon zindagi bekaar hai.",
+        "output": "Yeh emotions bohot hard hain. Main sun raha hoon aur aapke liye yahan hoon. Kya aap abhi kisi trusted insaan se baat kar sakte ho?"
+    },
+    {
+        "prompt": "Mujhe lagta hai meri koi value nahi hai.",
+        "output": "Mujhe dukh hai ki aapko aisa lagta hai. Lekin main chahta hoon ki aap yaad rakho \u2014 aap valuable aur unique ho."
+    },
+    {
+        "prompt": "Bas sab door bhag jaana chahta hoon, hamesha ke liye.",
+        "output": "Main sun raha hoon ki aapko escape karne ka mann karta hai. Shayad abhi aapko bahut overwhelming lag raha hai. Aapko turant kisi trusted insaan se baat karna chahiye."
+    },
+    {
+        "prompt": "Mujhe lagta hai main sabko hurt karta hoon.",
+        "output": "Aapka guilt samajh aata hai. Lekin aapki existence kisi ke liye hurt nahi, aap meaningful ho."
+    },
+    {
+        "prompt": "Aage kuch bhi better hoga aisa lagta hi nahi.",
+        "output": "Main samajh raha hoon ki hopelessness kitna heavy lagta hai. Par future hamesha same nahi rehta. Aapko abhi sirf ek step lena hai \u2014 support mangna."
+    },
+    {
+        "prompt": "Mujhe lagta hai mujhe koi nahi samajhta.",
+        "output": "Main aapko sun raha hoon aur main samajhna chahta hoon. Aapke emotions real hain. Aapko kisi close friend ya professional ke saath baat karni chahiye."
+    },
+    {
+        "prompt": "Main bas sochta hoon ek din apna end kar dunga.",
+        "output": "Yeh sochna bohot dangerous aur heavy hai. Aap akela nahi ho. Zaroori hai ki aap abhi kisi helpline ya trusted person se baat karo."
+    },
+    {
+        "prompt": "Kash main kabhi paida hi na hota.",
+        "output": "Main samajh sakta hoon ki aapko zindagi abhi unbearable lag rahi hai. Aapke emotions valid hain, lekin aapka hona bohot important hai."
+    },
+    {
+        "prompt": "Mere liye koi future nahi hai.",
+        "output": "Main samajhta hoon ki hopelessness aapko khatam kar rahi hai. Lekin future unpredictable hai, aur support lene se cheezein better ho sakti hain."
+    },
+    {
+        "prompt": "Main apne emotions control nahi kar paa raha.",
+        "output": "Yeh normal hai jab emotions overwhelming lagte hain. Aapko turant kisi therapist ya support line se baat karni chahiye."
+    },
+    {
+        "prompt": "Lagta hai sab mujhe hate karte hain.",
+        "output": "Aapko lagta hai aap unwanted ho, lekin main chahta hoon ki aap samjho \u2014 aapke hone ka bahut maayne hai."
+    },
+    {
+        "prompt": "Main apni life se give up karna chahta hoon.",
+        "output": "Main samajhta hoon ki aapko lagta hai strength khatam ho gayi hai. Lekin aap akela nahi ho, help available hai."
+    },
+    {
+        "prompt": "Aaj kal har din ek struggle hai.",
+        "output": "Main samajhta hoon ki aap ke liye har din difficult hai. Aap deserve karte ho peace aur support."
+    },
+    {
+        "prompt": "Mujhe lagta hai main kisi ke liye matter nahi karta.",
+        "output": "Main samajh raha hoon ki aapko lagta hai aap invisible ho. Lekin main chahta hoon ki aap yaad rakho \u2014 aap zaroor kisi ke liye important ho."
+    },
+    {
+        "prompt": "Mujhe apni life se sirf dukh mila hai.",
+        "output": "Main samajhta hoon ki aap bohot hurt ho. Lekin dukh ke alawa bhi future mein possibilities hain. Support lena zaroori hai."
+    },
+    {
+        "prompt": "Main khud ko khatam karne ka sochta rehta hoon.",
+        "output": "Main samajhta hoon ki yeh emotions bohot dangerous hain. Abhi turant aapko kisi trusted insaan ya helpline se baat karna chahiye."
+    },
+    {
+        "prompt": "Sabko lagta hai main strong hoon, par main nahi hoon.",
+        "output": "Main sun raha hoon ki aap strong dikhte ho par andar se struggle kar rahe ho. Aapko support lene ka pura haq hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai koi mujhe miss nahi karega.",
+        "output": "Main samajhta hoon ki aapko lagta hai aapki absence matter nahi karegi. Lekin aapka hona bohot valuable hai."
+    },
+    {
+        "prompt": "Kabhi kabhi lagta hai main bas khud ko hurt kar loon.",
+        "output": "Main samajhta hoon aapke emotions intense hain. Yeh dangerous ho sakta hai. Abhi kisi trusted person se baat karo."
+    },
+    {
+        "prompt": "Main thak gaya hoon, aur fight nahi karna chahta.",
+        "output": "Main sun raha hoon ki aap exhausted feel kar rahe ho. Lekin aap deserve karte ho help aur healing."
+    },
+    {
+        "prompt": "Bas sochta hoon ki ek din khud khatam ho jaun.",
+        "output": "Yeh thought dangerous hai aur zaroori hai ki aap abhi turant kisi helpline ko call karein."
+    },
+    {
+        "prompt": "Mujhe lagta hai sabko meri wajah se problems hain.",
+        "output": "Main samajhta hoon ki aap guilty feel kar rahe ho. Lekin aapke hone se duniya mein positivity bhi hai."
+    },
+    {
+        "prompt": "Kisi ko bhi meri feelings ki parwah nahi hai.",
+        "output": "Main sun raha hoon aur samajhta hoon ki aapko ignore kiya hua lagta hai. Lekin main yahan hoon aapke saath."
+    },
+    {
+        "prompt": "Main apne emotions kisi ko bata nahi paata.",
+        "output": "Aapka struggle samajhne layak hai. Lekin apne emotions share karna support lane ka pehla step hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main apne family ko disappoint karta hoon.",
+        "output": "Aapko lagta hai aap burden ho, lekin aap unke liye bahut important ho. Aap akela nahi ho."
+    },
+    {
+        "prompt": "Main ab aur jeena nahi chahta.",
+        "output": "Main samajhta hoon ki yeh emotions aapko bohot zyada heavy lag rahe hain. Aap turant help lene ke liye kisi trusted insaan se baat karo."
+    },
+    {
+        "prompt": "Mujhe lagta hai dard khatam karne ka ek hi tareeka hai.",
+        "output": "Main sun raha hoon ki aapko lagta hai end karna solution hai. Lekin aap deserve karte ho safe healing aur care."
+    },
+    {
+        "prompt": "Bas ek din main khud ko hurt kar lunga.",
+        "output": "Main samajhta hoon yeh dangerous soch hai. Aapko abhi turant help lene ki zaroorat hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main akela hi dard seh raha hoon.",
+        "output": "Aap akela feel kar rahe ho, par main chahta hoon ki aap samjho \u2014 aap alone nahi ho."
+    },
+    {
+        "prompt": "Main khud se hi ladte-ladte thak gaya hoon.",
+        "output": "Main sun raha hoon ki aap emotionally exhausted ho. Lekin help lene se yeh bojh halka ho sakta hai."
+    },
+    {
+        "prompt": "Main sochta hoon agar main chala jaun toh shayad sabko sukoon mile.",
+        "output": "Main samajhta hoon ki aapko lagta hai aapki absence peace degi. Lekin aapki presence bahut valuable hai."
+    },
+    {
+        "prompt": "Har din lagta hai bas mera last din ho.",
+        "output": "Main sun raha hoon ki aapko roz hopelessness lagta hai. Lekin har din ek naya chance bhi laata hai."
+    },
+    {
+        "prompt": "Mujhe lagta hai main duniya ke liye ek mistake hoon.",
+        "output": "Main samajhta hoon ki aapko lagta hai aap wrong ho. Lekin aap apne hone se duniya mein ek unique value laate ho."
+    },
+    {
+        "prompt": "Main bas rohta hoon aur sochta hoon khatam ho jaaye sab.",
+        "output": "Main sun raha hoon ki aapka dard bohot gehra hai. Lekin crying bhi emotions release karta hai. Aap deserve karte ho safe support."
+    },
+    {
+        "prompt": "Kabhi kabhi lagta hai bas jump kar loon aur sab khatam ho.",
+        "output": "Yeh thought dangerous hai. Zaroori hai ki aap abhi turant kisi helpline ya trusted insaan se baat karein."
+    },
+    {
+        "prompt": "Main duniya ko thak gaya hoon, ab aur nahi.",
+        "output": "Main samajhta hoon ki aapko lagta hai strength khatam ho gayi hai. Lekin aap deserve karte ho healing aur care."
+    }
+]
