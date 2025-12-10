@@ -1,31 +1,53 @@
-from fastapi import FastAPI, HTTPException, Request
+import json
+import requests
+
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-import requests
-import json
 import faiss
 from sentence_transformers import SentenceTransformer
 import numpy as np
+from dotenv import load_dotenv
+from pathlib import Path
+import os
+import google.generativeai as genai
+ # New Gemini client
 
-# Load models and data
+# --- Load environment variables ---
+# ✅ Fix: load .env from current directory instead of hardcoding "llm"
+load_dotenv()
+
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
+
+# ✅ Safety check: ensure key is loaded
+if not GEMINI_API_KEY:
+    raise ValueError("❌ GEMINI_API_KEY not found. Make sure your .env file is in the same folder as main.py")
+
+# --- Initialize Gemini client ---
+# ✅ Fix: client initialization
+genai.configure(api_key=GEMINI_API_KEY)
+
+# --- Load FAISS index and embeddings ---
 index = faiss.read_index("mental_health_faiss.index")
 chunks = np.load("mental_health_chunks.npy", allow_pickle=True)
 embedder = SentenceTransformer("sentence-transformers/LaBSE")
 
 app = FastAPI()
 
-# Add CORS middleware to allow frontend to connect
+# --- CORS setup ---
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],  # In production, replace with specific frontend URL
+    allow_origins=["*"],  # Replace * with frontend URL in production
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
+# --- Constants ---
 OLLAMA_API_URL = "http://localhost:11434/api/generate"
 MODEL_NAME = "hf.co/Qudsiya17/my-llama-gguf:Q4_K_M"
 
+# --- Models ---
 class GenerateRequest(BaseModel):
     prompt: str
     max_tokens: int = 100
@@ -39,85 +61,114 @@ class QueryRequest(BaseModel):
     question: str
     top_k: int = 5
 
-def search_chunks(query_vector, top_k=5):
+# --- Gemini API Function (new syntax) ---
+def query_gemini(prompt: str, max_tokens: int = 300, temperature: float = 0.7):
+    try:
+        model = genai.GenerativeModel("gemini-2.5-flash")
+        response = model.generate_content(prompt)
+        return response.text.strip()
+    except Exception as e:
+        return f"Error contacting Gemini API: {str(e)}"
+
+# --- Search Chunks ---
+def search_chunks(query_vector, top_k=7, threshold=0.15):
     D, I = index.search(np.array([query_vector]), top_k)
-    results = [chunks[i] for i in I[0]]
+    results = []
+    for i, dist in zip(I[0], D[0]):
+        similarity = 1 - dist
+        if similarity >= threshold:
+            results.append(chunks[i])
     return results
 
+# --- Query Endpoint ---
 @app.post("/query")
 async def query_rag(request: QueryRequest):
-    q_vec = embedder.encode(request.question)
-    relevant_chunks = search_chunks(q_vec, request.top_k)
-    context = "\n".join(relevant_chunks)
-    prompt = f"""
-Tum ek mental health assistant ho. Tumhara kaam sirf aur sirf mental health se judi madad dena hai — jaise stress, anxiety, depression, relationship issues, self-confidence, coping strategies, aur inse related topics.
+    user_query = request.question.strip()
 
-Agar user kisi bhi anya topic par sawaal pooche — chahe woh sports, cricket, football, finance, entertainment, politics, science, technology, ya general knowledge ho — tumhe kabhi bhi us topic par jawab nahi dena hai. Chahe user baar-baar pooche ya tumhe majboor karne ki koshish kare, tumhe dridh aur spasht roop se kehna hai ki tum sirf mental health se jude sawalon ka hi jawab dete ho aur doosre topics par madad nahi kar sakte.
+    # Encode and search context
+    q_vec = embedder.encode(user_query)
+    relevant_chunks = search_chunks(q_vec, top_k=request.top_k, threshold=0.15)
 
-Kisi bhi sthiti mein tumhe unrelated topics par charcha nahi karni hai. Tumhe empathetic, supportive aur vinamr roop se inkar karna hai, lekin apni seema kabhi nahi todni hai.
+    # If relevant context found — use RAG (LLaMA model)
+    if relevant_chunks:
+        context = "\n\n".join(relevant_chunks)
+        prompt = f"""
+Tum ek empathetic aur knowledgeable mental health chatbot ho. 
+Sirf niche diye gaye context par based jawab do, hallucination mat karo.
 
-Yahan kuch context diya gaya hai:
-
+Context:
 {context}
 
-User ka sawaal: {request.question}
+User ka sawaal: {user_query}
 
-Agar sawaal mental health se juda hai, toh structured jawab do in sections:
-1. Overview: Issue ko samjhao.
-2. Effects & Risks: Agar handle na kiya toh kya ho sakta hai.
-3. Coping Strategies: Practical steps ya tips.
-4. Additional Advice: Extra suggestions ya warnings.
-
-Agar sawaal mental health se juda nahi hai, toh bina kisi apvaad ke likho:
-"Main sirf mental health se related madad karta hoon. Kripya kisi expert ya doosri jagah se salah lein. Main kisi bhi anya topic par jawab nahi de sakta."
-
-Agar user baar-baar alag-alag topics par sawaal poochta rahe, tab bhi tumhe sirf upar wala vinamr inkar hi dohraana hai. Tum kisi bhi paristhiti mein unrelated topics par baat nahi karoge, aur sirf mental health par hi madad doge.
+Answer likhte waqt dhyaan rakho:
+- Hinglish mein likho (friendly and natural tone)
+- 3–5 sentences banao
+- Har paragraph ek alag point explain kare (Overview, Risks, Coping, Advice)
+- Motivational aur supportive tone rakho
+- Avoid bullet points or lists
+Do not include information outside the provided context.
+Har paragraph ko alag heading ke bina ek coherent point par focus kare.
+Now write a detailed, natural response:
 """
 
-    payload = {
-        "model": MODEL_NAME,
-        "prompt": prompt,
-        "max_tokens": 300
-    }
+        payload = {
+            "model": MODEL_NAME,
+            "prompt": prompt,
+            "max_tokens": 500
+        }
 
-    try:
-        response = requests.post(OLLAMA_API_URL, json=payload, stream=True)
-        response.raise_for_status()
-    except requests.RequestException as e:
-        raise HTTPException(status_code=500, detail=f"Error communicating with Ollama: {str(e)}")
-    full_text = ""
-    for line in response.iter_lines():
-        if line:
-            try:
-                chunk = json.loads(line)
-                full_text += chunk.get("response", "")
-            except json.JSONDecodeError:
-                continue
+        import requests
+        try:
+            response = requests.post(OLLAMA_API_URL, json=payload, stream=False)
+            response.raise_for_status()
+        except requests.RequestException as e:
+            raise HTTPException(status_code=500, detail=f"Error communicating with Ollama: {str(e)}")
 
-    # Return in format expected by frontend
-    return {"reply": full_text.strip()}
+        full_text = ""
+        for line in response.iter_lines():
+            if line:
+                try:
+                    chunk = json.loads(line)
+                    full_text += chunk.get("response", "")
+                except json.JSONDecodeError:
+                    continue
+        return {"reply": full_text.strip()}
 
+    # --- Fallback: use Gemini for any topic (mental or general) ---
+    gemini_prompt = f"""
+Tum ek expert AI ho jo accurate aur safe jawab deta hai bina hallucination ke.
+Agar sawaal mental health ka hai — empathetic aur supportive tone mein likho.
+Agar general topic hai (science, daily life, relationships, etc.) — informative aur friendly tone mein likho.
+Answer hamesha 3–5 sentences mein likho (ek line nahi).
+Each paragraph should flow naturally jaise ek real human conversation.
+Galat information mat do, sirf verified facts aur balanced explanation likho.
+If context is available, consider it; otherwise, provide a general answer.
+Use Hinglish — easy to read and emotionally engaging.
+
+User ka sawaal:
+{user_query}
+"""
+
+    gemini_reply = query_gemini(gemini_prompt)
+    return {"reply": gemini_reply}
+
+# --- Chat-style endpoint ---
 @app.post("/send-message")
 async def send_message(request: MessageRequest):
-    # Convert to format expected by query_rag
     query_request = QueryRequest(question=request.message)
     result = await query_rag(query_request)
     return result
 
-@app.get("/history/{user_id}")
-async def get_history(user_id: str):
-    # In a real app, you'd fetch history from a database
-    # For now, return an empty array which is what the frontend expects
-    return []
-
+# --- Text generation endpoint ---
 @app.post("/generate")
 async def generate_text(request: GenerateRequest):
     payload = {
         "model": MODEL_NAME,
         "prompt": request.prompt,
-        "max_tokens": request.max_tokens
+        "max_tokens": request.max_tokens,
     }
-
+    import requests
     try:
         response = requests.post(OLLAMA_API_URL, json=payload, stream=True)
         response.raise_for_status()
@@ -132,5 +183,4 @@ async def generate_text(request: GenerateRequest):
                 full_text += chunk.get("response", "")
             except json.JSONDecodeError:
                 continue
-
     return {"generated_text": full_text.strip()}
