@@ -10,21 +10,19 @@ import numpy as np
 from dotenv import load_dotenv
 from pathlib import Path
 import os
-import google.generativeai as genai
- # New Gemini client
+import google.generativeai as genai  # New Gemini client
 
 # --- Load environment variables ---
-# ✅ Fix: load .env from current directory instead of hardcoding "llm"
+# Load from project root (correct fix)
 load_dotenv()
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
-# ✅ Safety check: ensure key is loaded
+# Safety check
 if not GEMINI_API_KEY:
     raise ValueError("❌ GEMINI_API_KEY not found. Make sure your .env file is in the same folder as main.py")
 
 # --- Initialize Gemini client ---
-# ✅ Fix: client initialization
 genai.configure(api_key=GEMINI_API_KEY)
 
 # --- Load FAISS index and embeddings ---

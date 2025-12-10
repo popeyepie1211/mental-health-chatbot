@@ -1,31 +1,69 @@
-# Dependencies (for both backend and frontend)
-node_modules/
-mental-health-chatbot-frontend/node_modules/
+# =========================================================
+#                   BACKEND (Python)
+# =========================================================
 
-# Next.js frontend build output and cache
-mental-health-chatbot-frontend/.next/
-mental-health-chatbot-frontend/out/
+# Python virtual environment
+llm/venv/
 
-# Backend Logs
+# Python cache
+llm/__pycache__/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Backend environment files
+.env
+llm/.env
+.env.local
+.env.*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+*.log
 
-# Environment variables (very important!)
-.env
+# Coverage
+coverage/
+
+
+# =========================================================
+#                   FRONTEND (Next.js)
+# =========================================================
+
+# Node modules (backend + frontend)
+node_modules/
+mental-health-chatbot-frontend/node_modules/
+
+# Next.js build folders
+.next/
+mental-health-chatbot-frontend/.next/
+out/
+mental-health-chatbot-frontend/out/
+
+# Frontend environment files
 mental-health-chatbot-frontend/.env.local
 mental-health-chatbot-frontend/.env.*.local
+
+# Dist/build
+dist/
+mental-health-chatbot-frontend/dist/
+
+
+# =========================================================
+#                   GENERAL IGNORE RULES
+# =========================================================
+
+# Vercel
+mental-health-chatbot-frontend/.vercel/
+
+# VS Code settings
+.vscode/
 
 # Misc
 .DS_Store
 *.pem
-
-# Vercel (if you use it for the frontend)
-mental-health-chatbot-frontend/.vercel/
-
-# VS Code settings (optional, but good practice)
-.vscode/
-
-
-*.log
-mental-health-chatbot-frontend/dist/
