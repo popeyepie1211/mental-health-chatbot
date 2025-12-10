@@ -24,4 +24,5 @@ mental-health-chatbot-frontend/.env.*.local
 mental-health-chatbot-frontend/.vercel
 
 # VS Code settings (optional, but good practice)
-.vscode/
+.vscode/__pycache__/
+*.pyc
