@@ -107,16 +107,6 @@ Leave Ollama and FastAPI running. The web app also requires Node.js with npm and
 
 4. Open [the web app](http://localhost:3000), register or sign in, and start a chat. The frontend defaults to Express on port 5000. Express calls FastAPI on port 8000.
 
-## Dataset and fine-tuning
-
-Qudsiya Siddique created the Hinglish dataset, fine-tuned both models, and published the Llama GGUF. Teammates worked on the frontend and database. The repository's `Combined_Data (2).json` contains 973 prompt–response pairs with the fields `prompt` and `output`. [Dataset on Kaggle](https://www.kaggle.com/datasets/qudsiyasiddique/mental-health-hinglish)
-
-| Experiment | Training configuration | Saved evidence and outcome |
-| --- | --- | --- |
-| Mistral-7B-Instruct-v0.3 | 4-bit NF4 QLoRA, rank 64, 500 steps configured | `lora_adapter.zip` contains the trained adapter under `content/qlora_adapter/`. The merge was unsuccessful. |
-| Llama-3.2-3B-Instruct | LoRA, rank 16, targeting `q_proj` and `v_proj` | `llama_lora_output.zip` contains checkpoints 400 and 500. The final trainer state records 500 completed steps. |
-
-Only the Llama model was published, as `my_model-Q4_K_M.gguf`. The merge cell loads an adapter from `/content/lora_adapter`. The surviving records do not identify which checkpoint was copied into that directory before export. [Published model files](https://huggingface.co/Qudsiya17/my-llama-gguf/tree/main)
 
 ## Evaluation and intended use
 
