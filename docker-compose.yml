@@ -1,0 +1,13 @@
+version: "3.9"
+
+services:
+  llm:
+    build: ./llm
+    container_name: llm-service
+    ports:
+      - "8000:8000"
+    environment:
+      OLLAMA_URL: "http://host.docker.internal:11434/api/generate"
+      GEMINI_API_KEY: "${GEMINI_API_KEY}"
+    volumes:
+      - ./llm:/app  # only if you want live reload (optional)
