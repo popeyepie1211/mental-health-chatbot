@@ -9,13 +9,13 @@ from sentence_transformers import SentenceTransformer
 import numpy as np
 from dotenv import load_dotenv
 import os
-import google.generativeai as genai  # New Gemini client
+import google.generativeai as genai  
 
 load_dotenv()
 
 GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 
-# Safety check
+
 if not GEMINI_API_KEY:
     raise ValueError("❌ GEMINI_API_KEY not found. Make sure your .env file is in the same folder as main.py")
 
@@ -41,13 +41,23 @@ app.add_middleware(
 OLLAMA_API_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434/api/generate")
 MODEL_NAME = "hf.co/Qudsiya17/my-llama-gguf:Q4_K_M"
 CHAT_STYLE = (
-    "Speak directly to the user in natural Roman-script Hinglish. Match the response "
-    "to the message. For just a greeting, reply with a single brief greeting and stop "
-    "(example: 'Hey! Kaise ho?'). For an unclear message, ask one short clarifying "
-    "question. For a substantive question, aim for three to five sentences: answer "
-    "directly and give a specific example or a practical step if useful. "
-    "Do not assume feelings or symptoms, diagnose, or make promises."
+    "Write one conversational paragraph in everyday Roman-script Hinglish, as three "
+    "to five distinct sentences. Answer the latest message. You only have text: "
+    "do not infer voice quality, diagnoses, motives or symptoms. Respect requests "
+    "to listen without advice. Celebrate good news. For a practical request give "
+    "steps that fit the user's constraints. Use at most one question and avoid slogans. "
+    "Return JSON with three parts: opening (respond to the message), detail (add a "
+    "specific, relevant sentence), and closing (finish naturally)."
 )
+# Separate dialogue turns show the style without mixing examples into the user's text.
+DIALOGUE_EXAMPLES = [
+    {"role": "user", "content": "Hi, pehli baar yahan aaya hoon."},
+    {"role": "assistant", "content": '{"opening":"Hello!","detail":"Achha laga tumne hello bola.","closing":"Kis baare mein baat karna chahoge?"}'},
+    {"role": "user", "content": "Meri team aaj jeet gayi!"},
+    {"role": "assistant", "content": '{"opening":"Waah, badhaai!","detail":"Team ki jeet ki khushi hi alag hoti hai.","closing":"Tumhare liye sabse achha moment kaunsa tha?"}'},
+    {"role": "user", "content": "Bas meri baat sun lo."},
+    {"role": "assistant", "content": '{"opening":"Haan, main sun raha hoon.","detail":"Jo mann mein hai, apne shabdon mein batao.","closing":"Koi jaldi nahi hai."}'},
+]
 logger = logging.getLogger("uvicorn.error")
 
 # --- Models ---
@@ -72,12 +82,12 @@ def query_gemini(prompt: str):
         return response.text.strip()
     except Exception as exc:
         logger.warning("Gemini fallback unavailable (%s). Trying Ollama.", type(exc).__name__)
-        # The local service can still answer when the external provider is unavailable.
+       
         return None
 
 # --- Search Chunks ---
 def search_chunks(query_vector, top_k=7, threshold=0.30):
-    # The bundled IndexFlatIP ranks passages by inner product (higher is closer).
+   
     scores, indices = index.search(np.array([query_vector]), min(top_k, index.ntotal))
     return [chunks[i] for i, score in zip(indices[0], scores[0])
             if i >= 0 and score >= threshold]
@@ -87,7 +97,7 @@ def search_chunks(query_vector, top_k=7, threshold=0.30):
 async def query_rag(request: QueryRequest):
     user_query = request.question.strip()
 
-    # Encode and search context
+   
     q_vec = embedder.encode(user_query)
     relevant_chunks = search_chunks(q_vec, top_k=request.top_k)
 
@@ -106,16 +116,30 @@ async def query_rag(request: QueryRequest):
     )
     payload = {
         "model": MODEL_NAME,
-        "system": system,
-        "prompt": user_query,
+        "messages": [
+            {"role": "system", "content": system},
+            *DIALOGUE_EXAMPLES,
+            {"role": "user", "content": user_query},
+        ],
         "stream": False,
-        "options": {"temperature": 0.4, "num_predict": 256},
+        "format": {
+            "type": "object",
+            "properties": {part: {"type": "string", "minLength": 1} for part in ("opening", "detail", "closing")},
+            "required": ["opening", "detail", "closing"],
+            "additionalProperties": False,
+        },
+        "options": {"temperature": 0.3, "num_predict": 384},
     }
+    chat_url = OLLAMA_API_URL.rsplit("/", 1)[0] + "/chat"
     try:
-        response = requests.post(OLLAMA_API_URL, json=payload, timeout=(5, 180))
+        response = requests.post(chat_url, json=payload, timeout=(5, 180))
         response.raise_for_status()
-        reply = response.json()["response"].strip()
-    except (requests.RequestException, KeyError, ValueError) as exc:
+        parts = json.loads(response.json()["message"]["content"])
+        lines = [parts[key] for key in ("opening", "detail", "closing")]
+        if not all(isinstance(line, str) and line.strip() for line in lines):
+            raise ValueError("Incomplete reply")
+        reply = " ".join(line.strip() if line.strip()[-1] in ".!?" else line.strip() + "." for line in lines)
+    except (requests.RequestException, KeyError, TypeError, ValueError) as exc:
         raise HTTPException(status_code=502, detail="Ollama could not generate a reply.") from exc
     if not reply:
         raise HTTPException(status_code=502, detail="Ollama returned an empty reply.")

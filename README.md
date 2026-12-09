@@ -74,6 +74,18 @@ A successful response contains `generated_text`. To exercise the retrieval and f
 
 ## Run the full web app
 
+### One-command local demo
+
+With the project dependencies installed, both environment files configured, and Ollama and MongoDB running, start all three application services from the project root:
+
+```sh
+npm run demo
+```
+
+Open [CalmQuest login](http://localhost:3000/login) once Next.js is ready and FastAPI reports application startup complete. Express runs on port 5000 and FastAPI on port 8000. The demo uses the local `calmquest_interview_demo` database unless you set `MONGO_URI` in your shell. Press **Ctrl+C** in that terminal to stop the three services.
+
+### Start each service separately
+
 Leave Ollama and FastAPI running. The web app also requires Node.js with npm and a running MongoDB instance.
 
 1. In the project root, create or update the root `.env` with your MongoDB connection string and a private JWT signing secret. The example assumes MongoDB is running locally.
