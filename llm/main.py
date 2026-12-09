@@ -1,4 +1,5 @@
 import json
+import logging
 import requests
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
@@ -7,7 +8,6 @@ import faiss
 from sentence_transformers import SentenceTransformer
 import numpy as np
 from dotenv import load_dotenv
-from pathlib import Path
 import os
 import google.generativeai as genai  # New Gemini client
 
@@ -40,6 +40,15 @@ app.add_middleware(
 # --- Constants ---
 OLLAMA_API_URL = os.getenv("OLLAMA_URL", "http://127.0.0.1:11434/api/generate")
 MODEL_NAME = "hf.co/Qudsiya17/my-llama-gguf:Q4_K_M"
+CHAT_STYLE = (
+    "Speak directly to the user in natural Roman-script Hinglish. Match the response "
+    "to the message. For just a greeting, reply with a single brief greeting and stop "
+    "(example: 'Hey! Kaise ho?'). For an unclear message, ask one short clarifying "
+    "question. For a substantive question, aim for three to five sentences: answer "
+    "directly and give a specific example or a practical step if useful. "
+    "Do not assume feelings or symptoms, diagnose, or make promises."
+)
+logger = logging.getLogger("uvicorn.error")
 
 # --- Models ---
 class GenerateRequest(BaseModel):
@@ -56,12 +65,13 @@ class QueryRequest(BaseModel):
     top_k: int = Field(default=5, ge=1)
 
 # --- Gemini API Function (new syntax) ---
-def query_gemini(prompt: str, max_tokens: int = 300, temperature: float = 0.7):
+def query_gemini(prompt: str):
     try:
-        model = genai.GenerativeModel("gemini-2.5-flash")
-        response = model.generate_content(prompt)
+        model = genai.GenerativeModel("gemini-2.5-flash", system_instruction=CHAT_STYLE)
+        response = model.generate_content(prompt, request_options={"timeout": 30, "retry": None})
         return response.text.strip()
-    except Exception:
+    except Exception as exc:
+        logger.warning("Gemini fallback unavailable (%s). Trying Ollama.", type(exc).__name__)
         # The local service can still answer when the external provider is unavailable.
         return None
 
@@ -85,26 +95,21 @@ async def query_rag(request: QueryRequest):
     if relevant_chunks:
         context = "\n\n" + "\n\n".join(relevant_chunks)
     else:
-        gemini_reply = query_gemini(
-            "Reply directly in natural Roman-script Hinglish in two or three sentences. "
-            "For mental health questions be supportive and avoid diagnoses.\n\n" + user_query
-        )
+        gemini_reply = query_gemini(user_query)
         if gemini_reply:
+            logger.info("Chat provider: Gemini (no matching passages)")
             return {"reply": gemini_reply}
 
     system = (
-        "You are CalmQuest. Speak directly to the person in warm, natural Roman-script "
-        "Hinglish. Write a short conversational reply in your own words. Acknowledge "
-        "the specific feeling, then offer one relevant, manageable suggestion. "
-        "Avoid headings, speaker labels, diagnoses and promises. Use only relevant "
-        "details from the reference passages when provided." + context
+        "You are CalmQuest. " + CHAT_STYLE
+        + " Use only relevant details from the reference passages when provided." + context
     )
     payload = {
         "model": MODEL_NAME,
         "system": system,
         "prompt": user_query,
         "stream": False,
-        "options": {"temperature": 0.4, "num_predict": 180},
+        "options": {"temperature": 0.4, "num_predict": 256},
     }
     try:
         response = requests.post(OLLAMA_API_URL, json=payload, timeout=(5, 180))
@@ -114,6 +119,7 @@ async def query_rag(request: QueryRequest):
         raise HTTPException(status_code=502, detail="Ollama could not generate a reply.") from exc
     if not reply:
         raise HTTPException(status_code=502, detail="Ollama returned an empty reply.")
+    logger.info("Chat provider: Ollama (%d matching passages)", len(relevant_chunks))
     return {"reply": reply}
 
 # --- Chat-style endpoint ---
